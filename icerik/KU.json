@@ -1,0 +1,932 @@
+{
+ "klasor": "KU",
+ "dokumanlar": [
+  {
+   "kod": "KU.PR.01",
+   "ad": "Organizasyon Yapısı, Görev Tanımı ve Yetki Devri Prosedürü",
+   "birim": [
+    "yonetim",
+    "kalite"
+   ],
+   "doldur": "yillik",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Hastane yönetimi / kalite direktörü",
+   "amac": "Hastanenin organizasyon şemasının, görev tanımlarının ve yetki devrinin tek bir kurala bağlanmasını sağlar.",
+   "dayanak": [
+    "KKU04",
+    "KKU05",
+    "KKU06"
+   ],
+   "bolumler": [
+    {
+     "tip": "metin",
+     "baslik": "Amaç",
+     "paragraf": [
+      "Hastane hizmetlerinin kim tarafından, kime bağlı olarak ve hangi yetkiyle yürütüldüğünü açık hâle getirmek; görev çatışmalarını ve boşluklarını önlemektir."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Kapsam",
+     "paragraf": [
+      "Hastanenin tüm klinik, laboratuvar, destek ve idari birimlerini ve bu birimlerde çalışan tüm personeli kapsar."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Tanımlar",
+     "maddeler": [
+      "Organizasyon şeması: Kurumun birimlerini, birimler arası bağlılığı ve ilişkileri gösteren grafik.",
+      "Görev tanımı: Bir görevin amacını, temel işlerini, yetkilerini ve bağlı olduğu amirleri yazan belge.",
+      "Yetki devri (vekâlet): Görevli yokken görevini yürütecek kişinin önceden belirlenmesi.",
+      "Klinik yönetişim: Klinik denetim, klinik risk yönetimi, kalite güvencesi, klinik etkinlik ile kurumsal ve bireysel gelişim süreçlerinin birlikte yürütülmesi."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Sorumlular",
+     "maddeler": [
+      "Hastane yönetimi: Organizasyon şemasını ve görev tanımlarını onaylar, yetki-sorumluluk dengesini sağlar.",
+      "Kalite direktörlüğü: Şemanın güncelliğini izler, görev tanımı formlarını ve listeleri takip eder.",
+      "Birim sorumlusu / amir: Birimindeki her çalışanın görev tanımını hazırlar, tebliğ eder, vekil belirler.",
+      "Çalışan: Görev tanımını okur, imzalar ve görevini bu çerçevede yürütür."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Faaliyet akışı",
+     "maddeler": [
+      "Hastane yönetimi, kurumun tüm faaliyetlerini kapsayan organizasyon yapısını belirler; yapı en üst yönetimden en alt birime kadar dikey ve yatay ilişkileri gösterir.",
+      "Kalite direktörlüğü yapıyı KU.FR.01 Organizasyon Şeması Kontrol ve Güncelleme Formu ile şemaya işler; şema hastane yönetimi tarafından onaylanır.",
+      "Yeni birim açılması, kapanması, birleşmesi ya da yönetici değişikliği olduğunda şema hemen güncellenir, yılda en az bir kez de gözden geçirilir.",
+      "Her birim için bir sorumlu belirlenir; birim sorumlusu KU.LS.01 Birim Görev Dağılım ve Yetki Devri Listesi'ni doldurur.",
+      "Birim sorumlusu her görev için KU.FR.02 Görev Tanımı Formu'nu hazırlar. Formda birim, görev adı, amir ve üst amirler, görev devri, görev amacı, temel iş ve sorumluluklar, yetkiler ve etik ilkeler bulunur.",
+      "Görev tanımı birimler arası ilişkileri de içerir; verilen yetki ile sorumluluk birbirine denk olmalıdır. Denk değilse birim sorumlusu kalite direktörlüğüne bildirir.",
+      "Görev dağılımında çatışma olursa önce ilgili iki birim sorumlusu kendi aralarında görüşür; çözülemezse kalite direktörlüğüne, orada da çözülemezse hastane yönetimine yazılı olarak iletilir. Yönetim kararı ilgili görev tanımlarına işlenir.",
+      "Görev tanımı çalışana imza karşılığı tebliğ edilir; kopyası personel dosyasına, bilgisi KU.LS.02 Görev Tanımı Teslim ve Güncelleme Takip Listesi'ne işlenir.",
+      "Organizasyon şeması ve görev tanımları hastane intranetinde ve gerekirse basılı kontrollü kopya olarak çalışanlara açılır; değişiklikler birim toplantısında anlatılır.",
+      "Kalite direktörlüğü yılda bir kez tüm birimlerin görev tanımı ve vekil durumunu kontrol eder, sonucu yönetime sunar.",
+      "Klinik yönetişim kapsamındaki süreçler KU.FR.04 Klinik Yönetişim Toplantı ve İzlem Formu ile izlenir."
+     ],
+     "sirali": true
+    },
+    {
+     "tip": "metin",
+     "baslik": "İlgili dokümanlar",
+     "maddeler": [
+      "KU.FR.01 Organizasyon Şeması Kontrol ve Güncelleme Formu",
+      "KU.FR.02 Görev Tanımı Formu",
+      "KU.FR.04 Klinik Yönetişim Toplantı ve İzlem Formu",
+      "KU.LS.01 Birim Görev Dağılım ve Yetki Devri Listesi",
+      "KU.LS.02 Görev Tanımı Teslim ve Güncelleme Takip Listesi"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "KU.FR.01",
+   "ad": "Organizasyon Şeması Kontrol ve Güncelleme Formu",
+   "birim": [
+    "yonetim",
+    "kalite"
+   ],
+   "doldur": "yillik",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Kalite direktörü / hastane yönetimi temsilcisi",
+   "amac": "Organizasyon şemasının güncel, eksiksiz ve onaylı olduğunu belgeler.",
+   "dayanak": [
+    "KKU04"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Genel bilgiler",
+     "alanlar": [
+      "Kontrol tarihi|tarih",
+      "Kontrol eden",
+      "Şema sürümü / yayın tarihi|tarih",
+      "Güncelleme nedeni|coklu:Yıllık gözden geçirme;Yeni birim açıldı;Birim kapandı ya da birleşti;Yönetici değişti;Bağlılık değişti;Diğer"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Şemanın kapsamı",
+     "olcek": "evet",
+     "maddeler": [
+      "Hastane yönetiminin en üst kademesi şemada gösterilmiş",
+      "Hastanedeki tüm klinik birimler şemada yer alıyor",
+      "Laboratuvar ve görüntüleme birimleri şemada yer alıyor",
+      "Destek hizmet birimleri (temizlik, mutfak, teknik servis vb.) şemada yer alıyor",
+      "İdari birimler şemada yer alıyor",
+      "Kalite yönetim birimi şemada ve üst yönetime bağlı olarak gösterilmiş",
+      "Komiteler ve kurullar şemada ya da ekinde gösterilmiş"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "İlişkiler ve sorumluluklar",
+     "olcek": "evet",
+     "maddeler": [
+      "Her birimin bağlı olduğu üst amir çizgiyle gösterilmiş",
+      "Birimler arası yatay ilişkiler ve koordinasyon noktaları gösterilmiş",
+      "Her birim için sorumlu kişi ya da unvan belirlenmiş",
+      "Yetki devri yapılacak vekil unvanları belirlenmiş",
+      "Şemadaki birim adları fiilen kullanılan birim adlarıyla aynı",
+      "Şemadaki yönetici ad ve unvanları güncel"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Klinik yönetişim yapıları",
+     "olcek": "evet",
+     "maddeler": [
+      "Klinik süreçleri denetleyen kişi ya da yapı belirlenmiş",
+      "Klinik risk yönetiminden sorumlu kişi ya da yapı belirlenmiş",
+      "Kalite güvencesinden sorumlu kişi ya da yapı belirlenmiş",
+      "Klinik etkinliğin izlenmesinden sorumlu kişi ya da yapı belirlenmiş",
+      "Kurumsal ve bireysel gelişimden (eğitim) sorumlu kişi ya da yapı belirlenmiş"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Onay ve yayın",
+     "olcek": "evet",
+     "maddeler": [
+      "Güncel şema hastane yönetimi tarafından onaylanmış",
+      "Güncel şema intranette ya da kontrollü kopya olarak çalışanların erişiminde",
+      "Eski şema geçersiz olarak ayrılmış ve arşivlenmiş",
+      "Şema değişikliği birim sorumlularına duyurulmuş",
+      "Şema hastane web sitesinde yayımlanıyor"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Değişiklik özeti",
+     "alanlar": [
+      "Şemada yapılan değişiklikler|uzun",
+      "Eksik bulunan ve tamamlanacak konular|uzun"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Kontrol eden",
+      "Hastane yönetimi temsilcisi"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "KU.FR.02",
+   "ad": "Görev Tanımı Formu",
+   "birim": [
+    "*"
+   ],
+   "doldur": "olay",
+   "takip": "yok",
+   "oncelik": 1,
+   "sorumlu": "Birim sorumlusu / amir",
+   "amac": "Her çalışanın görevini, yetkisini, amirlerini ve vekilini yazılı hâle getirir.",
+   "dayanak": [
+    "KKU05"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Görev bilgileri",
+     "alanlar": [
+      "Birim|birim",
+      "Görev adı (unvan)",
+      "Bağlı olduğu amir (doğrudan)",
+      "Üst amirler",
+      "Görevde olmadığında yerine bakacak kişi / unvan (görev devri)",
+      "Düzenleme tarihi|tarih"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Görevin amacı",
+     "alanlar": [
+      "Bu görev neden vardır? (1-2 cümle)|uzun"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Temel işler ve sorumluluklar",
+     "sutunlar": [
+      "Sıra|sayi",
+      "İş / sorumluluk",
+      "Ne sıklıkla (günlük, vardiyalık...)",
+      "Dayanak doküman (varsa)"
+     ],
+     "satir": 12
+    },
+    {
+     "tip": "alan",
+     "baslik": "Yetkiler",
+     "alanlar": [
+      "Bu görevin kullanabileceği yetkiler|uzun",
+      "Yetkinin sınırı (kimin onayı gerekir)|uzun"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Birimler arası ilişkiler",
+     "alanlar": [
+      "Düzenli çalışılan birimler ve konular|uzun"
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Etik ilkeler ve ekip anlayışı",
+     "paragraf": [
+      "Bu görevi yürüten çalışan, kendi meslek grubunun etik ilkelerine ve hastane etik kurallarına uyar; hasta mahremiyetini korur; ekip arkadaşlarıyla birlikte ve saygıyla çalışır."
+     ],
+     "maddeler": [
+      "Görev dağılımında bir çakışma ya da belirsizlik olursa önce birim sorumlusuna, çözülemezse kalite direktörlüğüne yazılı bildirilir."
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Tebliğ",
+     "alanlar": [
+      "Görev tanımını okudum, bir nüshasını aldım|onay",
+      "Tebliğ tarihi|tarih"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Görevi üstlenen çalışan",
+      "Doğrudan amir"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "KU.FR.03",
+   "ad": "Hedef ve Eylem Planı Üç Aylık İzlem Formu",
+   "birim": [
+    "yonetim",
+    "kalite"
+   ],
+   "doldur": "3aylik",
+   "takip": "3aylik",
+   "oncelik": 1,
+   "sorumlu": "Kalite direktörü / birim sorumluları",
+   "amac": "Yıllık hedef ve eylem planındaki işlerin ne kadarının yapıldığını dönemsel olarak gösterir.",
+   "dayanak": [
+    "KKU02",
+    "KKU03"
+   ],
+   "yon": "yatay",
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Dönem bilgisi",
+     "alanlar": [
+      "Plan yılı|sayi",
+      "İzlem dönemi|secim:1. üç ay;2. üç ay;3. üç ay;4. üç ay",
+      "İzlemi yapan",
+      "İzlem tarihi|tarih"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Eylem izlemi",
+     "sutunlar": [
+      "Hedef / eylem (plandaki sıra no ve adı)",
+      "Sorumlu birim",
+      "Planlanan termin|tarih",
+      "Gerçekleşme (%)|sayi",
+      "Durum|secim:Zamanında;Gecikmiş;Tamamlandı;İptal;Ertelendi",
+      "Gecikme / engel nedeni",
+      "Yeni termin|tarih"
+     ],
+     "satir": 15
+    },
+    {
+     "tip": "alan",
+     "baslik": "Değerlendirme",
+     "alanlar": [
+      "Hedeflere ulaşmayı güçlendirecek öneriler|uzun",
+      "Yönetimden istenen destek|uzun"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "İzlemi yapan",
+      "Hastane yöneticisi"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "KU.PL.01",
+   "ad": "Yıllık Kurumsal Amaç, Hedef ve Eylem Planı",
+   "birim": [
+    "yonetim",
+    "kalite"
+   ],
+   "doldur": "yillik",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Hastane yönetimi / kalite direktörü",
+   "amac": "Misyon ve vizyondan çıkan hedefleri uygulanabilir adımlara, sorumlulara ve tarihlere bağlar.",
+   "dayanak": [
+    "KKU02",
+    "KKU03"
+   ],
+   "yon": "yatay",
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Plan bilgileri",
+     "alanlar": [
+      "Plan yılı|sayi",
+      "Hazırlayan",
+      "Hastane yönetimi onay tarihi|tarih",
+      "Misyon (kısa metin)|uzun",
+      "Vizyon (kısa metin)|uzun"
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Planlama notu",
+     "paragraf": [
+      "Hedefler belirlenirken hastanenin iç ve dış çevresi, hasta ile çalışan geri bildirimleri ve toplumun sağlık özellikleri dikkate alınır. Tıbbi ve idari birimlerin hedefleri hastane politikasıyla uyumlu olmalıdır."
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "İç ve dış çevre değerlendirmesi",
+     "sutunlar": [
+      "Etken",
+      "Çevre|secim:İç çevre;Dış çevre",
+      "Durum / bulgu",
+      "Hedefe etkisi",
+      "Kaynak (anket, şikâyet, gösterge...)"
+     ],
+     "satir": 8
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Amaç, hedef ve eylemler",
+     "sutunlar": [
+      "Amaç / hedef",
+      "Eylem (uygulama adımı)",
+      "Sorumlu birim",
+      "Gerekli kaynak",
+      "Başlangıç|tarih",
+      "Bitiş|tarih",
+      "Başarı ölçütü / gösterge",
+      "Durum|secim:Planlandı;Sürüyor;Tamamlandı;Ertelendi;İptal"
+     ],
+     "satir": 14
+    },
+    {
+     "tip": "metin",
+     "baslik": "İzleme",
+     "paragraf": [
+      "Plan üç ayda bir KU.FR.03 ile izlenir. Plan değişikliği ve yıl sonu değerlendirmesi hastane yönetimine sunulur. Birim hedefleri bu plana bağlı olarak birim planlarına işlenir."
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Hazırlayan",
+      "Hastane yöneticisi"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "KU.FR.04",
+   "ad": "Klinik Yönetişim Toplantı ve İzlem Formu",
+   "birim": [
+    "yonetim",
+    "kalite"
+   ],
+   "doldur": "3aylik",
+   "takip": "3aylik",
+   "oncelik": 1,
+   "sorumlu": "Başhekim / kalite direktörü",
+   "amac": "Klinik yönetişimin beş yapı taşının dönemsel olarak gözden geçirildiğini kanıtlar.",
+   "dayanak": [
+    "KKU04",
+    "KKU06"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Toplantı bilgileri",
+     "alanlar": [
+      "Tarih|tarih",
+      "Dönem|secim:1. dönem;2. dönem;3. dönem;4. dönem",
+      "Katılımcılar|uzun"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Klinik denetim",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Hastane bakım prosedürlerinin ve klinik protokollerin uygulanması denetlenmiş",
+      "Denetim bulguları yazılı olarak ilgili birimlere iletilmiş",
+      "Denetimde bulunan uygunsuzluklar için DÖF açılmış ya da gerekçesiyle açılmamış"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Klinik risk yönetimi",
+     "olcek": "yapildi",
+     "maddeler": [
+      "İstenmeyen olay bildirimleri dönem içinde değerlendirilmiş",
+      "Klinik riskler için alınan önlemler izlenmiş",
+      "Yüksek riskli süreçler için yeni önlem ihtiyacı değerlendirilmiş"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Kalite güvencesi ve klinik etkinlik",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Bakanlığın belirlediği klinik kalite göstergelerinin sonuçları izlenmiş",
+      "Gösterge sonuçları analiz edilmiş",
+      "Hedefin dışında kalan göstergeler için iyileştirme çalışması başlatılmış",
+      "Klinik kılavuz ve protokollere uyum değerlendirmesi yapılmış"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Kurumsal ve bireysel gelişim",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Klinik uygulamaları iyileştirecek eğitim ihtiyaçları belirlenmiş",
+      "Belirlenen eğitim ihtiyaçları Eğitim Komitesi'ne iletilmiş",
+      "Araştırma ve deneyim paylaşımı için ortam sağlanmış (vaka toplantısı, klinik toplantı vb.)"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Alınan kararlar",
+     "sutunlar": [
+      "Konu",
+      "Karar / yapılacak",
+      "Sorumlu",
+      "Termin|tarih",
+      "Durum|secim:Açık;Sürüyor;Kapandı"
+     ],
+     "satir": 8
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Toplantıyı yöneten",
+      "Kalite direktörü"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "KU.FR.05",
+   "ad": "Misyon, Vizyon ve Değerler Farkındalık Kontrol Formu",
+   "birim": [
+    "*"
+   ],
+   "doldur": "yillik",
+   "takip": "yillik",
+   "oncelik": 2,
+   "sorumlu": "Kalite direktörü / birim sorumlusu",
+   "amac": "Çalışanların misyon, vizyon ve değerleri bildiğini rastgele görüşmeyle sınar.",
+   "dayanak": [
+    "KKU01"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Genel bilgiler",
+     "alanlar": [
+      "Tarih|tarih",
+      "Birim|birim",
+      "Görüşülen çalışan sayısı|sayi",
+      "Görüşmeyi yapan"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Görüşme sonucu (her çalışan için ayrı ayrı gözlenir, çoğunluğa göre işaretlenir)",
+     "olcek": "evet",
+     "maddeler": [
+      "Görüşülen çalışanların çoğu hastanenin misyonunu kendi cümleleriyle anlatabildi",
+      "Görüşülen çalışanların çoğu vizyonu anlatabildi",
+      "Görüşülen çalışanların çoğu en az iki kurum değerini sayabildi",
+      "Misyon, vizyon ve değerler birimin görünür bir yerinde yer alıyor",
+      "Misyon, vizyon ve değerler hastane web sitesinde yer alıyor",
+      "Yeni başlayan çalışanlara uyum eğitiminde bu konu anlatılmış"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Farkındalık eğitimi kaydı",
+     "sutunlar": [
+      "Eğitim tarihi|tarih",
+      "Eğitimi veren",
+      "Katılan sayısı|sayi",
+      "Not"
+     ],
+     "satir": 4
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Görüşmeyi yapan",
+      "Birim sorumlusu"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "KU.FR.06",
+   "ad": "Hastane Web Sitesi İçerik Kontrol Formu",
+   "birim": [
+    "bilgi",
+    "kalite",
+    "yonetim"
+   ],
+   "doldur": "6aylik",
+   "takip": "6aylik",
+   "oncelik": 1,
+   "sorumlu": "Kalite direktörü / bilgi işlem sorumlusu",
+   "amac": "Web sitesinin güncel ve istenen bilgileri eksiksiz içerdiğini düzenli olarak doğrular.",
+   "dayanak": [
+    "KKU08",
+    "KKU01"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Genel bilgiler",
+     "alanlar": [
+      "Kontrol tarihi|tarih",
+      "Web adresi",
+      "Kontrol eden",
+      "Sitede son güncelleme tarihi|tarih"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Kurumsal bilgiler",
+     "olcek": "var",
+     "maddeler": [
+      "Organizasyon şeması yayında ve güncel",
+      "Misyon, vizyon ve değerler yayında",
+      "Kalite yönetim birimi ve çalışmaları anlatılıyor",
+      "Hizmet verilen bölümler ve branşlar listeleniyor",
+      "Hekimlerin uzmanlık dalları yazılı",
+      "Özellikli hizmetler (varsa) anlatılıyor",
+      "Anlaşmalı kurumların bilgisi yer alıyor"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Hasta ve ziyaretçi bilgileri",
+     "olcek": "var",
+     "maddeler": [
+      "Hastaneye toplu taşıma ile ulaşım bilgisi var",
+      "Şehir dışından (otogar, havaalanı, tren garı) gelenler için ulaşım bilgisi var",
+      "İletişim bilgileri (adres, telefon, e-posta) güncel",
+      "Acil sağlık hizmeti bilgisi var",
+      "Randevu alma yolları anlatılıyor",
+      "Laboratuvar ve radyoloji sonuçlarına ulaşım bağlantısı var",
+      "Ziyaret saatleri ve ziyaretçi-refakatçi kuralları yazılı",
+      "Koruyucu sağlık ve sağlığı geliştirme etkinlikleri yayımlanıyor"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Kullanılabilirlik",
+     "olcek": "evet",
+     "maddeler": [
+      "Hasta, yakını ve çalışan görüş bildirme alanı çalışıyor",
+      "Sayfalar telefon ekranında da düzgün açılıyor",
+      "Bağlantıların hiçbiri hata vermiyor",
+      "Sayfa yazıları okunaklı ve anlaşılır"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Düzeltme",
+     "alanlar": [
+      "Eksik / eski bilgiler ve yapılacak düzeltme|uzun",
+      "Bilgi işlem ve yönetime bildirim tarihi|tarih"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Kontrol eden",
+      "Bilgi işlem sorumlusu"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "KU.FR.07",
+   "ad": "Üst Yönetim - Çalışan İletişim Toplantısı Formu",
+   "birim": [
+    "yonetim",
+    "kalite",
+    "ik"
+   ],
+   "doldur": "6aylik",
+   "takip": "6aylik",
+   "oncelik": 2,
+   "sorumlu": "Hastane yöneticisi / insan kaynakları sorumlusu",
+   "amac": "Üst yönetimin çalışanlarla düzenli görüşmesini, çıkan istek ve önerilerin sonuçlandırılmasıyla birlikte kayda alır.",
+   "dayanak": [
+    "KKU07"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Toplantı bilgileri",
+     "alanlar": [
+      "Tarih|tarih",
+      "Yer",
+      "Görüşülen birim ya da meslek grubu",
+      "Yönetimden katılanlar",
+      "Katılan çalışan sayısı|sayi"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Toplantı kuralları",
+     "olcek": "evet",
+     "maddeler": [
+      "Toplantı tarihi ve konusu çalışanlara önceden duyurulmuş",
+      "Çalışanların serbestçe konuşabildiği bir ortam sağlanmış",
+      "Önceki toplantıda alınan kararların durumu paylaşılmış",
+      "Kurumsal hedefler ve gelişmeler çalışanlara anlatılmış"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "İstek, öneri ve sorunlar",
+     "sutunlar": [
+      "Konu",
+      "Bildiren (birim / meslek)",
+      "Yönetimin cevabı / kararı",
+      "Sorumlu",
+      "Termin|tarih",
+      "Sonuç bildirildi mi|secim:Evet;Hayır"
+     ],
+     "satir": 10
+    },
+    {
+     "tip": "alan",
+     "baslik": "Motivasyon ve aidiyet",
+     "alanlar": [
+      "Bu dönem yapılan ya da planlanan çalışan motivasyon faaliyetleri|uzun"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Toplantıyı yöneten",
+      "Tutanağı tutan"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "KU.LS.01",
+   "ad": "Birim Görev Dağılım ve Yetki Devri Listesi",
+   "birim": [
+    "*"
+   ],
+   "doldur": "yillik",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Birim sorumlusu",
+   "amac": "Birimde kimin hangi görevi yürüttüğünü ve görevli yokken kimin yerine baktığını gösterir.",
+   "dayanak": [
+    "KKU05",
+    "KKU04"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Birim bilgileri",
+     "alanlar": [
+      "Birim|birim",
+      "Liste tarihi|tarih",
+      "Birim sorumlusu"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Görev dağılımı",
+     "sutunlar": [
+      "Görev / unvan",
+      "Adı soyadı",
+      "Bağlı olduğu amir",
+      "Ana görev alanı",
+      "Vekil (yerine bakacak kişi)",
+      "Vekâletin kapsamı / sınırı",
+      "Görev tanımı teslim tarihi|tarih",
+      "Paraf"
+     ],
+     "satir": 16
+    },
+    {
+     "tip": "metin",
+     "baslik": "Açıklama",
+     "paragraf": [
+      "Liste yılda bir kez ve her personel değişikliğinde güncellenir. Güncel kopya kalite direktörlüğüne iletilir."
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Birim sorumlusu"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "KU.LS.02",
+   "ad": "Görev Tanımı Teslim ve Güncelleme Takip Listesi",
+   "birim": [
+    "kalite",
+    "ik"
+   ],
+   "doldur": "yillik",
+   "takip": "yillik",
+   "oncelik": 2,
+   "sorumlu": "Kalite direktörlüğü personeli",
+   "amac": "Hangi birimde kaç çalışanın görev tanımının hazır, tebliğ edilmiş ve güncel olduğunu tek listede izler.",
+   "dayanak": [
+    "KKU05"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Liste bilgileri",
+     "alanlar": [
+      "Yıl|sayi",
+      "Listeyi tutan"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Birim bazlı takip",
+     "sutunlar": [
+      "Birim|birim",
+      "Çalışan sayısı|sayi",
+      "Görev tanımı hazır olan sayı|sayi",
+      "Tebliğ edilen sayı|sayi",
+      "Son güncelleme tarihi|tarih",
+      "Vekil belirlenmiş mi|secim:Evet;Hayır",
+      "Eksik / yapılacak"
+     ],
+     "satir": 20
+    },
+    {
+     "tip": "metin",
+     "baslik": "Açıklama",
+     "paragraf": [
+      "Eksik kalan görev tanımları birim sorumlularına yazıyla hatırlatılır. Listenin yıl sonu hâli yönetime sunulur."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "KU.PL.02",
+   "ad": "Kurumsal İletişim Planı",
+   "birim": [
+    "yonetim",
+    "kalite"
+   ],
+   "doldur": "yillik",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Hastane yönetimi / kalite direktörü",
+   "amac": "Kurum içi ve dışı hedef kitlelerle hangi kanalla, kim tarafından, ne sıklıkla iletişim kurulacağını belirler.",
+   "dayanak": [
+    "KKU07",
+    "KKU08"
+   ],
+   "yon": "yatay",
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Plan bilgileri",
+     "alanlar": [
+      "Plan yılı|sayi",
+      "Hazırlayan",
+      "Onay tarihi|tarih"
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Hedef kitle belirleme notu",
+     "paragraf": [
+      "Hedef kitle belirlenirken hastane türü ve büyüklüğü, hasta profili, bölgesel özellikler, birlikte çalışılan kişi ve kurumlar ile hastanenin temel politika ve değerleri dikkate alınır."
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Kurum içi iletişim kuralları",
+     "sutunlar": [
+      "İletişim alanı",
+      "Hedef kitle",
+      "Kanal (yazı, e-posta, pano, toplantı...)",
+      "Sorumlu",
+      "Sıklık",
+      "Geri bildirim yolu"
+     ],
+     "satirlar": [
+      "Bölümler arası bilgi ve karar akışı",
+      "Değerlendirme ve denetim sonuçlarının bildirimi",
+      "Eğitim ve bilgilendirme duyuruları",
+      "Motivasyon ve kurumsal kimlik faaliyetleri",
+      "Acil duyurular (kesinti, yangın, kod vb.)"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Kurum dışı iletişim kuralları",
+     "sutunlar": [
+      "Hedef kitle",
+      "İletişim konusu",
+      "Kanal",
+      "Sorumlu",
+      "Sıklık",
+      "Geri bildirim yolu"
+     ],
+     "satirlar": [
+      "Hasta ve yakınları (hizmetler hakkında bilgilendirme)",
+      "Hizmet alıcıların tanı ve tedavi sürecinde bilgilendirilmesi",
+      "Dış tedarikçiler",
+      "Kamu kurumları (il sağlık müdürlüğü, SGK vb.)",
+      "Özel kurum ve kuruluşlar",
+      "Basın ve kamuoyu"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Çalışan memnuniyeti ve aidiyet çalışmaları",
+     "sutunlar": [
+      "Faaliyet",
+      "Hedef kitle",
+      "Tarih|tarih",
+      "Sorumlu",
+      "Sonuç / not"
+     ],
+     "satir": 6
+    },
+    {
+     "tip": "metin",
+     "baslik": "Notlar",
+     "maddeler": [
+      "Hastane çalışanlarının hasta ve yakınlarıyla iletişim kuralları ilgili uyum eğitimi ve davranış rehberleriyle birlikte uygulanır.",
+      "Plan yılda bir gözden geçirilir; sonuçları kalite direktörlüğünce yönetime sunulur."
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Hazırlayan",
+      "Hastane yöneticisi"
+     ]
+    }
+   ]
+  }
+ ],
+ "sks": {
+  "KKU01": "Misyon, vizyon ve değerlerin belirlenip paylaşılması",
+  "KKU02": "Kurumsal amaç ve hedeflerin belirlenmesi",
+  "KKU03": "Hedefler için uygulama adımlarını içeren eylem planı",
+  "KKU04": "Organizasyon yapısı ve şeması",
+  "KKU05": "Görev, yetki ve sorumlulukların tanımlanması",
+  "KKU06": "Klinik yönetişim süreçleri",
+  "KKU07": "Kurum içi ve kurum dışı iletişim kuralları",
+  "KKU08": "Web sitesiyle toplumun bilgilendirilmesi"
+ },
+ "kaynaklar": [
+  {
+   "ad": "SKS Hastane Sürüm 6.1, Kurumsal Yapı bölümü (KKU01-KKU08)",
+   "url": "https://skskalite.com.tr/sks-hastane/",
+   "not": "standart içeriği; kendi cümlelerle kontrol maddesine çevrildi"
+  },
+  {
+   "ad": "SKS Doküman Yönetimi Rehberi (Sürüm 3.0, 2020)",
+   "url": "",
+   "not": "plan, prosedür ve form biçim kuralları"
+  }
+ ]
+}

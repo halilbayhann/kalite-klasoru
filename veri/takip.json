@@ -1,0 +1,29 @@
+{
+"_aciklama": "birim = formu kullananlar; iste = takip çizelgesinde kimden isteneceği. Burada yazmayan formlarda: birim listesi yalnız adlardan oluşuyorsa ilk birim, grup (@ ya da *) varsa listedeki herkes. 'ayri' listesindekilerde yazılı her birim ayrı ister. 'baslangic' = dar başlangıç seti.",
+"ayri": ["KY.FR.05","EN.FR.09","EN.FR.25","DS.FR.05","DS.FR.41","DS.FR.43","DS.FR.54","İY.FR.01","PH.FR.08"],
+"iste": {
+"KY.FR.02":["kalite"],"KY.FR.09":["kalite"],"KY.FR.13":["kalite"],"KY.FR.15":["ik"],"KU.FR.05":["kalite"],"DY.FR.02":["kalite"],"DY.FR.03":["kalite"],"DY.FR.04":["kalite"],"KV.FR.03":["kalite"],"İO.FR.13":["kalite"],
+"AD.FR.08":["kalite"],"AD.FR.10":["acil"],"AD.FR.11":["acil"],"AD.FR.12":["acil"],"AD.FR.13":["teknik"],"AD.FR.15":["teknik"],"AD.FR.16":["teknik"],"AD.FR.18":["teknik"],"KBR.FR.01":["kalite"],
+"EY.FR.01":["egitim"],"EY.FR.04":["egitim"],"EY.FR.06":["egitim"],"EY.FR.08":["egitim"],"EY.FR.23":["@yatak"],"SS.FR.01":["kalite"],"SS.FR.02":["kalite"],
+"Gİ.FR.01":["@hasta","@lab","enfeksiyon","isg","egitim","eczane"],"Gİ.FR.02":["kalite"],"Gİ.FR.03":["kalite"],
+"HD.YD.01":["hastahak"],"HD.FR.03":["hastahak"],"HD.FR.04":["hastahak"],"HD.FR.05":["hastahak"],"HD.FR.09":["kalite"],"HE.FR.02":["hastahak"],"HE.FR.03":["teknik"],"HE.FR.05":["hastahak"],"HE.FR.06":["pol"],"HE.FR.07":["hastahak"],"HE.FR.08":["pol"],
+"SÇ.FR.06":["isg"],"SÇ.FR.07":["isg"],"SÇ.FR.10":["isg"],"SÇ.FR.13":["isg"],"SÇ.FR.14":["isg"],"SÇ.FR.15":["isg"],
+"EN.FR.02":["enfeksiyon"],"EN.FR.03":["enfeksiyon"],"EN.FR.04":["@hasta","@lab"],"EN.FR.05":["enfeksiyon"],"EN.FR.06":["enfeksiyon"],"EN.FR.08":["enfeksiyon"],"EN.FR.23":["enfeksiyon"],"EN.FR.26":["ybu","yybu"],"EN.FR.27":["ybu","yybu","dahiliye","cerrahi","diyaliz"],"EN.FR.28":["ybu","yybu","dahiliye","cerrahi","diyaliz"],"EN.FR.29":["@yatak"],"EN.FR.32":["enfeksiyon"],"EN.FR.36":["enfeksiyon"],"EN.FR.38":["enfeksiyon"],"EN.FR.39":["enfeksiyon"],"EN.FR.30":["enfeksiyon"],
+"EN.FR.40":["dahiliye","cerrahi","cocuk","dogum","palyatif","psikiyatri","nakil","kemo"],"EN.FR.45":["temizlik","mutfak","camasir","atik","teknik"],"EN.FR.48":["teknik"],"EN.FR.50":["teknik"],"EN.FR.51":["enfeksiyon"],"EN.FR.52":["enfeksiyon"],"EN.FR.53":["enfeksiyon"],
+"DS.FR.03":["temizlik"],"DS.FR.20":["temizlik"],"DS.FR.28":["temizlik"],"DS.FR.29":["temizlik"],"DS.FR.30":["temizlik"],"DS.FR.31":["temizlik"],"DS.FR.32":["temizlik"],"DS.FR.33":["temizlik"],"DS.FR.36":["temizlik"],"DS.FR.37":["temizlik"],"DS.FR.38":["temizlik"],"DS.FR.39":["temizlik"],"DS.FR.40":["msu"],"DS.FR.52":["msu"],"DS.FR.55":["enfeksiyon"],"DS.FR.57":["msu"],
+"İY.FR.02":["eczane","acil","amel","pol","diyaliz"],"İY.FR.04":["eczane","@yatak"],"İY.FR.05":["@yatak"],"İY.FR.08":["eczane"],"İY.FR.09":["eczane"],"İY.FR.13":["eczane"],"İY.FR.17":["eczane"],"İY.YD.02":["eczane"],
+"TH.FR.02":["kan"],"TH.FR.09":["kan"],"TH.FR.10":["kan"],"TH.FR.15":["kan"],"RG.FR.04":["radyoloji"],"RG.FR.18":["radyoloji"],"RG.FR.23":["radyoloji"],"BL.FR.20":["biyokimya"],"ML.FR.06":["enfeksiyon"],
+"TY.FR.19":["teknik"],"TY.FR.20":["teknik"],"TY.FR.21":["teknik"],"TY.FR.24":["teknik"],"TY.FR.25":["teknik"],"TY.FR.28":["teknik"],
+"OH.FR.01":["camasir"],"OH.FR.04":["camasir"],"OH.FR.06":["camasir"],"OH.FR.16":["mutfak"],"OH.FR.21":["mutfak"],"OH.FR.26":["guvenlik"],"DYT.FR.01":["diyet"],"DYT.FR.05":["diyet"],
+"BY.FR.01":["bilgi"],"BY.FR.08":["bilgi"],"BY.FR.09":["bilgi"],"BY.FR.11":["bilgi"],"BY.FR.14":["bilgi"],
+"MC.FR.04":["biyomedikal"],"MC.FR.05":["biyomedikal"],"MC.FR.07":["biyomedikal"],"MC.FR.08":["@yatak","acil"],"MC.FR.09":["biyomedikal"],"MC.FR.15":["depo"],"MC.FR.17":["depo","temizlik","biyokimya"],
+"DTA.FR.02":["arsiv"],"DTA.FR.07":["arsiv"],"AY.FR.40":["atik"],"AY.FR.41":["atik"],"AY.FR.42":["atik"],"AY.FR.45":["atik"],"AY.FR.46":["atik"]
+},
+"baslangic": ["KY.FR.02","KY.FR.03","KY.FR.04","KY.FR.05","KY.FR.07","KY.FR.08","KY.FR.12","KY.YD.02","RY.FR.01","RY.FR.02","İO.FR.11","AD.FR.07","AD.FR.08","AD.FR.09","AD.FR.11","EY.FR.02","EY.FR.09","EY.FR.25","SÇ.FR.07","SÇ.FR.15","HD.FR.03","HD.FR.04","HD.FR.07","HD.FR.12","HE.FR.04",
+"EN.FR.02","EN.FR.03","EN.FR.05","EN.FR.23","EN.FR.26","EN.FR.28","EN.FR.30","EN.FR.32","EN.FR.36","EN.FR.40","EN.FR.41","EN.FR.42","EN.FR.43","EN.FR.44","EN.YD.20",
+"DS.FR.01","DS.FR.03","DS.FR.04","DS.FR.06","DS.FR.09","DS.FR.10","DS.FR.11","DS.FR.12","DS.FR.20","DS.FR.31","DS.FR.45","DS.FR.46","DS.FR.47","DS.FR.49","DS.FR.54",
+"HB.FR.13","HB.FR.20","HB.FR.22","HB.FR.25","POL.FR.03","POL.FR.10","İY.FR.01","İY.FR.02","İY.FR.04","İY.FR.06","TH.FR.05","TH.FR.07","TH.FR.09","RG.FR.03","RG.FR.08","RG.FR.22",
+"AS.FR.02","AS.FR.05","AS.FR.07","AS.FR.12","AS.FR.16","AH.FR.02","AH.FR.06","AH.FR.08","AH.FR.11","YB.FR.08","YB.FR.12","YB.FR.13","YB.FR.17","YD.FR.02","YD.FR.09","YD.FR.12","DH.FR.03","DH.FR.05","DH.FR.09","Dİ.FR.04","Dİ.FR.05","Dİ.FR.06","Dİ.FR.12","END.FR.01","END.FR.06","PH.FR.03","PH.FR.15","RH.FR.14",
+"BL.FR.01","BL.FR.04","BL.FR.05","BL.FR.09","BL.FR.11","BL.FR.15","BL.FR.22","ML.FR.03","ML.FR.08","ML.FR.13","ML.FR.20","PL.FR.01","PL.FR.10","PL.FR.19","DL.FR.01","DL.FR.11","KH.FR.01","KH.FR.08","ON.FR.09","FR.FR.12","PB.FR.07","ES.FR.04","ES.FR.12","STA.FR.02","STA.FR.04",
+"TY.FR.01","TY.FR.05","TY.FR.07","TY.FR.13","TY.FR.19","OH.FR.02","OH.FR.07","OH.FR.08","OH.FR.12","OH.FR.13","DYT.FR.05","BY.FR.03","BY.FR.04","MC.FR.01","DTA.FR.07","AY.FR.41","AY.FR.42","AY.FR.48"]
+}

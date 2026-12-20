@@ -1,0 +1,1782 @@
+{
+ "klasor": "YB",
+ "dokumanlar": [
+  {
+   "kod": "YB.PR.01",
+   "ad": "Yoğun Bakım Ünitesi İşleyiş Prosedürü",
+   "birim": [
+    "ybu"
+   ],
+   "doldur": "olay",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Yoğun bakım sorumlu hekimi / sorumlu hemşire",
+   "amac": "Yoğun bakım ünitesindeki kabul, bakım, transfer, taburculuk ve ziyaret süreçlerinin herkes tarafından aynı kurallarla yürütülmesini güvenceye alır.",
+   "dayanak": [
+    "SYB01",
+    "SYB04",
+    "SYB09",
+    "SYB10",
+    "SYB11",
+    "SYB12"
+   ],
+   "bolumler": [
+    {
+     "tip": "metin",
+     "baslik": "Amaç ve kapsam",
+     "paragraf": [
+      "Bu prosedür, yoğun bakım ünitesinde (YBÜ) yatan erişkin hastaların kabulünden çıkışına kadar yürütülen bakım sürecinin kurallarını belirler. Ünitede çalışan tüm hekim, hemşire, sağlık personeli, hasta bakım ve temizlik personeli için geçerlidir."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Sorumlular",
+     "maddeler": [
+      "Sorumlu hekim: kabul ve çıkış kararı, günlük vizit, bakım hedefleri, skorlama kararı.",
+      "Sorumlu hemşire: hemşirelik bakımının planlanması, izlem formlarının doldurulması, ekipman ve ilaç hazırlığı.",
+      "Enfeksiyon kontrol hemşiresi: demet uyumunun ve invaziv araç enfeksiyonlarının izlenmesi (ayrıntı Enfeksiyon Kontrol klasöründeki VİP, santral kateter ve üriner kateter demet formlarındadır).",
+      "Kalite birimi: form ve gösterge verisinin aylık toplanması."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Faaliyet akışı",
+     "sirali": true,
+     "maddeler": [
+      "Kabul: Hasta, YB.FR.01 kabul kriter formundaki ölçütlere göre sorumlu hekim kararıyla alınır. Kimlik bilgileri bileklik ve dosya ile eşleştirilir; yatak başı monitörü ve alarm kontrolü (YB.FR.07) yapılır.",
+      "İlk değerlendirme: İlk 24 saat içinde hastalık şiddeti skoru (YB.FR.05), organ yetmezliği skoru (YB.FR.06), bilinç (YB.FR.04), ağrı ve sedasyon (YB.FR.03) kayıtları tamamlanır. Basınç yarası, düşme ve beslenme risk ölçekleri Hasta Bakımı klasöründeki formlarla değerlendirilir.",
+      "Günlük bakım: Yaşam bulguları ve sıvı dengesi 24 saatlik çizelgeye (YB.FR.02) işlenir. Vizitte günlük hedef listesi (YB.FR.09) doldurulur. Ventilatördeki hastada YB.FR.08 her vardiya doldurulur.",
+      "Hava yolu: Entübasyon, ekstübasyon ve ventilatörden ayırma kararı hekime aittir; ayırma değerlendirmesi günlük hedef listesinde yer alır. Planlanmamış ekstübasyon ya da kateter çıkması YB.FR.11 ile bildirilir.",
+      "Sepsis ve organ yetmezliği: SOFA skoru kurumda belirlenen aralıkla (en az günlük) yeniden hesaplanır; belirgin kötüleşmede hekim bilgilendirilir.",
+      "Enfeksiyon önleme: El hijyeni, izolasyon ve invaziv araç demetleri Enfeksiyon Kontrol klasöründeki prosedürlere göre uygulanır; burada yeniden tanımlanmaz.",
+      "Aile bilgilendirme: Ziyaret kuralları yakınlara kabulde anlatılır; günlük bilgilendirme YB.FR.10 ile kaydedilir. Mahremiyet için yataklar arası paravan ya da perde kullanılır; perde ve paravan kirlendiğinde ya da kurum takviminde değiştirilir.",
+      "Transfer: Hasta ünite dışına YB.TL.01 talimatına ve YB.FR.14 kontrol formuna göre götürülür.",
+      "Çıkış ve sevk: Çıkış ve kurum dışı sevk kararı sorumlu hekim tarafından kayda geçirilir; epikriz, ilaç ve bakım bilgisi teslim edilir.",
+      "İzleme: Aylık gösterge özeti YB.FR.17 ile kalite birimine iletilir; ünite denetimi YB.FR.12 ile yılda iki kez yapılır."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "İlgili dokümanlar",
+     "maddeler": [
+      "YB.TL.01 Hasta Transfer Talimatı",
+      "YB.TL.02 Skorlama ve Organ Yetmezliği İzlem Talimatı",
+      "YB.FR.01 – YB.FR.17 formları",
+      "Enfeksiyon Kontrol klasörü: VİP, santral kateter, üriner kateter demetleri"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "YB.TL.01",
+   "ad": "Yoğun Bakım Hasta Transfer Talimatı",
+   "birim": [
+    "ybu"
+   ],
+   "doldur": "olay",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Sorumlu hekim / sorumlu hemşire",
+   "amac": "Hastanın ünite dışına (tetkik, ameliyat, başka birim, sevk) güvenli ve donanımlı taşınmasını güvenceye alır.",
+   "dayanak": [
+    "SYB10",
+    "SYB03"
+   ],
+   "bolumler": [
+    {
+     "tip": "metin",
+     "baslik": "Amaç ve kapsam",
+     "paragraf": [
+      "Yoğun bakım hastasının ünite dışına her taşınmasında uygulanır. Yalnızca birimler arası değil, görüntüleme ve girişimsel işlemler için yapılan kısa transferleri de kapsar."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Faaliyet akışı",
+     "sirali": true,
+     "maddeler": [
+      "Transfer kararını hekim verir; alıcı birim ve gerekçe kayda geçer. Alıcı birim telefonla önceden bilgilendirilir ve hazır olduğu teyit edilir.",
+      "Hastanın hava yolu, damar yolu, dren ve sonda sabitlemeleri kontrol edilir; ilaç ve infüzyonlar hekimle gözden geçirilir.",
+      "Transport ventilatörü, transport monitörü, oksijen tüpü (yolculuk süresine yetecek miktarda), balon-valf-maske, aspiratör, entübasyon seti ve acil ilaç çantası YB.FR.14 listesine göre hazırlanır.",
+      "Eşlik edecek personel sayısı ve niteliği hastanın durumuna göre hekim tarafından belirlenir; ventilatördeki hastaya hemşire ile birlikte, gerekirse hekim eşlik eder.",
+      "Yolculukta monitör sürekli izlenir; vital bulgular YB.FR.14 üzerine işlenir. Asansör ve koridor önceden boşaltılır.",
+      "Alıcı birimde sözlü ve yazılı teslim yapılır, teslim alan imzalar. Hasta dönüşünde yatak başı kontrol (YB.FR.07) yenilenir.",
+      "Transfer sırasında olay yaşanırsa istenmeyen olay bildirimi yapılır (İstenmeyen Olay Bildirimi klasörü)."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "İlgili dokümanlar",
+     "maddeler": [
+      "YB.FR.14 Hasta Transfer Kontrol Formu",
+      "YB.FR.13 Yedek ekipman ve acil araba günlük kontrolü"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "YB.TL.02",
+   "ad": "Skorlama ve Organ Yetmezliği İzlem Talimatı",
+   "birim": [
+    "ybu"
+   ],
+   "doldur": "olay",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Sorumlu hekim",
+   "amac": "Hastaların hastalık şiddeti ve organ yetmezliği açısından aynı yöntemle puanlanıp beklenen ve gerçekleşen ölüm oranlarının karşılaştırılmasını güvenceye alır.",
+   "dayanak": [
+    "SYB08",
+    "SYB09"
+   ],
+   "bolumler": [
+    {
+     "tip": "metin",
+     "baslik": "Amaç ve kapsam",
+     "paragraf": [
+      "Yoğun bakıma kabul edilen her erişkin hastanın hastalık şiddeti (APACHE II) ve organ yetmezliği (SOFA) açısından puanlanma kurallarını belirler. Çocuk yoğun bakım ve özel hasta gruplarında kullanılacak skorlar (PRISM, ABSI, EuroSCORE vb.) komite kararıyla ayrıca tanımlanır."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Faaliyet akışı",
+     "sirali": true,
+     "maddeler": [
+      "Sorumlu hekim, ünitede kullanılacak skorları ve yenileme aralığını yazılı olarak belirler; karar yılda bir gözden geçirilir.",
+      "APACHE II, kabulden sonraki ilk 24 saatin en kötü değerleriyle hesaplanır ve YB.FR.05 formuna işlenir; hesaplayan hekim ve tarih yazılır.",
+      "Skorlama sonucuna göre tahmini ölüm oranı belirlenir ve forma yazılır.",
+      "SOFA, kabulde ve sonrasında kurumun belirlediği aralıkta (en az günde bir kez) YB.FR.06 formuna işlenir; kabuldeki değere göre iki ve üzeri puan artış hekime bildirilir.",
+      "Eksik laboratuvar değeri nedeniyle hesaplanamayan skor, nedeni yazılarak boş bırakılır; tahmini değer girilmez.",
+      "Ay sonunda kalite birimi, YB.FR.17 özetindeki beklenen ve gerçekleşen ölüm oranlarını karşılaştırır; belirgin fark varsa vaka incelemesi planlanır.",
+      "Beyin ölümü şüphesi olan hastalar, ilgili kurum prosedürüne göre değerlendirmeye alınır ve sayıları aylık özete yazılır."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "İlgili dokümanlar",
+     "maddeler": [
+      "YB.FR.04 Glasgow Koma Skalası Kayıt Formu",
+      "YB.FR.05 APACHE II Skor Kayıt Formu",
+      "YB.FR.06 SOFA Skor Kayıt Formu",
+      "YB.FR.17 Aylık Gösterge Özet Formu"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "YB.FR.01",
+   "ad": "Yoğun Bakım Hasta Kabul ve Çıkış Kriter Formu",
+   "birim": [
+    "ybu"
+   ],
+   "doldur": "islem",
+   "takip": "yok",
+   "oncelik": 1,
+   "hasta": true,
+   "sorumlu": "Sorumlu hekim / sorumlu hemşire",
+   "amac": "Hastanın yoğun bakıma kabul ve çıkış kararının yazılı kriterlere dayandırılmasını ve kayıt altına alınmasını sağlar.",
+   "dayanak": [
+    "SYB01",
+    "SYB11"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Hasta bilgileri",
+     "alanlar": [
+      "Ad soyad|",
+      "Protokol no|",
+      "Doğum tarihi|tarih",
+      "Geldiği birim|secim:Acil servis;Serviste yatan;Ameliyathane;Diğer hastane;Ev",
+      "Başvuru tanısı|uzun",
+      "Kabul tarihi|tarih",
+      "Kabul saati|saat"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Kabul ölçütleri (hekim işaretler)",
+     "olcek": "evet",
+     "maddeler": [
+      "Hastada yaşamı tehdit eden bir organ yetmezliği var ya da gelişme riski yüksek",
+      "Hastaya sürekli monitörizasyon gerekiyor",
+      "Hastaya mekanik ventilasyon ya da gelişmiş hava yolu desteği gerekiyor",
+      "Hastaya vazoaktif ilaç ya da yoğun sıvı yönetimi gerekiyor",
+      "Hastanın durumu servis düzeyinde bakımla izlenemeyecek kadar ağır",
+      "Düzelme ya da iyileşme olasılığı hekim tarafından değerlendirildi",
+      "Hasta ya da yasal temsilcisi yoğun bakım yatışı hakkında bilgilendirildi",
+      "Kabul kararı hekim tarafından dosyaya yazıldı"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Kabul değerlendirmesi",
+     "alanlar": [
+      "Kabul eden hekim|",
+      "Kabul skoru (APACHE II / SOFA) YB.FR.05 ve YB.FR.06 formundadır|onay",
+      "İzolasyon gereksinimi|secim:Yok;Temas;Damlacık;Solunum;Koruyucu",
+      "Yatak no|",
+      "Not|uzun"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Çıkış ölçütleri (hekim işaretler)",
+     "olcek": "evet",
+     "maddeler": [
+      "Yaşamsal bulgular desteksiz ya da servis düzeyinde destekle stabil",
+      "Vazoaktif ilaç ve yoğun monitörizasyon ihtiyacı sona erdi",
+      "Hava yolu güvenli; mekanik ventilasyon gerekmiyor ya da evde/serviste sürdürülecek",
+      "Alıcı birimde yatak ve bakım kapasitesi teyit edildi",
+      "Çıkış kararı hekim tarafından dosyaya yazıldı",
+      "Hasta ve yakını çıkış hakkında bilgilendirildi",
+      "Sözlü ve yazılı teslim yapıldı"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Çıkış bilgileri",
+     "alanlar": [
+      "Çıkış tarihi|tarih",
+      "Çıkış saati|saat",
+      "Çıkış şekli|secim:Servise nakil;Kurum dışına sevk;Taburcu;Ölüm;Hasta isteğiyle ayrılma",
+      "Gidilen birim / kurum|",
+      "Çıkıştan sonraki 48 saat içinde yeniden yatış|secim:Hayır;Evet"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Sorumlu hekim",
+      "Sorumlu hemşire"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "YB.FR.02",
+   "ad": "Yoğun Bakım Günlük Hasta İzlem Çizelgesi (24 Saat)",
+   "birim": [
+    "ybu"
+   ],
+   "doldur": "gunluk",
+   "takip": "yok",
+   "oncelik": 1,
+   "hasta": true,
+   "yon": "yatay",
+   "sorumlu": "Hasta bakan hemşire",
+   "amac": "Hastanın yaşam bulguları ile sıvı alım-çıkışının saat saat izlenip hekimin kararına dayanak olmasını sağlar.",
+   "dayanak": [
+    "SYB01"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Hasta bilgileri",
+     "alanlar": [
+      "Ad soyad|",
+      "Protokol no|",
+      "Yatak no|",
+      "Tarih|tarih",
+      "Vücut ağırlığı (kg)|sayi",
+      "Alerji|",
+      "İzolasyon|secim:Yok;Temas;Damlacık;Solunum;Koruyucu",
+      "Hekimin belirlediği uyarı sınırları|uzun"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Saatlik izlem",
+     "sutunlar": [
+      "Saat|saat",
+      "Nabız (/dk)|sayi",
+      "Kan basıncı|",
+      "SpO2 (%)|sayi",
+      "Solunum (/dk)|sayi",
+      "Ateş (°C)|sayi",
+      "GKS|sayi",
+      "Alınan sıvı (ml)|sayi",
+      "İdrar (ml)|sayi",
+      "Diğer çıkış (ml)|sayi",
+      "Not|",
+      "Paraf|"
+     ],
+     "satir": 24
+    },
+    {
+     "tip": "alan",
+     "baslik": "24 saatlik özet",
+     "alanlar": [
+      "Toplam alınan (ml)|sayi",
+      "Toplam çıkan (ml)|sayi",
+      "Sıvı bakiyesi (ml)|sayi",
+      "Vardiyada bildirilen önemli durum|uzun"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Gündüz hemşiresi",
+      "Akşam hemşiresi",
+      "Gece hemşiresi"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "YB.FR.03",
+   "ad": "Sedasyon-Ajitasyon (RASS) ve Ağrı (CPOT/NRS) İzlem Formu",
+   "birim": [
+    "ybu"
+   ],
+   "doldur": "vardiya",
+   "takip": "yok",
+   "oncelik": 1,
+   "hasta": true,
+   "yon": "yatay",
+   "sorumlu": "Hasta bakan hemşire",
+   "amac": "Sedasyon derinliği ve ağrı düzeyinin ölçekle izlenip hedefe ulaşılıp ulaşılmadığının kayda geçmesini sağlar.",
+   "dayanak": [
+    "SYB01"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Hasta bilgileri",
+     "alanlar": [
+      "Ad soyad|",
+      "Protokol no|",
+      "Yatak no|",
+      "Hekimin belirlediği hedef RASS|secim:+1;0;-1;-2;-3;-4;-5",
+      "Sedatif / analjezik ilaçlar|uzun"
+     ]
+    },
+    {
+     "tip": "tablo",
+     "baslik": "RASS (Richmond Ajitasyon-Sedasyon Ölçeği)",
+     "sutunlar": [
+      "Puan",
+      "Tanım"
+     ],
+     "satirlar": [
+      [
+       "+4",
+       "Saldırgan, personel için tehlike oluşturuyor"
+      ],
+      [
+       "+3",
+       "Çok ajite; tüp ya da kateterini çekiyor"
+      ],
+      [
+       "+2",
+       "Ajite; sık amaçsız hareket, ventilatörle uyumsuz"
+      ],
+      [
+       "+1",
+       "Huzursuz; hareketleri saldırgan değil"
+      ],
+      [
+       "0",
+       "Uyanık ve sakin"
+      ],
+      [
+       "-1",
+       "Uykulu; sesle uyanıyor, göz teması 10 sn'den uzun"
+      ],
+      [
+       "-2",
+       "Hafif sedasyon; sesle göz teması 10 sn'den kısa"
+      ],
+      [
+       "-3",
+       "Orta sedasyon; sesle hareket var, göz teması yok"
+      ],
+      [
+       "-4",
+       "Derin sedasyon; sese yanıt yok, fiziksel uyarana hareket var"
+      ],
+      [
+       "-5",
+       "Uyandırılamaz; ses ve fiziksel uyarana yanıt yok"
+      ]
+     ]
+    },
+    {
+     "tip": "olcek",
+     "baslik": "CPOT (iletişim kuramayan hastada ağrı)",
+     "maddeler": [
+      {
+       "soru": "Yüz ifadesi",
+       "secenek": [
+        [
+         "Gevşek, doğal",
+         0
+        ],
+        [
+         "Gergin (kaşlar çatık, göz çevresi kasılı)",
+         1
+        ],
+        [
+         "Yüzünü buruşturuyor, gözler sıkı kapalı",
+         2
+        ]
+       ]
+      },
+      {
+       "soru": "Vücut hareketleri",
+       "secenek": [
+        [
+         "Hareketsiz ya da normal pozisyonda",
+         0
+        ],
+        [
+         "Korumacı (ağrılı bölgeyi tutuyor, dokunuyor)",
+         1
+        ],
+        [
+         "Huzursuz, tüp çekiyor, yataktan kalkmaya çalışıyor",
+         2
+        ]
+       ]
+      },
+      {
+       "soru": "Kas gerginliği (pasif fleksiyon-ekstansiyonda)",
+       "secenek": [
+        [
+         "Direnç yok, gevşek",
+         0
+        ],
+        [
+         "Dirençli, gergin",
+         1
+        ],
+        [
+         "Çok dirençli, hareket zor",
+         2
+        ]
+       ]
+      },
+      {
+       "soru": "Ventilatör uyumu (entübe) ya da ses çıkarma (ekstübe)",
+       "secenek": [
+        [
+         "Alarm yok, rahat ventile / normal konuşuyor ya da sessiz",
+         0
+        ],
+        [
+         "Öksürük var ama tolere ediyor / iç çekiyor, inliyor",
+         1
+        ],
+        [
+         "Ventilatörle savaşıyor / bağırıyor, ağlıyor",
+         2
+        ]
+       ]
+      }
+     ],
+     "yorum": [
+      [
+       0,
+       2,
+       "Ağrı olası değil; izlemeye devam"
+      ],
+      [
+       3,
+       8,
+       "Ağrı olası; hekime bildir, analjezi uygula ve yeniden değerlendir"
+      ]
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "İzlem kaydı",
+     "sutunlar": [
+      "Tarih|tarih",
+      "Saat|saat",
+      "RASS|secim:+4;+3;+2;+1;0;-1;-2;-3;-4;-5",
+      "Ağrı ölçeği|secim:CPOT;NRS (0-10)",
+      "Ağrı puanı|sayi",
+      "Yapılan müdahale",
+      "Müdahale sonrası puan|sayi",
+      "Paraf"
+     ],
+     "satir": 16
+    },
+    {
+     "tip": "metin",
+     "baslik": "Kullanım notu",
+     "paragraf": [
+      "NRS yalnızca kendini ifade edebilen hastada kullanılır (0 ağrı yok, 10 dayanılmaz ağrı). Müdahaleden sonra ağrı puanı hemşire tarafından yeniden ölçülür; süre kurum ağrı protokolüne göre: …… dakika. RASS hedefinden sapma hekime bildirilir."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "YB.FR.04",
+   "ad": "Glasgow Koma Skalası Kayıt Formu",
+   "birim": [
+    "ybu"
+   ],
+   "doldur": "vardiya",
+   "takip": "yok",
+   "oncelik": 1,
+   "hasta": true,
+   "sorumlu": "Hasta bakan hemşire / hekim",
+   "amac": "Hastanın bilinç düzeyinin standart ölçekle izlenmesini ve değişimin erken fark edilmesini sağlar.",
+   "dayanak": [
+    "SYB01"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Hasta bilgileri",
+     "alanlar": [
+      "Ad soyad|",
+      "Protokol no|",
+      "Yatak no|",
+      "Tanı|"
+     ]
+    },
+    {
+     "tip": "olcek",
+     "baslik": "Glasgow Koma Skalası",
+     "maddeler": [
+      {
+       "soru": "Göz açma",
+       "secenek": [
+        [
+         "Kendiliğinden",
+         4
+        ],
+        [
+         "Sesle",
+         3
+        ],
+        [
+         "Ağrılı uyaranla",
+         2
+        ],
+        [
+         "Yok",
+         1
+        ]
+       ]
+      },
+      {
+       "soru": "Sözel yanıt",
+       "secenek": [
+        [
+         "Oryante, uygun konuşuyor",
+         5
+        ],
+        [
+         "Konfüze",
+         4
+        ],
+        [
+         "Uygunsuz kelimeler",
+         3
+        ],
+        [
+         "Anlaşılmaz sesler",
+         2
+        ],
+        [
+         "Yok",
+         1
+        ]
+       ]
+      },
+      {
+       "soru": "Motor yanıt",
+       "secenek": [
+        [
+         "Emirlere uyuyor",
+         6
+        ],
+        [
+         "Ağrıyı lokalize ediyor",
+         5
+        ],
+        [
+         "Ağrıdan çekiyor",
+         4
+        ],
+        [
+         "Anormal fleksiyon",
+         3
+        ],
+        [
+         "Ekstansiyon",
+         2
+        ],
+        [
+         "Yok",
+         1
+        ]
+       ]
+      }
+     ],
+     "yorum": [
+      [
+       3,
+       8,
+       "Ağır bilinç bozukluğu"
+      ],
+      [
+       9,
+       12,
+       "Orta düzeyde bilinç bozukluğu"
+      ],
+      [
+       13,
+       15,
+       "Hafif bilinç bozukluğu ya da normal"
+      ]
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Kullanım notu",
+     "paragraf": [
+      "Entübe ya da trakeostomili hastada sözel yanıt değerlendirilemez; sözel bölüm kurumda belirlenen gösterimle (ör. T harfi) yazılır ve toplam puan bu not belirtilerek yorumlanır. Sedatif ilaç etkisi varsa forma yazılır."
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Seri izlem kaydı",
+     "sutunlar": [
+      "Tarih|tarih",
+      "Saat|saat",
+      "Göz|sayi",
+      "Sözel|sayi",
+      "Motor|sayi",
+      "Toplam|sayi",
+      "Pupiller (sağ/sol)",
+      "Paraf"
+     ],
+     "satir": 16
+    }
+   ]
+  },
+  {
+   "kod": "YB.FR.05",
+   "ad": "APACHE II Skor Kayıt Formu",
+   "birim": [
+    "ybu"
+   ],
+   "doldur": "islem",
+   "takip": "yok",
+   "oncelik": 1,
+   "hasta": true,
+   "sorumlu": "Sorumlu hekim",
+   "amac": "Hastanın kabuldeki hastalık şiddetinin kayda geçmesini ve tahmini ölüm oranının belirlenmesini sağlar.",
+   "dayanak": [
+    "SYB08"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Hasta bilgileri",
+     "alanlar": [
+      "Ad soyad|",
+      "Protokol no|",
+      "Yoğun bakım kabul tarihi|tarih",
+      "Skoru hesaplayan hekim|",
+      "Hesaplama tarihi|tarih",
+      "Kabul türü|secim:Cerrahi dışı;Elektif ameliyat sonrası;Acil ameliyat sonrası"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Akut fizyoloji parametreleri (kabulden sonraki ilk 24 saatin en kötü değeri)",
+     "sutunlar": [
+      "Parametre",
+      "En kötü değer",
+      "Puan|sayi"
+     ],
+     "satirlar": [
+      "Rektal ısı (°C)",
+      "Ortalama arter basıncı (mmHg)",
+      "Kalp hızı (/dk)",
+      "Solunum sayısı (/dk)",
+      "Oksijenasyon (FiO2 0,5 ve üzeriyse A-aDO2; altındaysa PaO2)",
+      "Arter pH (yoksa serum HCO3)",
+      "Serum sodyum",
+      "Serum potasyum",
+      "Serum kreatinin (akut böbrek yetmezliğinde puan iki katı)",
+      "Hematokrit",
+      "Lökosit",
+      "Glasgow koma puanı (15 eksi hastanın GKS değeri)"
+     ]
+    },
+    {
+     "tip": "tablo",
+     "baslik": "Yaş puanı",
+     "sutunlar": [
+      "Yaş",
+      "Puan"
+     ],
+     "satirlar": [
+      [
+       "44 ve altı",
+       "0"
+      ],
+      [
+       "45–54",
+       "2"
+      ],
+      [
+       "55–64",
+       "3"
+      ],
+      [
+       "65–74",
+       "5"
+      ],
+      [
+       "75 ve üzeri",
+       "6"
+      ]
+     ]
+    },
+    {
+     "tip": "tablo",
+     "baslik": "Kronik sağlık puanı",
+     "sutunlar": [
+      "Durum",
+      "Puan"
+     ],
+     "satirlar": [
+      [
+       "Ciddi organ yetmezliği ya da bağışıklık yetmezliği öyküsü yok",
+       "0"
+      ],
+      [
+       "Öykü var; elektif ameliyat sonrası",
+       "2"
+      ],
+      [
+       "Öykü var; ameliyat olmamış ya da acil ameliyat sonrası",
+       "5"
+      ]
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Toplam puan",
+     "alanlar": [
+      "Akut fizyoloji puanı toplamı|sayi",
+      "Yaş puanı|sayi",
+      "Kronik sağlık puanı|sayi",
+      "TOPLAM APACHE II puanı|sayi",
+      "Tahmini ölüm oranı (%) (kurumun kullandığı hesaplama aracına göre)|sayi",
+      "Parametre puanları kurumda kullanılan güncel APACHE II puanlama kılavuzundan okundu|onay",
+      "Değerlendirilemeyen parametre ve nedeni|uzun"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Skoru hesaplayan hekim"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "YB.FR.06",
+   "ad": "SOFA (Organ Yetmezliği) Skor Kayıt Formu",
+   "birim": [
+    "ybu"
+   ],
+   "doldur": "gunluk",
+   "takip": "yok",
+   "oncelik": 1,
+   "hasta": true,
+   "sorumlu": "Sorumlu hekim / yoğun bakım hemşiresi",
+   "amac": "Altı organ sisteminin işlev bozukluğunun puanla izlenip sepsis ve organ yetmezliğinin kötüleşmesinin erken fark edilmesini sağlar.",
+   "dayanak": [
+    "SYB09"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Hasta bilgileri",
+     "alanlar": [
+      "Ad soyad|",
+      "Protokol no|",
+      "Değerlendirme tarihi|tarih",
+      "Değerlendirme saati|saat",
+      "Değerlendiren|"
+     ]
+    },
+    {
+     "tip": "olcek",
+     "baslik": "SOFA puanlaması (ilgili aralığı işaretleyin; her sistemde en kötü değer)",
+     "maddeler": [
+      {
+       "soru": "Solunum: PaO2/FiO2 (mmHg)",
+       "secenek": [
+        [
+         "400 ve üzeri",
+         0
+        ],
+        [
+         "400'ün altı",
+         1
+        ],
+        [
+         "300'ün altı",
+         2
+        ],
+        [
+         "200'ün altı ve solunum desteği var",
+         3
+        ],
+        [
+         "100'ün altı ve solunum desteği var",
+         4
+        ]
+       ]
+      },
+      {
+       "soru": "Koagülasyon: trombosit (x1000/µL)",
+       "secenek": [
+        [
+         "150 ve üzeri",
+         0
+        ],
+        [
+         "150'nin altı",
+         1
+        ],
+        [
+         "100'ün altı",
+         2
+        ],
+        [
+         "50'nin altı",
+         3
+        ],
+        [
+         "20'nin altı",
+         4
+        ]
+       ]
+      },
+      {
+       "soru": "Karaciğer: bilirubin (mg/dL)",
+       "secenek": [
+        [
+         "1,2'nin altı",
+         0
+        ],
+        [
+         "1,2–1,9",
+         1
+        ],
+        [
+         "2,0–5,9",
+         2
+        ],
+        [
+         "6,0–11,9",
+         3
+        ],
+        [
+         "12,0 ve üzeri",
+         4
+        ]
+       ]
+      },
+      {
+       "soru": "Kardiyovasküler (ilaç dozları mcg/kg/dk, en az 1 saat süreyle)",
+       "secenek": [
+        [
+         "Ortalama arter basıncı 70 mmHg ve üzeri",
+         0
+        ],
+        [
+         "Ortalama arter basıncı 70'in altı",
+         1
+        ],
+        [
+         "Dopamin 5 mcg/kg/dk ve altı ya da dobutamin (her doz)",
+         2
+        ],
+        [
+         "Dopamin 5'in üzeri ya da adrenalin ya da noradrenalin 0,1 ve altı",
+         3
+        ],
+        [
+         "Dopamin 15'in üzeri ya da adrenalin ya da noradrenalin 0,1'in üzeri",
+         4
+        ]
+       ]
+      },
+      {
+       "soru": "Sinir sistemi: Glasgow koma puanı",
+       "secenek": [
+        [
+         "15",
+         0
+        ],
+        [
+         "13–14",
+         1
+        ],
+        [
+         "10–12",
+         2
+        ],
+        [
+         "6–9",
+         3
+        ],
+        [
+         "6'nın altı",
+         4
+        ]
+       ]
+      },
+      {
+       "soru": "Böbrek: kreatinin (mg/dL) ya da idrar miktarı",
+       "secenek": [
+        [
+         "1,2'nin altı",
+         0
+        ],
+        [
+         "1,2–1,9",
+         1
+        ],
+        [
+         "2,0–3,4",
+         2
+        ],
+        [
+         "3,5–4,9 ya da idrar 500 mL/gün'ün altı",
+         3
+        ],
+        [
+         "5,0 ve üzeri ya da idrar 200 mL/gün'ün altı",
+         4
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Yorum",
+     "paragraf": [
+      "Toplam puan 0–24 arasındadır. Kabuldeki (bazal) değere göre iki ve üzeri puan artış, yeni organ işlev bozukluğu ya da sepsis açısından hekime bildirilir. Önceden organ hastalığı olan hastada bazal puan kayda geçirilir."
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Günlük SOFA takibi (sistem puanları)",
+     "sutunlar": [
+      "Tarih|tarih",
+      "Solunum|sayi",
+      "Koagülasyon|sayi",
+      "Karaciğer|sayi",
+      "Kardiyovasküler|sayi",
+      "Sinir sistemi|sayi",
+      "Böbrek|sayi",
+      "Toplam|sayi"
+     ],
+     "satir": 14
+    }
+   ]
+  },
+  {
+   "kod": "YB.FR.07",
+   "ad": "Yatak Başı Alarm ve Cihaz Güvenlik Kontrol Formu",
+   "birim": [
+    "ybu"
+   ],
+   "doldur": "gunluk",
+   "takip": "aylik",
+   "oncelik": 1,
+   "sorumlu": "Hasta bakan hemşire / sorumlu hemşire",
+   "amac": "Her yatağın başındaki monitör, alarm ve destek cihazlarının hasta güvenliği açısından hazır olduğunu güvenceye alır.",
+   "dayanak": [
+    "SYB03",
+    "SYB01"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Genel bilgiler",
+     "alanlar": [
+      "Ay / yıl|",
+      "Yatak no|",
+      "Birim|birim"
+     ]
+    },
+    {
+     "tip": "gunluk",
+     "baslik": "Günlük kontrol (her gün gündüz vardiyasında; sorun varsa not alın)",
+     "donem": "ay",
+     "maddeler": [
+      "Monitör açık ve ekranı okunabilir durumda",
+      "Alarm sesi açık ve odada duyulabilir düzeyde",
+      "Alarm sınırları hastanın durumuna göre ayarlı",
+      "Kapatılmış ya da süresiz susturulmuş alarm yok",
+      "EKG kabloları ve elektrotlar sağlam, yerinde",
+      "SpO2 probu yerinde ve ölçüm yeri değiştirilmiş",
+      "Cihaz fişleri kesintisiz güç kaynağına bağlı prizdedir",
+      "İnfüzyon ve şırınga pompaları alarmı çalışır, pil göstergesi dolu",
+      "Balon-valf-maske yatak başında, maskesi uygun boyutta",
+      "Oksijen çıkışı ve flowmetre çalışıyor",
+      "Vakum çıkışı ve aspiratör bağlantısı çalışıyor, kavanoz temiz",
+      "Yatak freni ve korkuluklar çalışıyor",
+      "Cihaz ve kablolarda kırık, çıplak tel ya da hasar yok",
+      "Kablo ve hortumlar yerde dolaşmıyor, takılma riski yok",
+      "Cihazlarda geçerli bakım ve kalibrasyon etiketi var"
+     ],
+     "alt": [
+      "Kontrol eden (paraf)",
+      "Sorumlu hemşire (paraf)"
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Açıklama",
+     "paragraf": [
+      "Arızalı cihaz, üzerine arıza etiketi asılarak kullanımdan çekilir ve biyomedikal birimine bildirilir."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "YB.FR.08",
+   "ad": "Ventilatör Günlük Kontrol Formu",
+   "birim": [
+    "ybu"
+   ],
+   "doldur": "vardiya",
+   "takip": "aylik",
+   "oncelik": 1,
+   "yon": "yatay",
+   "sorumlu": "Hasta bakan hemşire / solunum terapisti",
+   "amac": "Mekanik ventilatör ayarlarının, devre güvenliğinin ve alarmların her vardiyada kontrol edilip kaydedilmesini sağlar.",
+   "dayanak": [
+    "SYB01",
+    "SYB03",
+    "SYB12"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Cihaz ve yatak bilgileri",
+     "alanlar": [
+      "Ventilatör marka/model|",
+      "Demirbaş / seri no|",
+      "Yatak no|",
+      "Başlangıç tarihi|tarih",
+      "Ventilasyon türü|secim:İnvaziv;Noninvaziv;Trakeostomi"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Vardiya kontrol kaydı (hasta kimliği için Protokol no yazın)",
+     "sutunlar": [
+      "Tarih|tarih",
+      "Saat|saat",
+      "Protokol no",
+      "Mod ve FiO2 / PEEP",
+      "Kaf basıncı (cmH2O)|sayi",
+      "Tüp seviyesi ve sabitleme|secim:Uygun;Uygun değil",
+      "Devre ve filtre|secim:Uygun;Değiştirildi;Sorunlu",
+      "Alarm sınırları|secim:Ayarlı;Ayarlı değil",
+      "Isıtıcı-nemlendirici / su|secim:Uygun;Sorunlu",
+      "Paraf"
+     ],
+     "satir": 21
+    },
+    {
+     "tip": "metin",
+     "baslik": "Açıklama",
+     "paragraf": [
+      "Kaf basıncı genel kabul görmüş aralık olan 20–30 cmH2O içinde tutulur; hekimin farklı hedefi varsa forma yazılır. Devre değişim aralığı üretici talimatına ve Enfeksiyon Kontrol Komitesi kararına göre: …… . Ventilatör ilişkili pnömoni önleme demeti (baş yüksekliği, ağız bakımı, sedasyon tatili vb.) Enfeksiyon Kontrol klasöründeki VİP demet formu ile izlenir; burada yeniden kayıt tutulmaz."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "YB.FR.09",
+   "ad": "Yoğun Bakım Günlük Hedef Listesi",
+   "birim": [
+    "ybu"
+   ],
+   "doldur": "gunluk",
+   "takip": "yok",
+   "oncelik": 2,
+   "hasta": true,
+   "sorumlu": "Sorumlu hekim / hasta bakan hemşire",
+   "amac": "Günlük vizitte hekim, hemşire ve ekibin her hasta için aynı hedefleri konuşmasını ve gözden kaçan işlem kalmamasını sağlar.",
+   "dayanak": [
+    "SYB01",
+    "SYB09"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Hasta bilgileri",
+     "alanlar": [
+      "Ad soyad|",
+      "Protokol no|",
+      "Yatak no|",
+      "Tarih|tarih",
+      "Vizit saati|saat",
+      "Bugünkü ana hedef|uzun"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Vizitte konuşuldu mu",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Hedef sedasyon düzeyi (RASS) belirlendi",
+      "Ağrı kontrolü ve analjezi planı gözden geçirildi",
+      "Mekanik ventilasyondaysa ventilatörden ayırma uygunluğu değerlendirildi",
+      "Sıvı dengesi ve günlük sıvı hedefi belirlendi",
+      "Beslenme yolu ve beslenme planı gözden geçirildi",
+      "Gereksiz ilaçlar ve antibiyotik süresi gözden geçirildi",
+      "Takılı her kateter ve sonda için devamının gerekliliği tartışıldı",
+      "Basınç yarası riski ve pozisyon planı gözden geçirildi",
+      "Mobilizasyon ya da fizyoterapi planı belirlendi",
+      "Laboratuvar ve görüntüleme istemleri planlandı",
+      "SOFA skoru güncellendi",
+      "Hasta yakını bilgilendirme zamanı belirlendi"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Notlar",
+     "alanlar": [
+      "Planlanan işlemler|uzun",
+      "Konsültasyonlar|uzun",
+      "Vizite katılanlar|"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "YB.FR.10",
+   "ad": "Hasta Yakını Bilgilendirme ve Ziyaret Kayıt Formu",
+   "birim": [
+    "ybu"
+   ],
+   "doldur": "gunluk",
+   "takip": "yok",
+   "oncelik": 2,
+   "hasta": true,
+   "yon": "yatay",
+   "sorumlu": "Sorumlu hekim / hemşire",
+   "amac": "Hasta yakınlarına yapılan bilgilendirmenin, ziyaret kurallarının anlatıldığının ve iletişim bilgisinin yazılı kaydını sağlar.",
+   "dayanak": [
+    "SYB01",
+    "SYB04"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Hasta bilgileri",
+     "alanlar": [
+      "Hasta ad soyad|",
+      "Protokol no|",
+      "Bilgi verilmesini istediği kişiler|uzun",
+      "Yakın iletişim telefonu|",
+      "Ziyaret kuralları anlatıldı ve yazılı bilgi verildi|onay",
+      "Bekleme odası ve görüşme saatleri anlatıldı|onay"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Bilgilendirme kaydı",
+     "sutunlar": [
+      "Tarih|tarih",
+      "Saat|saat",
+      "Bilgi alan yakın (ad / yakınlık)",
+      "Bilgi veren",
+      "Verilen bilgi özeti",
+      "Yakının soru ve istekleri",
+      "Yakın imzası",
+      "Veren paraf"
+     ],
+     "satir": 12
+    }
+   ]
+  },
+  {
+   "kod": "YB.FR.11",
+   "ad": "Planlanmamış Ekstübasyon ve Kateter Çıkması Olay Kaydı",
+   "birim": [
+    "ybu"
+   ],
+   "doldur": "olay",
+   "takip": "yok",
+   "oncelik": 1,
+   "sorumlu": "Olayı gören hemşire / sorumlu hekim",
+   "amac": "Planlanmamış tüp ve kateter çıkmalarının nedeniyle birlikte kayda geçip önlemlerin geliştirilmesini sağlar.",
+   "dayanak": [
+    "SYB12",
+    "SYB01"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Olay bilgileri",
+     "alanlar": [
+      "Protokol no|",
+      "Olay tarihi|tarih",
+      "Olay saati|saat",
+      "Vardiya|secim:Gündüz;Akşam;Gece",
+      "Olay türü|secim:Planlanmamış ekstübasyon;Trakeostomi kanülü çıkması;Santral kateter çıkması;Arter kateteri çıkması;Üriner sonda çıkması;Nazogastrik sonda çıkması;Dren çıkması;Diğer",
+      "Hasta o sırada|secim:Sedatize;Ajite;Uyanık ve sakin;Bilinçsiz",
+      "Hasta bağlanmış mıydı|secim:Hayır;Evet (fiziksel kısıtlama)",
+      "Tüp / kateter sabitleme|secim:Uygun;Gevşek;Yapışkan kirli;Sabitleme yoktu",
+      "Çıkarmayı kim yaptı|secim:Hasta kendisi;Bakım sırasında kazara;Pozisyon değişimi;Nakil sırasında;Bilinmiyor"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Sonuç ve yapılan işlem",
+     "alanlar": [
+      "Hekim bilgilendirildi mi|secim:Evet;Hayır",
+      "Yeniden takıldı / entübe edildi mi|secim:Evet;Hayır",
+      "Hastada zarar oluştu mu|secim:Yok;Hafif;Orta;Ciddi",
+      "Zarar açıklaması|uzun",
+      "Hasta yakını bilgilendirildi|secim:Evet;Hayır",
+      "İstenmeyen olay bildirim formu dolduruldu|onay",
+      "Olası neden|uzun",
+      "Alınan önlem / öneri|uzun"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Bildiren",
+      "Sorumlu hemşire",
+      "Sorumlu hekim"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "YB.FR.12",
+   "ad": "Yoğun Bakım Ünitesi Birim Denetim Formu",
+   "birim": [
+    "ybu"
+   ],
+   "doldur": "6aylik",
+   "takip": "6aylik",
+   "oncelik": 1,
+   "sorumlu": "Denetleyen kalite / enfeksiyon kontrol hemşiresi",
+   "amac": "Yoğun bakım ünitesinin fiziki, donanım, güvenlik ve kayıt uyumunun yılda iki kez gözle denetlenmesini sağlar.",
+   "dayanak": [
+    "SYB02",
+    "SYB03",
+    "SYB04",
+    "SYB05",
+    "SYB06",
+    "SYB07",
+    "SYB10"
+   ],
+   "mevzuat": "Yataklı Tedavi Kurumları Enfeksiyon Kontrol Yönetmeliği md. 9 (yüksek riskli birimlerin altı ayda bir denetimi)",
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Denetim bilgileri",
+     "alanlar": [
+      "Denetim tarihi|tarih",
+      "Birim|birim",
+      "Denetleyen(ler)|",
+      "Denetim saati|saat"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "A. Fiziki yapı ve ortam",
+     "olcek": "uygun",
+     "maddeler": [
+      "Zemin, duvar ve tavan yüzeyleri temiz, çatlaksız ve silinebilir durumda",
+      "Yatakların tamamı hemşire istasyonundan görülebilecek şekilde konumlu",
+      "Odada sıcaklık 22–26 °C aralığında",
+      "Odada bağıl nem %30–60 aralığında",
+      "İzolasyon odası kullanıma hazır, kapısı kapalı tutuluyor",
+      "Hasta yakınları bekleme ve görüşme odası kullanıma açık ve temiz",
+      "Kirli malzeme ve atık geçici bekletme alanı hasta bakım ve ilaç hazırlama alanından ayrı",
+      "İlaç ve infüzyon hazırlama alanı temiz ve düzenli",
+      "Yataklar arası mahremiyet paravanı ya da perdesi var ve temiz",
+      "Havalandırma filtresi ve bakım kaydı güncel"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "B. Hasta başı donanım ve güvenlik",
+     "olcek": "uygun",
+     "maddeler": [
+      "Her yatak başında oksijen, vakum ve basınçlı hava çıkışı çalışıyor",
+      "Her ventilatörlü yatakta balon-valf-maske hazır",
+      "Cihaz prizleri kesintisiz güç kaynağına bağlı",
+      "Hasta başı panel kontrol kaydı (YB.FR.15) güncel",
+      "Yatak başı alarm ve cihaz kontrol formu (YB.FR.07) güncel",
+      "Acil araba mühürlü ve günlük kontrol kaydı (YB.FR.13) güncel",
+      "Defibrilatör çalışır durumda, test kaydı var",
+      "Transport ventilatörü, monitörü ve oksijen tüpü hazır",
+      "Tüm cihazlarda geçerli bakım ve kalibrasyon etiketi var"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "C. Enfeksiyon önleme ve çalışma düzeni",
+     "olcek": "uygun",
+     "maddeler": [
+      "Lavabolarda sıvı sabun ve kâğıt havlu mevcut",
+      "Her hasta bakım alanında el antiseptiği erişilebilir mesafede ve dolu",
+      "Hasta bakım alanında takı ya da yapay tırnak kullanan personel yok",
+      "İzolasyon gerektiren hastanın kapısında izolasyon kartı asılı",
+      "Atıklar renk kodlu torbalarda ayrıştırılıyor",
+      "İlaç buzdolabı sıcaklık takibi yapılıyor",
+      "Ünite içinde yiyecek ve içecek bulunmuyor"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "D. Kayıt ve süreç uyumu",
+     "olcek": "evet",
+     "maddeler": [
+      "Hasta dosyalarında kabul kriter formu doldurulmuş",
+      "Tüm hastalarda hastalık şiddeti skoru kayıtlı",
+      "Sedasyon ve ağrı izlem formları doldurulmuş",
+      "Planlanmamış ekstübasyon ve kateter çıkmaları bildirilmiş",
+      "Ünite içi yıllık gürültü ölçümü yapılmış",
+      "Ünite yıllık eğitim planı güncel"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Sonuç",
+     "alanlar": [
+      "Bulunan uygunsuzluklar ve önerilen düzeltici faaliyet|uzun",
+      "DÖF açıldı mı|secim:Evet;Hayır",
+      "Sonuç Enfeksiyon Kontrol Komitesi'ne sunulacak mı|secim:Evet;Hayır"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Denetleyen",
+      "Birim sorumlusu"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "YB.FR.13",
+   "ad": "Yoğun Bakım Yedek Ekipman ve Acil Araba Günlük Kontrol Formu",
+   "birim": [
+    "ybu"
+   ],
+   "doldur": "gunluk",
+   "takip": "aylik",
+   "oncelik": 1,
+   "sorumlu": "Sorumlu hemşire / görevli hemşire",
+   "amac": "Acil durumda ihtiyaç duyulacak yedek cihaz ve malzemelerin her gün hazır olduğunu kayıt altına alır.",
+   "dayanak": [
+    "SYB10",
+    "SYB03"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Genel bilgiler",
+     "alanlar": [
+      "Ay / yıl|",
+      "Birim|birim"
+     ]
+    },
+    {
+     "tip": "gunluk",
+     "baslik": "Günlük kontrol",
+     "donem": "ay",
+     "maddeler": [
+      "Acil araba kilit ya da mührü sağlam",
+      "Defibrilatör açılıyor, pili şarjlı, pedleri son kullanma tarihli",
+      "Acil ilaçlar eksiksiz ve son kullanma tarihleri geçmemiş",
+      "Entübasyon seti eksiksiz, laringoskop ışığı yanıyor",
+      "Çeşitli boylarda tüp, maske ve airway yeterli",
+      "Yedek ventilatör çalışır durumda ve devresi hazır",
+      "Yedek monitör ya da transport monitörü şarjlı",
+      "Yedek infüzyon ve şırınga pompası şarjlı",
+      "Yedek balon-valf-maske ve oksijen bağlantısı hazır",
+      "Taşınabilir oksijen tüpü dolu ve basınç göstergesi yeşil bölgede",
+      "Taşınabilir aspiratör çalışıyor",
+      "Yedek oksijen ve vakum çıkış aparatları yerinde",
+      "Acil durum el feneri ve yedek pil bulunuyor",
+      "Eksik malzeme tamamlandı"
+     ],
+     "alt": [
+      "Kontrol eden (paraf)",
+      "Sorumlu hemşire (haftalık paraf)"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "YB.FR.14",
+   "ad": "Yoğun Bakım Hasta Transfer Kontrol Formu",
+   "birim": [
+    "ybu"
+   ],
+   "doldur": "islem",
+   "takip": "yok",
+   "oncelik": 1,
+   "hasta": true,
+   "sorumlu": "Transfere eşlik eden hemşire / hekim",
+   "amac": "Hasta ünite dışına çıkarılırken ekipman, personel ve bilgi devrinin eksiksiz yapıldığını belgeler.",
+   "dayanak": [
+    "SYB10"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Transfer bilgileri",
+     "alanlar": [
+      "Ad soyad|",
+      "Protokol no|",
+      "Tarih|tarih",
+      "Çıkış saati|saat",
+      "Gidilen yer|",
+      "Transfer nedeni|secim:Görüntüleme;Ameliyat / işlem;Servis;Başka hastane;Diğer",
+      "Transferi onaylayan hekim|"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Transfer öncesi kontrol",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Hasta kimliği bileklikten doğrulandı",
+      "Alıcı birim telefonla bilgilendirildi ve hazır olduğu teyit edildi",
+      "Hava yolu, damar yolu, dren ve sondalar sabitlendi",
+      "Transport ventilatörü ve devresi hazırlandı",
+      "Transport monitörü şarjlı ve hastaya bağlandı",
+      "Oksijen tüpü yolculuk süresine yetecek miktarda dolu",
+      "Balon-valf-maske hastanın yanında",
+      "Aspiratör hazır",
+      "Entübasyon seti ve acil ilaç çantası hazır",
+      "İnfüzyon pompaları şarjlı; ilaçlar hekimle gözden geçirildi",
+      "Eşlik edecek personel belirlendi",
+      "Dosya, görüntüleme ve ilaç listesi hazırlandı",
+      "Hasta yakını bilgilendirildi"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Yolculuk ve teslim sırasındaki izlem",
+     "sutunlar": [
+      "Saat|saat",
+      "Nabız (/dk)|sayi",
+      "Kan basıncı",
+      "SpO2 (%)|sayi",
+      "Not"
+     ],
+     "satir": 4
+    },
+    {
+     "tip": "alan",
+     "baslik": "Teslim",
+     "alanlar": [
+      "Yolculuk sırasında olay oldu mu|secim:Hayır;Evet",
+      "Olay açıklaması|uzun",
+      "Teslim alan kişi|",
+      "Teslim saati|saat"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Teslim eden hemşire",
+      "Teslim alan",
+      "Sorumlu hekim"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "YB.FR.15",
+   "ad": "Yoğun Bakım Ortam Sıcaklık-Nem ve Hasta Başı Panel Kontrol Çizelgesi",
+   "birim": [
+    "ybu"
+   ],
+   "doldur": "gunluk",
+   "takip": "aylik",
+   "oncelik": 2,
+   "sorumlu": "Görevli hemşire",
+   "amac": "Ünite ortam koşullarının ve tıbbi gaz panellerinin düzenli ölçülüp kayda geçmesini sağlar.",
+   "dayanak": [
+    "SYB03",
+    "SYB05"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Genel bilgiler",
+     "alanlar": [
+      "Ay / yıl|",
+      "Birim|birim",
+      "Ölçüm cihazı ve kalibrasyon tarihi|",
+      "Birimin hedef sıcaklık aralığı: 22–26 °C; bağıl nem %30–60. Dışına çıkılırsa teknik servis bilgilendirilir.|onay"
+     ]
+    },
+    {
+     "tip": "gunluk",
+     "baslik": "Günlük ölçüm (sayısal değeri yazın)",
+     "donem": "ay",
+     "deger": true,
+     "maddeler": [
+      "Sabah sıcaklık (°C)",
+      "Akşam sıcaklık (°C)",
+      "Sabah bağıl nem (%)",
+      "Akşam bağıl nem (%)"
+     ],
+     "alt": [
+      "Ölçen (paraf)",
+      "Kontrol eden (haftalık paraf)"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Hasta başı panel kontrolü (oksijen, vakum, hava, priz)",
+     "sutunlar": [
+      "Tarih|tarih",
+      "Yatak no",
+      "Oksijen|secim:Çalışıyor;Arızalı",
+      "Vakum|secim:Çalışıyor;Arızalı",
+      "Basınçlı hava|secim:Çalışıyor;Arızalı",
+      "Priz ve kesintisiz güç|secim:Uygun;Arızalı",
+      "Teknik servise bildirildi|secim:Hayır;Evet",
+      "Paraf"
+     ],
+     "satir": 12
+    }
+   ]
+  },
+  {
+   "kod": "YB.FR.16",
+   "ad": "Yoğun Bakım Gürültü Ölçüm Kayıt Formu",
+   "birim": [
+    "ybu"
+   ],
+   "doldur": "yillik",
+   "takip": "yillik",
+   "oncelik": 2,
+   "sorumlu": "Kalite birimi / iş sağlığı ve güvenliği uzmanı",
+   "amac": "Ünite gürültü düzeyinin yılda bir ve değişiklik sonrası kalibre cihazla ölçülmesini ve önlemlerin kaydını sağlar.",
+   "dayanak": [
+    "SYB07"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Ölçüm bilgileri",
+     "alanlar": [
+      "Ölçüm tarihi|tarih",
+      "Birim|birim",
+      "Ölçüm cihazı ve kalibrasyon tarihi|",
+      "Ölçüm nedeni|secim:Yıllık planlı;Personel sayısı değişti;Cihaz sayısı değişti;Çevresel değişiklik;Şikâyet",
+      "Kurum hedef değeri (dB(A))|"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Ölçüm kaydı (yoğun ve sakin saatleri içerecek şekilde farklı zamanlarda)",
+     "sutunlar": [
+      "Gün|",
+      "Saat|saat",
+      "Ölçüm noktası",
+      "Ölçülen dB(A)|sayi",
+      "Gürültü kaynağı",
+      "Ölçen"
+     ],
+     "satir": 10
+    },
+    {
+     "tip": "alan",
+     "baslik": "Değerlendirme",
+     "alanlar": [
+      "Hedef değerin aşıldığı noktalar|uzun",
+      "Alınan / planlanan önlemler|uzun"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Ölçümü yapan",
+      "Birim sorumlusu"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "YB.FR.17",
+   "ad": "Yoğun Bakım Aylık Gösterge Özet Formu",
+   "birim": [
+    "ybu"
+   ],
+   "doldur": "aylik",
+   "takip": "aylik",
+   "oncelik": 1,
+   "sorumlu": "Sorumlu hemşire / sorumlu hekim",
+   "amac": "Yoğun bakım ünitesinin aylık hasta sayıları ve kalite göstergesi verilerinin kalite birimine tek formla iletilmesini sağlar.",
+   "dayanak": [
+    "SYB08",
+    "SYB12",
+    "SYB09"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Dönem verisi",
+     "alanlar": [
+      "Ay / yıl|",
+      "Birim|birim",
+      "Aylık yatan hasta sayısı|sayi",
+      "Toplam hasta yatış günü|sayi",
+      "Ölen hasta sayısı|sayi",
+      "Yoğun bakımda yeni gelişen basınç yarası olan hasta sayısı|sayi",
+      "Yoğun bakıma 48 saat içinde yeniden yatan hasta sayısı|sayi",
+      "Planlanmamış ekstübasyon sayısı|sayi",
+      "Planlanmamış kateter / sonda çıkması sayısı|sayi",
+      "Beyin ölümü açısından değerlendirilen hasta sayısı|sayi",
+      "Hastalık şiddeti skoru hesaplanan hasta sayısı|sayi",
+      "Ortalama tahmini ölüm oranı (%)|sayi",
+      "Gerçekleşen ölüm oranı (%)|sayi"
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Hesaplama notu",
+     "paragraf": [
+      "Oranlar Gösterge Yönetimi Rehberi 3.0'daki yoğun bakım göstergelerinin (basınç yarası, ölüm, yeniden yatış, beyin ölümü değerlendirmesi) tanımına göre kalite birimi tarafından hesaplanır; pay ve payda tanımı için rehbere bakılır. Enfeksiyon oranları (VİP, santral kateter, üriner kateter) Enfeksiyon Kontrol klasöründeki formlardan alınır, burada yazılmaz."
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Yorum",
+     "alanlar": [
+      "Beklenen ve gerçekleşen ölüm oranı arasında fark varsa değerlendirme|uzun",
+      "Alınan önlemler|uzun"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Sorumlu hemşire",
+      "Sorumlu hekim"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "YB.LS.01",
+   "ad": "Yoğun Bakım Ekipman Envanter ve Bakım Takip Listesi",
+   "birim": [
+    "ybu"
+   ],
+   "doldur": "yillik",
+   "takip": "yillik",
+   "oncelik": 2,
+   "yon": "yatay",
+   "sorumlu": "Sorumlu hemşire / biyomedikal birimi",
+   "amac": "Ünitedeki cihazların, yedeklerinin ve bakım-kalibrasyon durumunun tek listede izlenmesini sağlar.",
+   "dayanak": [
+    "SYB02",
+    "SYB03",
+    "SYB10"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Liste bilgileri",
+     "alanlar": [
+      "Liste tarihi|tarih",
+      "Birim|birim",
+      "Yatak sayısı|sayi",
+      "Yedek cihaz sayısı politikası (komite kararına göre)|"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Ekipman listesi",
+     "sutunlar": [
+      "Ekipman",
+      "Adet|sayi",
+      "Demirbaş / seri no",
+      "Konumu",
+      "Son bakım tarihi|tarih",
+      "Sonraki kalibrasyon|tarih",
+      "Durum|secim:Çalışıyor;Arızalı;Yedek",
+      "Not"
+     ],
+     "satirlar": [
+      "Yatak başı monitörü",
+      "Mekanik ventilatör",
+      "Yedek ventilatör",
+      "Transport ventilatörü",
+      "Transport monitörü",
+      "İnfüzyon pompası",
+      "Şırınga pompası",
+      "Defibrilatör",
+      "Aspiratör (sabit)",
+      "Taşınabilir aspiratör",
+      "Balon-valf-maske",
+      "Entübasyon seti ve laringoskop",
+      "Taşınabilir oksijen tüpü",
+      "Basınç önleyici yatak / yatak üstü",
+      "Hasta ısıtma sistemi",
+      "Elektrokardiyografi cihazı",
+      "Hasta tartısı ya da yataklı tartı"
+     ]
+    }
+   ]
+  }
+ ],
+ "sks": {
+  "SYB01": "Yoğun bakım süreç ve kuralları",
+  "SYB02": "Yoğun bakım fiziki düzenlemeleri",
+  "SYB03": "Hasta başı gaz paneli ve güç kaynağı",
+  "SYB04": "Hasta mahremiyetinin korunması",
+  "SYB05": "Havalandırma, sıcaklık ve nem",
+  "SYB06": "El hijyeni malzemeleri",
+  "SYB07": "Gürültü ölçümü ve kontrolü",
+  "SYB08": "Hastalık şiddeti ve ölüm riski skorlaması",
+  "SYB09": "Sepsis ve organ yetmezliği izlemi",
+  "SYB10": "Güvenli hasta transferi",
+  "SYB11": "Kabul, taburculuk ve sevk ölçütleri",
+  "SYB12": "Hava yolu izlemi kuralları",
+  "SYB13": "Çocuk yoğun bakımda aile merkezli bakım"
+ },
+ "kaynaklar": [
+  {
+   "ad": "Sağlıkta Kalite Standartları Hastane 6.1 (Yoğun Bakım bölümü, SYB01-SYB13)",
+   "url": "https://skskalite.com.tr/sks-hastane/",
+   "not": "Standart kodları ve kapsam; oda sıcaklığı 22–26 °C ve nem %30–60 SYB05.03'ten"
+  },
+  {
+   "ad": "Sağlıkta Kalite Standartları Gösterge Yönetimi Rehberi 3.0",
+   "url": "",
+   "not": "Yoğun bakım göstergeleri GKG39-GKG42 tanımları"
+  },
+  {
+   "ad": "Yataklı Tedavi Kurumları Enfeksiyon Kontrol Yönetmeliği (RG 18.12.2025/33111)",
+   "url": "https://www.alomaliye.com/2025/12/18/yatakli-tedavi-kurumlari-enfeksiyon-kontrol-yonetmeligi/",
+   "not": "md. 9 (ğ): yüksek riskli birimlerin altı ayda bir denetimi"
+  }
+ ]
+}

@@ -1,0 +1,1345 @@
+{
+ "klasor": "YD",
+ "dokumanlar": [
+  {
+   "kod": "YD.PR.01",
+   "ad": "Yenidoğan Yoğun Bakım Ünitesi İşleyiş Prosedürü",
+   "birim": [
+    "yybu"
+   ],
+   "doldur": "olay",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Ünite sorumlu hekimi / sorumlu hemşire",
+   "amac": "Yenidoğan yoğun bakımında kabul, bakım, anne katılımı, bebek güvenliği, transfer ve taburculuk süreçlerinin ortak kurallarla yürütülmesini güvenceye alır.",
+   "dayanak": [
+    "SYD01",
+    "SYD02",
+    "SYD08",
+    "SYD15",
+    "SYD16"
+   ],
+   "bolumler": [
+    {
+     "tip": "metin",
+     "baslik": "Amaç ve kapsam",
+     "paragraf": [
+      "Bu prosedür, yenidoğan yoğun bakım ünitesine (YYBÜ) kabul edilen bebeklerin kabulünden taburculuğuna kadar sunulan bakımın kurallarını tanımlar. Ünitede çalışan hekim, hemşire, ebe, yardımcı sağlık personeli ve temizlik personelini kapsar."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Sorumlular",
+     "maddeler": [
+      "Sorumlu hekim: kabul, taburculuk ve sevk kararı; tedavi planı; skor ve tarama kararları.",
+      "Sorumlu hemşire: bakım planı, izlem formları, cihaz ve ilaç hazırlığı, aile eğitimi.",
+      "Enfeksiyon kontrol hemşiresi: el hijyeni, kuvöz temizliği ve invaziv araç izlemi (ayrıntı Enfeksiyon Kontrol klasöründe).",
+      "Kalite birimi: form ve gösterge verisinin aylık toplanması."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Faaliyet akışı",
+     "sirali": true,
+     "maddeler": [
+      "Kabul: Bebek, hekim kararıyla YD.FR.01 kabul formu doldurularak alınır. Isı kaybı olmaması için doğum salonundan ya da başka yerden önceden ısıtılmış kuvöz ya da transport kuvözü ile getirilir.",
+      "Kimlik: Kabulde bebek kimlik bandı takılır; anne bilgileri ile eşleştirilir (YD.FR.09).",
+      "İlk bakım: Yaşam bulguları, ısı, kan şekeri ve beslenme planı değerlendirilir; K vitamini, göz, göbek ve cilt bakımı hekim istemine göre yapılır ve kayda geçirilir.",
+      "İzlem: Yaşam bulguları YD.FR.08, beslenme YD.FR.18 ile izlenir. Kuvöz ve radyant ısıtıcı kontrolü YD.FR.02–03 ile yapılır.",
+      "Fototerapi: Hekim istemiyle başlanır; YD.FR.05 ve cihaz ölçüm kaydı YD.FR.06 ile izlenir.",
+      "Anne süt ve beslenmesi: Anne sütü YD.FR.07 kurallarına göre saklanır ve hazırlanır; annelere emzirme ve süt sağma eğitimi verilir. Uygun bebekler hekim kararıyla anne-bebek uyum odasına alınır (YD.FR.14).",
+      "Tarama: Topuk kanı, işitme ve (uygun bebekte) göz taraması YD.FR.10 ile takip edilir.",
+      "Aile katılımı: Anne ve baba, ünite ziyaret kuralları ve el hijyeni konusunda bilgilendirilir. Ünite emniyeti için kayıtlı ziyaretçi dışında kimse alınmaz.",
+      "Transfer ve sevk: Bebek ünite dışına YD.FR.13'e göre götürülür; kurum dışı sevkte hekim kararı, uygun transport kuvözü ve eşlikçi şarttır.",
+      "Taburculuk: Hekim taburculuk kararını verir; aile eğitimi ve kontrol randevusu YD.FR.11'e kaydedilir.",
+      "İzleme: Aylık gösterge özeti YD.FR.15 ile iletilir; birim denetimi YD.FR.12 ile yılda iki kez yapılır."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "İlgili dokümanlar",
+     "maddeler": [
+      "YD.TL.01 Kuvöz Temizlik ve Dezenfeksiyon Talimatı",
+      "YD.TL.02 Fototerapi Uygulama Talimatı",
+      "YD.FR.01 – YD.FR.18 formları",
+      "Enfeksiyon Kontrol klasörü: el hijyeni, santral kateter ve ventilatör ilişkili enfeksiyon demetleri"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "YD.TL.01",
+   "ad": "Kuvöz Temizlik ve Dezenfeksiyon Talimatı",
+   "birim": [
+    "yybu"
+   ],
+   "doldur": "olay",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Sorumlu hemşire / görevli hemşire",
+   "amac": "Kuvözlerin bebek çıkışında ve düzenli aralıkla temizlenip dezenfekte edilerek çapraz bulaşın önlenmesini sağlar.",
+   "dayanak": [
+    "SYD12",
+    "SYD06"
+   ],
+   "bolumler": [
+    {
+     "tip": "metin",
+     "baslik": "Amaç ve kapsam",
+     "paragraf": [
+      "Ünitedeki tüm kuvöz, radyant ısıtıcı ve fototerapi cihazlarının yüzey temizliğini ve kuvöz iç temizliğini kapsar. Dezenfektan türü, seyreltme oranı ve temas süresi üretici ve Enfeksiyon Kontrol Komitesi kararına göre uygulanır; bu talimatta sayısal değer yoktur."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Faaliyet akışı",
+     "sirali": true,
+     "maddeler": [
+      "Bebek çıkışı: Bebek başka kuvöze alınır ya da taburcu edilir; kuvöz kapatılıp fişi çekilir.",
+      "Hazırlık: Eldiven ve önlük giyilir; kuvözün yatak, hava filtresi, nem haznesi ve çıkarılabilir parçaları ayrılır.",
+      "Ön temizlik: Tüm iç ve dış yüzeyler deterjanlı bezle silinir, kalan deterjan temiz suyla alınır.",
+      "Dezenfeksiyon: Kuruma onaylı dezenfektan, üretici talimatında belirtilen temas süresi boyunca yüzeyde bırakılır. Bebek içindeyken kuvözün içinde dezenfektan kullanılmaz. Fenol içeren ürünler kuvözde kullanılmaz (yenidoğanda sarılığı artırabilir).",
+      "Nem haznesi ve filtre: Hazne boşaltılır, kurutulur, üretici talimatındaki aralıkta değiştirilir; kullanılan su türü üretici talimatına uyar.",
+      "Kurulama ve kurma: Yüzeyler kurutulur, parçalar yerine takılır, cihaz çalıştırılıp sıcaklık ve alarm testi yapılır.",
+      "Kayıt: YD.FR.04 çizelgesine tarih, ürün adı ve yapan kişi yazılır.",
+      "Bebek kuvözde uzun kalıyorsa kuvöz, kurumun belirlediği aralıkta (…… gün) boş bir kuvözle değiştirilip temizlenir."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "İlgili dokümanlar",
+     "maddeler": [
+      "YD.FR.04 Kuvöz Temizlik ve Değişim Çizelgesi",
+      "YD.FR.02 Kuvöz ve Radyant Isıtıcı Günlük Kontrol Formu"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "YD.TL.02",
+   "ad": "Fototerapi Uygulama Talimatı",
+   "birim": [
+    "yybu"
+   ],
+   "doldur": "olay",
+   "takip": "yillik",
+   "oncelik": 2,
+   "sorumlu": "Hasta bakan hemşire / sorumlu hekim",
+   "amac": "Fototerapi alan bebeğin göz, ısı ve cilt güvenliğinin sağlanmasını ve cihazın etkin çalışmasını güvenceye alır.",
+   "dayanak": [
+    "SYD12"
+   ],
+   "bolumler": [
+    {
+     "tip": "metin",
+     "baslik": "Amaç ve kapsam",
+     "paragraf": [
+      "Hekim istemiyle fototerapi uygulanan tüm bebekleri ve fototerapi cihazlarını kapsar. Fototerapi başlama ve bitirme eşikleri hekim kararıdır; bu talimatta tanımlanmaz."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Faaliyet akışı",
+     "sirali": true,
+     "maddeler": [
+      "Hekim istemi, bebeğin bilirubin düzeyi ve fototerapi türü (cihaz, süre) dosyaya yazılır.",
+      "Bebeğin boyuna uygun göz bandı seçilir ve gözler tam kapatılır; bandın kaymadığı ve burnu kapatmadığı her bakımda kontrol edilir.",
+      "Bebek bezi dışında giysisiz bırakılır; erkek bebekte genital bölge hekimin belirlediği yöntemle korunur.",
+      "Cihaz, üreticinin belirttiği mesafede bebeğe yönlendirilir; cihazın ışık şiddeti YD.FR.06'ya göre ölçülür.",
+      "Bebeğin vücut ısısı yaşam bulguları ile birlikte izlenir; aşırı ısınma ya da soğuma hekime bildirilir (YD.FR.05).",
+      "Bebeğin pozisyonu düzenli aralıkla değiştirilir, sıvı alımı ve idrar-dışkı durumu izlenir.",
+      "Ebeveyn bebeği kucağına alırken fototerapi duraklatılır; süre kayda geçer ve göz bandı çıkarılırken ışık kapalıdır.",
+      "Kontrol bilirubin sonucu hekim tarafından değerlendirilir; fototerapi bitirildiğinde saat ve nedeni forma yazılır.",
+      "Lamba kullanım süresi cihaz kayıt defterine işlenir ve üreticinin belirttiği ömür dolduğunda lamba değiştirilir."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "İlgili dokümanlar",
+     "maddeler": [
+      "YD.FR.05 Fototerapi İzlem Formu",
+      "YD.FR.06 Fototerapi Cihazı Işık Şiddeti Ölçüm ve Lamba Takip Çizelgesi"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "YD.FR.01",
+   "ad": "Yenidoğan Yoğun Bakım Kabul Formu",
+   "birim": [
+    "yybu"
+   ],
+   "doldur": "islem",
+   "takip": "yok",
+   "oncelik": 1,
+   "hasta": true,
+   "sorumlu": "Kabul eden hekim / hemşire",
+   "amac": "Bebeğin üniteye kabulündeki durumunun, kimlik bilgilerinin ve ilk bakım uygulamalarının kayıt altına alınmasını sağlar.",
+   "dayanak": [
+    "SYD01",
+    "SYD02",
+    "SYD15"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Bebek ve anne bilgileri",
+     "alanlar": [
+      "Bebek ad soyad (ya da 'Bebek' + anne adı)|",
+      "Protokol no|",
+      "Anne ad soyad|",
+      "Anne protokol no|",
+      "Doğum tarihi|tarih",
+      "Doğum saati|saat",
+      "Gestasyon haftası|sayi",
+      "Doğum ağırlığı (g)|sayi",
+      "Doğum şekli|secim:Normal doğum;Sezaryen;Diğer",
+      "Doğum yeri|secim:Bu hastane;Başka hastane;Ev / yolda",
+      "1. dakika Apgar|sayi",
+      "5. dakika Apgar|sayi"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Kabul bilgileri",
+     "alanlar": [
+      "Kabul tarihi|tarih",
+      "Kabul saati|saat",
+      "Kabul nedeni|uzun",
+      "Geldiği yer|secim:Doğumhane;Ameliyathane;Acil servis;Başka hastane;Servis;Ev",
+      "Kabuldeki ısı (°C)|sayi",
+      "Kabuldeki SpO2 (%)|sayi",
+      "Kabuldeki kan şekeri (mg/dL)|sayi",
+      "Kabul eden hekim|",
+      "Kabul eden hemşire|",
+      "Kabul ağırlığı (g)|sayi"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "İlk bakım ve kabul kontrolü",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Bebek kimlik bandı takıldı ve anne bilgileriyle eşleştirildi",
+      "Bebek kuvöze ya da radyant ısıtıcıya alınıp ısı korundu",
+      "Monitör bağlandı ve alarm sınırları ayarlandı",
+      "K vitamini uygulaması hekim istemine göre yapıldı ya da yapılmadı nedeni yazıldı",
+      "Göz, göbek ve cilt bakımı yapıldı",
+      "Kan şekeri ölçüldü",
+      "Hekim istemine göre beslenme planı başlandı",
+      "Anne ya da baba üniteye kabul kuralları konusunda bilgilendirildi",
+      "Bilgilendirilmiş onam ve kabul izni alındı"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Notlar",
+     "alanlar": [
+      "Risk faktörleri (anne hastalığı, enfeksiyon, ilaç vb.)|uzun",
+      "İzolasyon gereksinimi|secim:Yok;Temas;Damlacık;Solunum",
+      "Ek bilgi|uzun"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Kabul eden hekim",
+      "Kabul eden hemşire"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "YD.FR.02",
+   "ad": "Kuvöz ve Radyant Isıtıcı Günlük Kontrol Formu",
+   "birim": [
+    "yybu"
+   ],
+   "doldur": "gunluk",
+   "takip": "aylik",
+   "oncelik": 1,
+   "sorumlu": "Hasta bakan hemşire",
+   "amac": "Bebeği ısıtan ve koruyan cihazların her gün işlevsel ve güvenli olduğunu kayıt altına alır.",
+   "dayanak": [
+    "SYD04",
+    "SYD12"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Genel bilgiler",
+     "alanlar": [
+      "Ay / yıl|",
+      "Kuvöz / ısıtıcı no ve marka|",
+      "Demirbaş no|",
+      "Birim|birim"
+     ]
+    },
+    {
+     "tip": "gunluk",
+     "baslik": "Günlük kontrol (gündüz vardiyasında; sorun olursa nöbetçi hemşireye ve teknik servise bildirin)",
+     "donem": "ay",
+     "maddeler": [
+      "Cihaz fişi kesintisiz güç kaynağına bağlı prizde",
+      "Kuvöz kapakları ve manşetler sağlam, sızdırmıyor",
+      "Isı göstergesi ve ısı probu çalışıyor",
+      "Cilt ısı probu bebeğin üstünde ve yapışkan ucu sağlam",
+      "Isı ve hava alarmı sesli ve görsel olarak çalışıyor",
+      "Nem haznesinde su var ve hazne temiz",
+      "Hava filtresi temiz ve süresi dolmamış",
+      "Kuvöz içi temiz, kirli çarşaf yok",
+      "Yatak yüksekliği ve eğimi hekim isteğine uygun",
+      "Radyant ısıtıcıda ısıtıcı ve lamba çalışıyor, koruyucu yanlıklar yerinde",
+      "Radyant ısıtıcıda acil durum oksijen ve aspirasyon düzeneği hazır",
+      "Cihaz üzerinde geçerli bakım ve kalibrasyon etiketi var"
+     ],
+     "alt": [
+      "Kontrol eden (paraf)",
+      "Sorumlu hemşire (haftalık paraf)"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "YD.FR.03",
+   "ad": "Kuvöz İç Sıcaklık, Nem ve Oksijen Konsantrasyonu İzlem Çizelgesi",
+   "birim": [
+    "yybu"
+   ],
+   "doldur": "vardiya",
+   "takip": "aylik",
+   "oncelik": 1,
+   "yon": "yatay",
+   "sorumlu": "Hasta bakan hemşire",
+   "amac": "Kuvöz ortamının hekimin belirlediği hedeflerde tutulduğunun ve oksijen konsantrasyonunun denetlendiğinin kaydını sağlar.",
+   "dayanak": [
+    "SYD04",
+    "SYD12"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Bebek ve cihaz",
+     "alanlar": [
+      "Bebek Protokol no|",
+      "Kuvöz no|",
+      "Hekimin belirlediği kuvöz sıcaklığı (°C)|sayi",
+      "Hekimin belirlediği nem (%)|sayi",
+      "Hekimin belirlediği oksijen hedefi|",
+      "Doğum gününden bu yana gün|sayi"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "İzlem kaydı",
+     "sutunlar": [
+      "Tarih|tarih",
+      "Saat|saat",
+      "Kuvöz sıcaklık (°C)|sayi",
+      "Bebek cilt / koltuk altı ısısı (°C)|sayi",
+      "Nem (%)|sayi",
+      "Kuvöz içi O2 (%)|sayi",
+      "Oksijen analizör kalibre|secim:Evet;Hayır",
+      "Hekim hedefine uygun|secim:Evet;Hayır",
+      "Yapılan işlem",
+      "Paraf"
+     ],
+     "satir": 16
+    },
+    {
+     "tip": "metin",
+     "baslik": "Açıklama",
+     "paragraf": [
+      "Koltuk altı ısısının genel kabul edilen normal aralığı 36,5–37,5 °C'dir; bebeğe özel hedef hekim tarafından yazılır. Hedef dışı değerde hekim bilgilendirilir ve yapılan işlem forma işlenir."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "YD.FR.04",
+   "ad": "Kuvöz Temizlik ve Değişim Çizelgesi",
+   "birim": [
+    "yybu"
+   ],
+   "doldur": "olay",
+   "takip": "aylik",
+   "oncelik": 1,
+   "yon": "yatay",
+   "sorumlu": "Görevli hemşire / temizlik görevlisi",
+   "amac": "Her kuvözün hangi tarihte, hangi ürünle ve kim tarafından temizlenip dezenfekte edildiğinin izlenmesini sağlar.",
+   "dayanak": [
+    "SYD12",
+    "SYD06"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Genel bilgiler",
+     "alanlar": [
+      "Ay / yıl|",
+      "Birim|birim",
+      "Kuruma onaylı dezenfektan adı|",
+      "Temas süresi (üretici talimatına göre) (dk)|sayi",
+      "Kuvöz değişim aralığı (Enfeksiyon Kontrol Komitesi kararına göre) (gün)|sayi"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Temizlik ve değişim kaydı",
+     "sutunlar": [
+      "Tarih|tarih",
+      "Kuvöz no",
+      "Neden|secim:Bebek çıkışı;Planlı değişim;Kirlenme",
+      "Kuvöz iç ve dış yüzey silindi|secim:Evet;Hayır",
+      "Nem haznesi / su değişti|secim:Evet;Hayır",
+      "Hava filtresi değişti|secim:Evet;Hayır",
+      "Cihaz testi yapıldı|secim:Evet;Hayır",
+      "Yapan",
+      "Kontrol (paraf)"
+     ],
+     "satir": 20
+    }
+   ]
+  },
+  {
+   "kod": "YD.FR.05",
+   "ad": "Fototerapi Bebek İzlem Formu",
+   "birim": [
+    "yybu"
+   ],
+   "doldur": "vardiya",
+   "takip": "yok",
+   "oncelik": 1,
+   "hasta": true,
+   "yon": "yatay",
+   "sorumlu": "Hasta bakan hemşire",
+   "amac": "Fototerapi alan bebeğin ısı, göz koruması, bilirubin değeri ve cilt-hidrasyon durumunun izlenmesini sağlar.",
+   "dayanak": [
+    "SYD12"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Bebek bilgileri",
+     "alanlar": [
+      "Ad soyad / Protokol no|",
+      "Fototerapi başlama tarihi|tarih",
+      "Başlama saati|saat",
+      "Cihaz tipi / no|secim:Mavi LED;Işık tüneli (halojen);Fiberoptik yatak;Diğer",
+      "Hekimin istediği fototerapi türü|secim:Standart;Yoğun",
+      "Bitiş tarihi|tarih",
+      "Bitiş saati|saat",
+      "Bitiş nedeni|"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Fototerapi izlem kaydı",
+     "sutunlar": [
+      "Tarih|tarih",
+      "Saat|saat",
+      "Vücut ısısı (°C)|sayi",
+      "Göz bandı uygun ve gözler kapalı|secim:Evet;Hayır",
+      "Bez dışında giysisiz|secim:Evet;Hayır",
+      "Bilirubin (mg/dL)|sayi",
+      "Cilt ve idrar-dışkı",
+      "Beslenme / sıvı",
+      "Paraf"
+     ],
+     "satir": 14
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Her vardiya kontrolü",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Bebeğe uygun boyutta göz bandı kullanıldı",
+      "Göz bandı ışığı geçirmiyor ve kaymamış",
+      "Bebeğin pozisyonu değiştirildi",
+      "Cihaz bebekten üretici talimatına uygun mesafede",
+      "Isıyı izleyen monitör açık ya da vardiyada düzenli ölçüm yapıldı",
+      "Ebeveyne fototerapi süreci anlatıldı"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "YD.FR.06",
+   "ad": "Fototerapi Cihazı Işık Şiddeti Ölçüm ve Lamba Takip Çizelgesi",
+   "birim": [
+    "yybu"
+   ],
+   "doldur": "haftalik",
+   "takip": "aylik",
+   "oncelik": 2,
+   "yon": "yatay",
+   "sorumlu": "Sorumlu hemşire / biyomedikal teknisyeni",
+   "amac": "Fototerapi cihazlarının hedeflenen ışık şiddetini verdiğinin düzenli ölçüm ve lamba ömrü kaydıyla doğrulanmasını sağlar.",
+   "dayanak": [
+    "SYD12"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Cihaz bilgileri",
+     "alanlar": [
+      "Cihaz marka / model|",
+      "Demirbaş / seri no|",
+      "Işık kaynağı|secim:Mavi LED;Floresan;Halojen;Diğer",
+      "Radyometre ve kalibrasyon tarihi|",
+      "Üreticinin ve hekimin belirlediği hedef ışık şiddeti (µW/cm²/nm)|sayi",
+      "Lamba / LED ömrü (üretici talimatına göre) (saat)|sayi"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Ölçüm ve lamba kaydı",
+     "sutunlar": [
+      "Tarih|tarih",
+      "Ölçüm yüksekliği / mesafe (cm)|sayi",
+      "Ölçülen ışık şiddeti (µW/cm²/nm)|sayi",
+      "Hedefe uygun|secim:Evet;Hayır",
+      "Cihaz çalışma saati|sayi",
+      "Lamba değişti|secim:Hayır;Evet",
+      "Ölçen",
+      "Paraf"
+     ],
+     "satir": 14
+    },
+    {
+     "tip": "metin",
+     "baslik": "Açıklama",
+     "paragraf": [
+      "Işık şiddeti, ölçüm yerinde bebeğin vücut düzeyinde radyometre ile ölçülür. Yoğun fototerapide uluslararası kılavuzlar genellikle en az 30 µW/cm²/nm düzeyini hedefler; kurumunuzda uygulanacak değer hekim ve üretici talimatına göre: …… . Hedefin altında kalan cihaz, lamba ya da mesafe düzeltilene kadar kullanılmaz."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "YD.FR.07",
+   "ad": "Anne Sütü Saklama ve Hazırlama Çizelgesi",
+   "birim": [
+    "yybu"
+   ],
+   "doldur": "gunluk",
+   "takip": "aylik",
+   "oncelik": 1,
+   "yon": "yatay",
+   "sorumlu": "Beslenme sorumlu hemşiresi / görevli hemşire",
+   "amac": "Anne sütünün doğru bebeğe, doğru saklama ve süre koşullarında verilmesini ve izlenebilirliğini güvenceye alır.",
+   "dayanak": [
+    "SYD13"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Genel bilgiler",
+     "alanlar": [
+      "Ay / yıl|",
+      "Süt buzdolabı no ve sıcaklığı (°C)|",
+      "Süt dondurucu no ve sıcaklığı (°C)|",
+      "Süt hazırlama alanı temizliği yapıldı|onay"
+     ]
+    },
+    {
+     "tip": "tablo",
+     "baslik": "Referans saklama süreleri (CDC: evdeki sağlıklı bebek için üst süreler)",
+     "sutunlar": [
+      "Koşul",
+      "Genel referans",
+      "Kurum protokolündeki süre"
+     ],
+     "satirlar": [
+      [
+       "Oda sıcaklığı (en çok 25 °C), taze süt",
+       "4 saat",
+       "……"
+      ],
+      [
+       "Buzdolabı (4 °C), taze süt",
+       "4 gün",
+       "……"
+      ],
+      [
+       "Dondurucu (-18 °C)",
+       "6 ay (12 aya kadar kabul edilebilir)",
+       "……"
+      ],
+      [
+       "Buzdolabında çözülmüş süt",
+       "24 saat",
+       "……"
+      ],
+      [
+       "Oda sıcaklığına çıkarılıp ısıtılmış süt",
+       "En çok 2 saat",
+       "……"
+      ],
+      [
+       "Beslenmeden artan süt",
+       "Evde en çok 2 saat; yoğun bakımda yeniden verilmez, atılır",
+       "……"
+      ]
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Süreler nasıl kullanılır",
+     "paragraf": [
+      "Yoğun bakımdaki bebek enfeksiyona daha açıktır; süreler burada daha kısa tutulur. Sağ sütunu enfeksiyon kontrol komitesi ve sorumlu hekim doldurmadan çizelge kullanılmaz."
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Süt kayıt çizelgesi (etiket: bebek adı/protokol no, sağılma tarih-saat, miktar)",
+     "sutunlar": [
+      "Tarih|tarih",
+      "Bebek (ad / protokol no)",
+      "Sağılma tarih ve saat",
+      "Miktar (mL)|sayi",
+      "Saklama yeri|secim:Buzdolabı;Dondurucu;Oda sıcaklığı",
+      "Çözülme tarih ve saat",
+      "Kullanılma saati|saat",
+      "Hazırlayan",
+      "Kontrol (paraf)"
+     ],
+     "satir": 15
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Hazırlama öncesi kontrol",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Süt kabı doğru bebeğin etiketiyle eşleştirildi (iki kişi ya da bileklik)",
+      "Süt kabında sağılma tarihi ve saati okunaklı",
+      "Saklama süresi dolmamış",
+      "Süt sağlam kapta, kaçak ya da koku yok",
+      "Çözülen süt tekrar dondurulmadı",
+      "Beslenme araçları temizlenip dezenfekte edildi",
+      "Süt hazırlayan kişi el hijyenini yaptı"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "YD.FR.08",
+   "ad": "Yenidoğan Yaşam Bulgusu İzlem Formu",
+   "birim": [
+    "yybu"
+   ],
+   "doldur": "gunluk",
+   "takip": "yok",
+   "oncelik": 1,
+   "hasta": true,
+   "yon": "yatay",
+   "sorumlu": "Hasta bakan hemşire",
+   "amac": "Bebeğin yaşam bulgularının saatlik düzenli izlenip bozulmanın erken fark edilmesini sağlar.",
+   "dayanak": [
+    "SYD01",
+    "SYD11"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Bebek bilgileri",
+     "alanlar": [
+      "Ad soyad / Protokol no|",
+      "Tarih|tarih",
+      "Günlük ağırlık (g)|sayi",
+      "Gestasyonel / düzeltilmiş yaş (hafta)|",
+      "Hekimin belirlediği uyarı sınırları|uzun"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Yaşam bulguları",
+     "sutunlar": [
+      "Saat|saat",
+      "Kalp hızı (/dk)|sayi",
+      "Solunum (/dk)|sayi",
+      "SpO2 (%)|sayi",
+      "Koltuk altı ısı (°C)|sayi",
+      "Kan basıncı",
+      "Oksijen desteği",
+      "Kan şekeri (mg/dL)|sayi",
+      "Ağrı skoru",
+      "Not",
+      "Paraf"
+     ],
+     "satir": 24
+    },
+    {
+     "tip": "metin",
+     "baslik": "Açıklama",
+     "paragraf": [
+      "Koltuk altı ısısının genel kabul edilen normal aralığı 36,5–37,5 °C'dir. Kalp hızı, solunum ve kan basıncı için bebeğin gestasyon yaşına göre hekim tarafından uyarı sınırı yazılır; sınır dışında bulgu saptandığında hekime hemen haber verilir."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "YD.FR.09",
+   "ad": "Bebek Kimlik ve Güvenlik Kontrol Formu",
+   "birim": [
+    "yybu"
+   ],
+   "doldur": "vardiya",
+   "takip": "aylik",
+   "oncelik": 1,
+   "sorumlu": "Sorumlu hemşire / vardiya hemşiresi",
+   "amac": "Her bebeğin doğru kimlikle izlenmesini ve ünite ve bebek emniyetinin her vardiyada kontrol edilmesini sağlar.",
+   "dayanak": [
+    "SYD01"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Genel bilgiler",
+     "alanlar": [
+      "Ay / yıl|",
+      "Birim|birim"
+     ]
+    },
+    {
+     "tip": "gunluk",
+     "baslik": "Vardiya kontrolü (her vardiya başında bakılır; hücreye S / A / G yazılır)",
+     "donem": "ay",
+     "maddeler": [
+      "Tüm bebeklerde kimlik bandı takılı",
+      "Kimlik bantlarındaki bilgiler okunaklı ve kuvöz kartıyla aynı",
+      "Kuvöz kartı ve dosya numarası eşleşiyor",
+      "Bebeğe işlem öncesi kimlik bandı okunarak doğrulama yapılıyor",
+      "Ünite giriş kapısı kontrollü ve kilitli",
+      "Ünite girişinde ziyaretçi kayıt defteri güncel",
+      "Anneye süt ve bebek teslimi kimlik doğrulamasıyla yapılıyor",
+      "Bebek ünite dışına yalnızca imzalı çıkış kaydıyla çıkarılıyor",
+      "Güvenlik kamerası ya da kapı alarmı (varsa) çalışıyor",
+      "Yetkisiz kişi ünite içinde bulunmuyor"
+     ],
+     "alt": [
+      "Kontrol eden (paraf)",
+      "Sorumlu hemşire (haftalık paraf)"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "YD.FR.10",
+   "ad": "Yenidoğan Tarama İzlem Çizelgesi (Topuk Kanı, İşitme, ROP)",
+   "birim": [
+    "yybu"
+   ],
+   "doldur": "aylik",
+   "takip": "aylik",
+   "oncelik": 1,
+   "yon": "yatay",
+   "sorumlu": "Sorumlu hemşire / sorumlu hekim",
+   "amac": "Ünitede yatan her bebekte topuk kanı, işitme ve göz taramalarının zamanında yapıldığını ve sonucun ailelere iletildiğini izler.",
+   "dayanak": [
+    "SYD02"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Genel bilgiler",
+     "alanlar": [
+      "Ay / yıl|",
+      "Birim|birim",
+      "Topuk kanı alma zamanı (Bakanlık tarama programına göre)|",
+      "ROP tarama kriterleri (kurum protokolüne göre)|"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Tarama takibi (bebek için Protokol no yazın)",
+     "sutunlar": [
+      "Protokol no",
+      "Doğum tarihi|tarih",
+      "Topuk kanı alındı (tarih)|tarih",
+      "Topuk kanı sonucu|secim:Normal;Tekrar gerekli;Bekleniyor",
+      "İşitme tarama tarihi|tarih",
+      "İşitme sonucu|secim:Geçti;Kaldı;Bekleniyor",
+      "ROP muayene gerekli mi|secim:Hayır;Evet",
+      "ROP muayene tarihi|tarih",
+      "Aile bilgilendirildi / sevk",
+      "Paraf"
+     ],
+     "satir": 15
+    },
+    {
+     "tip": "metin",
+     "baslik": "Açıklama",
+     "paragraf": [
+      "Taranan bebekler için beklenen ve gerçekleşen sayı aylık olarak karşılaştırılır. Tekrar gerektiren ya da başarısız sonuçlarda hekim bilgilendirilir ve sevk işlemi başlatılır."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "YD.FR.11",
+   "ad": "Aile Eğitimi ve Taburculuk Formu",
+   "birim": [
+    "yybu"
+   ],
+   "doldur": "islem",
+   "takip": "yok",
+   "oncelik": 1,
+   "hasta": true,
+   "sorumlu": "Sorumlu hemşire / sorumlu hekim",
+   "amac": "Taburculuk öncesi ailenin bebek bakımı, emzirme ve acil durum bilgisini aldığını belgelemeyi sağlar.",
+   "dayanak": [
+    "SYD02",
+    "SYD13",
+    "SYD07"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Bebek ve aile",
+     "alanlar": [
+      "Bebek ad soyad / Protokol no|",
+      "Anne ad soyad|",
+      "Taburculuk tarihi|tarih",
+      "Taburculuk kararını veren hekim|",
+      "Taburculuk ağırlığı (g)|sayi"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Verilen eğitim",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Emzirme tekniği ve süt sağma anlatıldı, uygulama gösterildi",
+      "Anne sütü saklama ve taşıma kuralları anlatıldı",
+      "Göbek, cilt ve göz bakımı anlatıldı",
+      "Banyo ve giysi giydirme anlatıldı",
+      "Isı koruma ve evde uygun ortam anlatıldı",
+      "Güvenli uyku pozisyonu anlatıldı",
+      "Aşı takvimi ve ilk kontrol zamanı anlatıldı",
+      "Ev ortamında bebeğe dokunmadan önce el hijyeni anlatıldı",
+      "Bebek araç koltuğu kullanımı anlatıldı",
+      "Ateş, emmeme, sarılık, solunum zorluğu gibi acil durumlarda başvuru anlatıldı",
+      "Taburculuk ilaçları ve kullanım şekli anlatıldı",
+      "Topuk kanı, işitme ve (gerekiyorsa) göz tarama sonuçları aileye verildi",
+      "Kontrol randevusu verildi ve iletişim telefonu yazıldı",
+      "Aile uygulamayı geri göstererek öğrendiğini gösterdi"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Notlar",
+     "alanlar": [
+      "Ailenin soruları / eğitim ihtiyacı|uzun",
+      "Yönlendirilen birimler (aile hekimi, takip polikliniği vb.)|uzun"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Eğitimi veren hemşire",
+      "Eğitimi alan (anne / baba)"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "YD.FR.12",
+   "ad": "Yenidoğan Yoğun Bakım Ünitesi Birim Denetim Formu",
+   "birim": [
+    "yybu"
+   ],
+   "doldur": "6aylik",
+   "takip": "6aylik",
+   "oncelik": 1,
+   "sorumlu": "Denetleyen kalite / enfeksiyon kontrol hemşiresi",
+   "amac": "Yenidoğan yoğun bakım ünitesinin fiziki, cihaz, beslenme ve kayıt uyumunun yılda iki kez gözle denetlenmesini sağlar.",
+   "dayanak": [
+    "SYD03",
+    "SYD04",
+    "SYD05",
+    "SYD06",
+    "SYD08",
+    "SYD12",
+    "SYD13",
+    "SYD14"
+   ],
+   "mevzuat": "Yataklı Tedavi Kurumları Enfeksiyon Kontrol Yönetmeliği md. 9 (yüksek riskli birimlerin altı ayda bir denetimi)",
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Denetim bilgileri",
+     "alanlar": [
+      "Denetim tarihi|tarih",
+      "Birim|birim",
+      "Denetleyen(ler)|",
+      "Denetim saati|saat"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "A. Fiziki yapı ve donanım",
+     "olcek": "uygun",
+     "maddeler": [
+      "Zemin, duvar ve tavan yüzeyleri temiz ve silinebilir durumda",
+      "Bebekler hemşire istasyonundan sürekli izlenebiliyor",
+      "Oda sıcaklığı 22–26 °C, nem %30–60 aralığında",
+      "İzolasyon odası kullanıma hazır",
+      "Her kuvözde oksijen, vakum, basınçlı hava çıkışı ve priz çalışıyor",
+      "Tüm prizler kesintisiz güç kaynağına bağlı",
+      "Her ventilatörlü kuvözün yanında balon-valf-maske ve T-parça canlandırıcı hazır",
+      "Aile bekleme ve görüşme odası kullanıma açık",
+      "İlaç ve infüzyon hazırlama alanı ayrı ve temiz",
+      "Kirli malzeme ve atık geçici bekletme alanı hasta bakım alanından ayrı"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "B. Cihaz ve güvenlik",
+     "olcek": "uygun",
+     "maddeler": [
+      "Kuvöz ve radyant ısıtıcı günlük kontrol kaydı (YD.FR.02) güncel",
+      "Kuvöz temizlik ve değişim çizelgesi (YD.FR.04) güncel",
+      "Farklı boyutlarda fototerapi göz bandı mevcut",
+      "Fototerapi cihazı ışık şiddeti ölçüm kaydı güncel",
+      "Fototerapi alan bebeklerde ısı izlemi yapılıyor",
+      "Röntgen çekiminde gonad koruyucu mevcut ve kullanılıyor",
+      "Oksijen tedavisinde kuvöz içi oksijen oranı ölçülüp kaydediliyor",
+      "Bebek kimlik bandı ve kuvöz kartı eşleşmesi tüm bebeklerde var",
+      "Transport kuvözü, monitör ve oksijen tüpü hazır ve şarjlı",
+      "Cihazlarda geçerli bakım ve kalibrasyon etiketi var"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "C. Beslenme ve enfeksiyon önleme",
+     "olcek": "uygun",
+     "maddeler": [
+      "Besin hazırlamak için ayrı ve temiz alan var",
+      "Anne sütü buzdolabı ve dondurucusunun sıcaklık takibi yapılıyor",
+      "Anne sütü kapları etiketli ve süresi içinde",
+      "Biberon, emzik ve süt sağma ekipmanı yeniden kullanımdan önce dezenfekte ediliyor",
+      "Lavabolarda sıvı sabun ve kâğıt havlu mevcut",
+      "Her bakım alanında el antiseptiği ulaşılabilir ve dolu",
+      "Ünite içinde yiyecek ve içecek bulunmuyor"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "D. Kayıt",
+     "olcek": "evet",
+     "maddeler": [
+      "Kabul formları eksiksiz dolduruldu",
+      "Yaşam bulgusu izlem formları saatlik doldurulmuş",
+      "Tarama takip çizelgesi (YD.FR.10) güncel",
+      "Taburculukta aile eğitim formu imzalı",
+      "Gürültü ölçümü yılda en az bir kez yapılmış"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Sonuç",
+     "alanlar": [
+      "Bulunan uygunsuzluklar ve önerilen düzeltici faaliyet|uzun",
+      "DÖF açıldı mı|secim:Evet;Hayır",
+      "Sonuç Enfeksiyon Kontrol Komitesi'ne sunulacak mı|secim:Evet;Hayır"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Denetleyen",
+      "Birim sorumlusu"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "YD.FR.13",
+   "ad": "Yenidoğan Transfer Kontrol Formu",
+   "birim": [
+    "yybu"
+   ],
+   "doldur": "islem",
+   "takip": "yok",
+   "oncelik": 1,
+   "hasta": true,
+   "sorumlu": "Transfere eşlik eden hemşire / hekim",
+   "amac": "Bebeğin transferinde ekipman, personel ve bilgi aktarımının eksiksiz yapıldığını belgeler.",
+   "dayanak": [
+    "SYD14"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Transfer bilgileri",
+     "alanlar": [
+      "Bebek ad soyad / Protokol no|",
+      "Tarih|tarih",
+      "Çıkış saati|saat",
+      "Gidilen yer / kurum|",
+      "Transfer nedeni|uzun",
+      "Transferi onaylayan hekim|"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Transfer öncesi kontrol",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Kimlik bandı kontrol edildi",
+      "Alıcı birim ya da kurum arandı ve hazır olduğu teyit edildi",
+      "Transport kuvözü önceden ısıtıldı",
+      "Transport monitörü şarjlı ve bebeğe bağlandı",
+      "Oksijen ve hava tüpleri dolu; yolculuk süresine yeterli",
+      "Oksijen-hava karıştırıcı hazır",
+      "İnfüzyon pompası şarjlı",
+      "Taşınabilir aspiratör hazır",
+      "Entübasyon seti ve balon-valf-maske (ya da T-parça) hazır",
+      "Acil ilaçlar yanında",
+      "Kan şekeri ve ısı transfer öncesi ölçüldü",
+      "Dosya, epikriz ve anne bilgisi gönderildi",
+      "Aileye bilgi verildi"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Yolculuk izlemi",
+     "sutunlar": [
+      "Saat|saat",
+      "Isı (°C)|sayi",
+      "Kalp hızı (/dk)|sayi",
+      "SpO2 (%)|sayi",
+      "Not"
+     ],
+     "satir": 4
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Teslim eden",
+      "Teslim alan",
+      "Sorumlu hekim"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "YD.FR.14",
+   "ad": "Anne-Bebek Uyum Odası Kabul Formu",
+   "birim": [
+    "yybu"
+   ],
+   "doldur": "islem",
+   "takip": "yok",
+   "oncelik": 2,
+   "hasta": true,
+   "sorumlu": "Sorumlu hekim / hemşire",
+   "amac": "Anne ve bebeğin uyum odasına hekim kararıyla alınmasını ve bakım sorumluluklarının yazılı belirlenmesini sağlar.",
+   "dayanak": [
+    "SYD08"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Anne ve bebek",
+     "alanlar": [
+      "Anne ad soyad|",
+      "Bebek ad soyad / Protokol no|",
+      "Odaya alınma tarihi|tarih",
+      "Oda no|",
+      "Karar veren hekim|"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Kabul ölçütleri (hekim işaretler)",
+     "olcek": "evet",
+     "maddeler": [
+      "Bebeğin yaşam bulguları stabil",
+      "Bebek ek bakım gerektiren cihaz desteğinden bağımsız ya da desteği uyum odasında verilebilir",
+      "Annenin genel durumu bebeğe bakmaya uygun",
+      "Anne emzirmeye ve bakım eğitimine gönüllü",
+      "Annenin bebeğe bulaşabilecek bir enfeksiyon durumu yok",
+      "Odadaki oksijen, vakum ve priz çıkışları çalışıyor",
+      "Karar hasta dosyasına hekim tarafından yazıldı"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Bakım ve eğitim",
+     "alanlar": [
+      "Annenin üstlendiği bakım|coklu:Emzirme;Beslenme;Bez bakımı;Banyo;Göbek bakımı;İlaç",
+      "Verilen eğitimler|uzun",
+      "Kontrol sıklığı ve gece izlem planı|uzun"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Sorumlu hekim",
+      "Sorumlu hemşire",
+      "Anne"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "YD.FR.15",
+   "ad": "Yenidoğan Yoğun Bakım Aylık Gösterge Özet Formu",
+   "birim": [
+    "yybu"
+   ],
+   "doldur": "aylik",
+   "takip": "aylik",
+   "oncelik": 1,
+   "sorumlu": "Sorumlu hemşire / sorumlu hekim",
+   "amac": "Yenidoğan yoğun bakımın aylık hasta, beslenme ve ölüm verisinin kalite birimine tek formla iletilmesini sağlar.",
+   "dayanak": [
+    "SYD10",
+    "SYD13",
+    "SYD11"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Dönem verisi",
+     "alanlar": [
+      "Ay / yıl|",
+      "Birim|birim",
+      "Aylık yatan bebek sayısı|sayi",
+      "Toplam yatış günü|sayi",
+      "Ölen bebek sayısı|sayi",
+      "Hastalık şiddeti skoru (SNAP-PE-II / CRIB) hesaplanan bebek sayısı|sayi",
+      "Ortalama tahmini ölüm oranı (%)|sayi",
+      "Gerçekleşen ölüm oranı (%)|sayi",
+      "İlk 6 saatte kolostrum verilen bebek sayısı|sayi",
+      "Kolostrum verilmesi uygun olan bebek sayısı|sayi",
+      "Yalnızca anne sütüyle taburcu edilen bebek sayısı|sayi",
+      "Taburcu edilen toplam bebek sayısı|sayi",
+      "Planlanmamış ekstübasyon / kateter çıkması sayısı|sayi"
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Hesaplama notu",
+     "paragraf": [
+      "Oranlar, Gösterge Yönetimi Rehberi 3.0'daki yenidoğan yoğun bakım göstergelerinin (ilk 6 saatte kolostrum, yalnızca anne sütüyle taburcu) tanımına göre kalite birimi tarafından hesaplanır; payda kapsamı için rehbere bakılır. Enfeksiyon oranları Enfeksiyon Kontrol klasöründeki formlardan alınır."
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Yorum",
+     "alanlar": [
+      "Beklenen ve gerçekleşen ölüm oranı arasındaki fark varsa değerlendirme|uzun",
+      "Alınan önlemler|uzun"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Sorumlu hemşire",
+      "Sorumlu hekim"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "YD.FR.16",
+   "ad": "Yenidoğan Canlandırma Ekipmanı ve Panel Günlük Kontrol Formu",
+   "birim": [
+    "yybu"
+   ],
+   "doldur": "gunluk",
+   "takip": "aylik",
+   "oncelik": 1,
+   "sorumlu": "Görevli hemşire",
+   "amac": "Bebeğin acil müdahalesi için gereken canlandırma ekipmanı ve tıbbi gaz panellerinin her gün hazır olduğunu güvenceye alır.",
+   "dayanak": [
+    "SYD04",
+    "SYD14"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Genel bilgiler",
+     "alanlar": [
+      "Ay / yıl|",
+      "Birim|birim"
+     ]
+    },
+    {
+     "tip": "gunluk",
+     "baslik": "Günlük kontrol",
+     "donem": "ay",
+     "maddeler": [
+      "Her ventilatörlü kuvözün yanında balon-valf-maske hazır",
+      "T-parça canlandırıcı hazır ve gaz bağlantısı çalışıyor",
+      "Yenidoğan boyutlarında maske ve airway yeterli",
+      "Laringoskop ışığı yanıyor, yenidoğan bıçakları eksiksiz",
+      "Çeşitli numaralarda endotrakeal tüp ve aspirasyon kateteri yeterli",
+      "Acil ilaç seti eksiksiz ve süresi içinde",
+      "Oksijen çıkışı çalışıyor",
+      "Basınçlı hava çıkışı çalışıyor",
+      "Vakum çıkışı çalışıyor",
+      "Tüm priz ve kesintisiz güç bağlantıları sağlam",
+      "Oksijen-hava karıştırıcı çalışıyor",
+      "Taşınabilir aspiratör ve oksijen tüpü hazır",
+      "Eksik malzeme tamamlandı"
+     ],
+     "alt": [
+      "Kontrol eden (paraf)",
+      "Sorumlu hemşire (haftalık paraf)"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "YD.FR.17",
+   "ad": "Yenidoğan Yoğun Bakım Gürültü Ölçüm Kayıt Formu",
+   "birim": [
+    "yybu"
+   ],
+   "doldur": "yillik",
+   "takip": "yillik",
+   "oncelik": 2,
+   "sorumlu": "Kalite birimi / iş sağlığı ve güvenliği uzmanı",
+   "amac": "Ünite gürültüsünün yılda bir kez ve değişiklik sonrası kalibre cihazla ölçülmesini ve önlemlerin kaydını sağlar.",
+   "dayanak": [
+    "SYD09"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Ölçüm bilgileri",
+     "alanlar": [
+      "Ölçüm tarihi|tarih",
+      "Birim|birim",
+      "Ölçüm cihazı ve kalibrasyon tarihi|",
+      "Ölçüm nedeni|secim:Yıllık planlı;Personel sayısı değişti;Cihaz ya da kuvöz sayısı değişti;Çevresel değişiklik;Şikâyet",
+      "Kurum hedef değeri (dB(A))|"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Ölçüm kaydı (yoğun ve sakin saatleri içerecek şekilde farklı zamanlarda)",
+     "sutunlar": [
+      "Gün|",
+      "Saat|saat",
+      "Ölçüm noktası",
+      "Ölçülen dB(A)|sayi",
+      "Gürültü kaynağı",
+      "Ölçen"
+     ],
+     "satir": 10
+    },
+    {
+     "tip": "alan",
+     "baslik": "Değerlendirme",
+     "alanlar": [
+      "Hedef değerin aşıldığı noktalar|uzun",
+      "Alınan / planlanan önlemler|uzun"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Ölçümü yapan",
+      "Birim sorumlusu"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "YD.FR.18",
+   "ad": "Yenidoğan Beslenme İzlem Formu",
+   "birim": [
+    "yybu"
+   ],
+   "doldur": "gunluk",
+   "takip": "yok",
+   "oncelik": 1,
+   "hasta": true,
+   "yon": "yatay",
+   "sorumlu": "Hasta bakan hemşire",
+   "amac": "Bebeğin beslenme türü, miktarı ve toleransının düzenli izlenip büyümesinin takibini sağlar.",
+   "dayanak": [
+    "SYD13"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Bebek bilgileri",
+     "alanlar": [
+      "Ad soyad / Protokol no|",
+      "Doğum ağırlığı (g)|sayi",
+      "Hekim istemi: günlük besin miktarı ve türü|uzun"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Beslenme kaydı",
+     "sutunlar": [
+      "Tarih|tarih",
+      "Saat|saat",
+      "Besin türü|secim:Anne sütü;Donör süt;Formül;Anne sütü + güçlendirici;Parenteral",
+      "Veriliş yolu|secim:Emzirme;Biberon;Fincan;Orogastrik sonda;Nazogastrik sonda",
+      "Verilen miktar (mL)|sayi",
+      "Tolerans|secim:İyi;Kusma;Rezidü;Şişkinlik",
+      "Günlük ağırlık (g)|sayi",
+      "Paraf"
+     ],
+     "satir": 16
+    },
+    {
+     "tip": "alan",
+     "baslik": "Günlük özet",
+     "alanlar": [
+      "Toplam enteral (mL)|sayi",
+      "Toplam parenteral (mL)|sayi",
+      "Beslenme sorunu ve hekime bildirim|uzun"
+     ]
+    }
+   ]
+  }
+ ],
+ "sks": {
+  "SYD01": "Yenidoğan yoğun bakım süreç ve kuralları",
+  "SYD02": "Yenidoğan temel bakım hizmetleri",
+  "SYD03": "Ünitenin fiziki düzenlemeleri",
+  "SYD04": "Kuvöz başı gaz paneli ve canlandırma ekipmanı",
+  "SYD05": "Havalandırma, sıcaklık ve nem",
+  "SYD06": "El hijyeni malzemeleri",
+  "SYD07": "Yenidoğanda aile merkezli bakım",
+  "SYD08": "Anne-bebek uyum odası",
+  "SYD09": "Gürültü ölçümü ve kontrolü",
+  "SYD10": "Bebeklerde ölüm riski skorlaması",
+  "SYD11": "Bebekte sepsis ve organ yetmezliği izlemi",
+  "SYD12": "Fototerapi, oksijen ve kuvöz güvenliği",
+  "SYD13": "Beslenme izlemi ve anne sütü düzeni",
+  "SYD14": "Güvenli bebek transferi",
+  "SYD15": "Kabul, taburculuk ve sevk ölçütleri",
+  "SYD16": "Hava yolu izlemi kuralları"
+ },
+ "kaynaklar": [
+  {
+   "ad": "Sağlıkta Kalite Standartları Hastane 6.1 (Yenidoğan Yoğun Bakım bölümü, SYD01-SYD16)",
+   "url": "https://skskalite.com.tr/sks-hastane/",
+   "not": "Standart kodları ve kapsam; oda sıcaklığı/nemi SYD05.03'ten"
+  },
+  {
+   "ad": "Sağlıkta Kalite Standartları Gösterge Yönetimi Rehberi 3.0",
+   "url": "",
+   "not": "Yenidoğan yoğun bakım göstergeleri (kolostrum, yalnızca anne sütüyle taburcu)"
+  },
+  {
+   "ad": "Yataklı Tedavi Kurumları Enfeksiyon Kontrol Yönetmeliği (RG 18.12.2025/33111)",
+   "url": "https://www.alomaliye.com/2025/12/18/yatakli-tedavi-kurumlari-enfeksiyon-kontrol-yonetmeligi/",
+   "not": "md. 9 (ğ): yüksek riskli birimlerin altı ayda bir denetimi"
+  },
+  {
+   "ad": "CDC, Breast Milk Storage and Preparation (anne sütü saklama süreleri)",
+   "url": "https://www.cdc.gov/breastfeeding/breast-milk-preparation-and-storage/handling-breastmilk.html",
+   "not": "Arama sonuçlarıyla doğrulandı; sayfanın kendisi açılamadı. Yoğun bakımdaki bebek için kurum protokolü esastır."
+  }
+ ]
+}

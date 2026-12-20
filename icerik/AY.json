@@ -1,0 +1,1185 @@
+{
+ "klasor": "AY",
+ "dokumanlar": [
+  {
+   "kod": "AY.PR.40",
+   "ad": "Atık Yönetimi Prosedürü",
+   "birim": [
+    "*"
+   ],
+   "doldur": "yillik",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Atık yönetimi sorumlusu / Atık yönetim komisyonu",
+   "amac": "Hastanede oluşan tüm atıkların kaynağında ayrılması, taşınması, depolanması ve teslimine ilişkin kuralları tek yerde toplar.",
+   "dayanak": [
+    "DAY01",
+    "DAY02",
+    "DAY03",
+    "DAY04",
+    "DAY05"
+   ],
+   "mevzuat": [
+    "Tıbbi Atıkların Kontrolü Yönetmeliği (RG 25.01.2017/29959; değişiklik RG 18.08.2022/31927) md. 9, 10, 11, 12, 13, 15, 22, 23"
+   ],
+   "bolumler": [
+    {
+     "tip": "metin",
+     "baslik": "Amaç",
+     "paragraf": [
+      "Hastane faaliyetleriyle oluşan atıkların insan sağlığına ve çevreye zarar vermeden, mevzuata uygun şekilde yönetilmesini sağlamaktır."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Kapsam",
+     "paragraf": [
+      "Hastanenin tüm birimlerinde oluşan evsel, ambalaj, tıbbi, tehlikeli atıkları ve radyoaktif atık konusunda yapılacakları kapsar. Radyoaktif atık, nükleer mevzuata göre ilgili kurum kurallarıyla yönetilir."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Tanımlar",
+     "maddeler": [
+      "Tıbbi atık: enfeksiyon yapıcı, patolojik ve kesici-delici atıkların tümü.",
+      "Geçici depo: tıbbi atığın işleme tesisine gitmeden önce beklediği kilitli alan ya da konteyner.",
+      "Atık yönetim komisyonu: atık yönetim planını hazırlayan, güncelleyen ve izleyen kurul."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Sorumlular",
+     "maddeler": [
+      "Başhekim ve hastane yönetimi: kaynak, personel ve sözleşmelerin sağlanması; belediye ya da yüklenici ile protokol yapılması.",
+      "Atık yönetimi sorumlusu: planın uygulanması, kayıtların tutulması, çevrimiçi sistem işlemleri ve yıllık beyan.",
+      "Birim sorumluları: kaynağında ayrıştırma ve uygun kutuların bulunması.",
+      "Sağlık çalışanları: atığı oluştuğu yerde doğru kaba atmak.",
+      "Temizlik / atık taşıma personeli: toplama, iç taşıma, depoya yerleştirme ve temizlik.",
+      "Enfeksiyon kontrol hemşiresi ve çalışan sağlığı birimi: denetim, eğitim ve aşılama-sağlık kontrolü."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Faaliyet akışı",
+     "maddeler": [
+      "Atık kaynağında oluştuğu anda türüne göre ayrılır; tıbbi atık hiçbir şekilde evsel ya da ambalaj atığı ile karıştırılmaz (bkz. AY.TL.40).",
+      "Atık kutuları kaynağa yakın, yeterli sayıda ve türünü anlatan işaretle bulundurulur; her birimde yedek torba ve kesici-delici kabı bulunur.",
+      "Torbalar en fazla dörtte üçü doluyken ağzı sıkıca bağlanır; torba üzerine birim ve tarih etiketi yapıştırılır.",
+      "Tıbbi atık, kapaklı turuncu taşıma kovası ya da konteyneriyle ve koruyucu giysi giyen görevli tarafından önceden belirlenmiş güzergâhta geçici depoya taşınır (AY.TL.41).",
+      "Tıbbi atık geçici depoda ya da konteynerde 48 saati aşmayacak süre bekler; depo sıcaklığı +4 °C ve kapasite uygunsa bekleme en çok bir haftaya uzatılabilir.",
+      "Atık, çevrimiçi sistem kullanılarak lisanslı taşıma aracına tartılarak teslim edilir; günlük 1 kilograma kadar atık üreten kuruluşlar atık alındı belgesi/makbuzu kullanır.",
+      "Tehlikeli atıklar (kimyasal, ilaç, pil, floresan lamba, röntgen çözeltisi) ayrı, kapalı ve etiketli kaplarda toplanır; lisanslı firmaya teslim edilir.",
+      "Ambalaj ve sıfır atık kapsamındaki atıklar ayrı toplanır ve geri kazanıma verilir; miktarlar kayda alınır.",
+      "Atık miktarları her ay özetlenir, azaltma hedefleri komisyonda değerlendirilir; yıllık atık beyanı her yıl Mart sonuna kadar çevrimiçi yapılır.",
+      "Kaza, dökülme ve yaralanma durumunda AY.TL.42 uygulanır ve AY.FR.47 doldurulur."
+     ],
+     "sirali": true
+    },
+    {
+     "tip": "metin",
+     "baslik": "2022 değişikliği ile gelen noktalar",
+     "maddeler": [
+      "Günlük 1 kilogramdan fazla tıbbi atık üreten kuruluşlar atığı Bakanlık çevrimiçi sistemini kullanarak lisanslı taşıma aracına teslim eder; 1 kilograma kadar üretenler tıbbi atık alındı belgesi/makbuzu kullanır.",
+      "Yönetmelik, tıbbi atık yönetiminde görevli personelin ilgili alanda MYK Mesleki Yeterlilik Belgesi'ne sahip olmasını şart koşar; belgesi olmayan personel için geçiş hükmü (geçici madde 6) ve il müdürlüğü eğitim programı izlenir.",
+      "Görevli personelin periyodik eğitimi yeniden düzenlenmiştir (md. 23). En çok altı ayda bir sağlık kontrolü ise 2017'den beri geçerli kuraldır (md. 9)."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "İlgili dokümanlar",
+     "maddeler": [
+      "AY.PL.40 Hastane Atık Yönetim Planı",
+      "AY.TL.40 Atık Ayrıştırma Talimatı",
+      "AY.TL.41 Tıbbi Atık Toplama ve İç Taşıma Talimatı",
+      "AY.TL.42 Atık Dökülme ve Yaralanma Müdahale Talimatı",
+      "AY.FR.40-AY.FR.49 Atık kayıt ve denetim formları"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "AY.PL.40",
+   "ad": "Hastane Atık Yönetim Planı",
+   "birim": [
+    "*"
+   ],
+   "doldur": "yillik",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Atık yönetimi sorumlusu / Başhekim yardımcısı",
+   "amac": "Tıbbi atık yönetim planında Yönetmeliğin istediği bilgileri bir araya getirir ve her yıl güncellenmesini sağlar.",
+   "dayanak": [
+    "DAY01",
+    "DAY03",
+    "DAY04"
+   ],
+   "mevzuat": [
+    "Tıbbi Atıkların Kontrolü Yönetmeliği (RG 25.01.2017/29959; değişiklik RG 18.08.2022/31927) md. 22"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Plan bilgileri",
+     "alanlar": [
+      "Plan yılı",
+      "Hazırlayan atık yönetimi sorumlusu",
+      "Atık yönetim komisyonu karar tarihi|tarih",
+      "Günlük ortalama tıbbi atık (kg)|sayi",
+      "Geçici depo ya da konteyner|secim:Depo;Konteyner",
+      "Tıbbi atığı alan belediye / kuruluş",
+      "Protokol tarihi|tarih"
+     ]
+    },
+    {
+     "tip": "tablo",
+     "baslik": "Atık türleri ve yönetimi",
+     "sutunlar": [
+      "Atık türü",
+      "Başlıca kaynak birimler",
+      "Toplama kabı",
+      "Geçici bekletme",
+      "Bertaraf / teslim"
+     ],
+     "satirlar": [
+      [
+       "Enfeksiyöz tıbbi atık",
+       "Klinikler, acil, poliklinik, laboratuvar",
+       "Kırmızı torba, turuncu taşıma kovası",
+       "Geçici depo/konteyner, en çok 48 saat (koşullu bir hafta)",
+       "Lisanslı taşıma aracı, işleme tesisi"
+      ],
+      [
+       "Kesici-delici atık",
+       "Tüm hasta bakım alanları",
+       "Kesici-delici atık kutusu",
+       "Dolunca torbaya konup depoya",
+       "Tıbbi atıkla birlikte"
+      ],
+      [
+       "Patolojik atık",
+       "Ameliyathane, doğumhane, patoloji",
+       "Patolojik atık kabı (kırmızı, kapaklı)",
+       "Diğer tıbbi atıklardan ayrı kapta tutulur",
+       "Yakma ya da uygun işleme"
+      ],
+      [
+       "Kimyasal / tehlikeli atık",
+       "Laboratuvar, radyoloji, temizlik, teknik",
+       "Etiketli kapalı kap",
+       "Ayrı güvenli alan",
+       "Lisanslı firma"
+      ],
+      [
+       "İlaç atığı",
+       "Eczane, servisler",
+       "Etiketli kutu",
+       "Eczane içinde ayrı",
+       "Lisanslı firma"
+      ],
+      [
+       "Pil / floresan",
+       "Tüm birimler, teknik servis",
+       "Pil ve floresan kutusu",
+       "Teknik depo",
+       "Toplama noktası / lisanslı firma"
+      ],
+      [
+       "Ambalaj / sıfır atık",
+       "Tüm birimler",
+       "Renk kodlu geri kazanım kutusu",
+       "Ayrı alan",
+       "Geri kazanım firması"
+      ],
+      [
+       "Genel (evsel) atık",
+       "Tüm birimler",
+       "Genel atık kutusu",
+       "-",
+       "Belediye"
+      ]
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Toplama rotası ve saatleri",
+     "sutunlar": [
+      "Güzergâh / birim grubu",
+      "Toplama saati",
+      "Sıklık|secim:Günde 1;Günde 2;Günde 3;Gerektikçe",
+      "Sorumlu görevli",
+      "Taşıma kabı"
+     ],
+     "satir": 10
+    },
+    {
+     "tip": "metin",
+     "baslik": "Planın zorunlu içeriği",
+     "maddeler": [
+      "Atık üreticileri ve miktarları",
+      "Toplama ve taşımada kullanılan araç ve ekipman, bunların temizliği",
+      "Toplama sıklığı, rotası ve geçici depolama sistemi",
+      "Kaza anında alınacak önlemler",
+      "Sorumlu personel ve eğitimleri",
+      "Plan yılda bir güncellenir; değişiklikler komisyon tutanağına işlenir"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Atık yönetimi sorumlusu",
+      "Başhekim yardımcısı"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "AY.TL.40",
+   "ad": "Atık Ayrıştırma Talimatı",
+   "birim": [
+    "*"
+   ],
+   "doldur": "yillik",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Atık yönetimi sorumlusu",
+   "amac": "Her çalışanın atığı doğru torba ve kaba atmasını sağlayarak çapraz karışmayı önler.",
+   "dayanak": [
+    "DAY02"
+   ],
+   "mevzuat": [
+    "Tıbbi Atıkların Kontrolü Yönetmeliği (RG 25.01.2017/29959; değişiklik RG 18.08.2022/31927) md. 10",
+    "Sıfır Atık Yönetmeliği (RG 12.07.2019/30829; değişiklik RG 09.10.2021/31623) md. 14 (kutu renkleri)"
+   ],
+   "bolumler": [
+    {
+     "tip": "metin",
+     "baslik": "Amaç",
+     "paragraf": [
+      "Atıkların oluştuğu yerde türüne göre ayrılmasının kurallarını göstermektir."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Kapsam",
+     "paragraf": [
+      "Hastanedeki tüm sağlık çalışanlarını, temizlik ve destek personelini kapsar."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Sorumlular",
+     "paragraf": [
+      "Atığı üreten çalışan ayrıştırmayı yapar; birim sorumlusu kutu ve torba bulunmasını sağlar; temizlik görevlisi karışık atık görürse birim sorumlusuna bildirir."
+     ]
+    },
+    {
+     "tip": "tablo",
+     "baslik": "Atık türüne göre kap ve torba",
+     "sutunlar": [
+      "Atık türü",
+      "Örnek",
+      "Kap / torba",
+      "Kapta olması gereken işaret"
+     ],
+     "satirlar": [
+      [
+       "Enfeksiyöz tıbbi atık",
+       "Kan, vücut sıvısı bulaşmış gazlı bez, eldiven, sonda, hasta bakım atıkları",
+       "Kırmızı plastik tıbbi atık torbası (turuncu kapaklı kovada)",
+       "Siyah biyotehlike amblemi ve “DİKKAT! TIBBİ ATIK”"
+      ],
+      [
+       "Kesici-delici atık",
+       "İğne ucu, enjektör, bisturi ucu, lanset, ampul, kırık cam, lam-lamel",
+       "Delinmez, kapağı kapanan kesici-delici atık kutusu",
+       "Biyotehlike amblemi ve “DİKKAT! KESİCİ ve DELİCİ TIBBİ ATIK”"
+      ],
+      [
+       "Patolojik atık",
+       "Doku, organ, plasenta, vücut parçası",
+       "Kapaklı, kırmızı patolojik atık kabı",
+       "Biyotehlike amblemi ve “DİKKAT! PATOLOJİK TIBBİ ATIK”"
+      ],
+      [
+       "Genel atık (geri kazanılamayan)",
+       "Kullanılmış kâğıt mendil, kirli ambalaj, süpürme atığı",
+       "Koyu gri kutu",
+       "Kutuya atılacak atığın adı ya da şekli"
+      ],
+      [
+       "Yiyecek artığı (biyo-bozunur)",
+       "Tepsi ve mutfak artığı, sebze-meyve kabuğu, çay posası",
+       "Ayrı toplanıyorsa kahverengi kutu",
+       "Kutuya atılacak atığın adı ya da şekli"
+      ],
+      [
+       "Ambalaj atığı (sıfır atık)",
+       "Temiz karton, kâğıt, plastik şişe, cam, metal kutu",
+       "Birlikte toplanıyorsa mavi kutu; türüne göre ayrılıyorsa kâğıt mavi, plastik sarı, cam yeşil, metal açık gri",
+       "Kutuya atılacak atığın adı ya da şekli"
+      ],
+      [
+       "Tehlikeli atık",
+       "Kimyasal, dezenfektan kalıntısı, ilaç, pil, floresan lamba, röntgen banyo çözeltisi",
+       "Etiketli, kapalı özel kap (atık ilaç için beyaz, kilitli kutu)",
+       "Atığın adı ve tehlike işareti"
+      ],
+      [
+       "Radyoaktif atık",
+       "Nükleer tıp kaynaklı malzeme",
+       "Birimin radyasyon güvenliği kuralına göre",
+       "Radyasyon uyarı işareti"
+      ]
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Faaliyet akışı",
+     "maddeler": [
+      "Atığı elinize almadan önce hangi türden olduğuna bakın; kararsızsanız birim sorumlusuna sorun.",
+      "Enfeksiyöz atığı kırmızı torbaya, kesici-delici atığı doğrudan kesici-delici kutusuna atın; iğneyi kılıfa geri takmayın, bükmeyin.",
+      "Sıvı atığı emici malzemeyle yoğunlaştırıp tıbbi atık torbasına koyun.",
+      "Formalin gibi bir kimyasalla işlem görmüş dokuyu öteki tıbbi atıklardan ayrı kaba koyun ve üzerine yazın; bu atık sterilizasyona gitmez, yakılır.",
+      "Torbayı sıkıştırmayın, içindekini başka kaba aktarmayın, torbadan atık geri çıkarmayın.",
+      "Torba ve kutu dörtte üçü dolunca torbanın ağzını bağlayın, kutunun kapağını kilitleyin; birim ve tarih etiketi yazın. Kapatılan kesici-delici kutusunu kırmızı tıbbi atık torbasına koyun.",
+      "Tıbbi atığı genel atık ya da ambalaj kutusuna, genel atığı kırmızı torbaya atmayın.",
+      "Yanlış atılmış atık görürseniz kendi başınıza elle ayıklamayın; birim sorumlusunu çağırın.",
+      "Torbayı elde taşımayın; kapaklı atık arabasıyla görevli personele teslim edin."
+     ],
+     "sirali": true
+    },
+    {
+     "tip": "metin",
+     "baslik": "İlgili dokümanlar",
+     "maddeler": [
+      "AY.FR.40 Birim Atık Ayrıştırma Denetim Formu",
+      "AY.TL.41 Tıbbi Atık Toplama ve İç Taşıma Talimatı"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "AY.TL.41",
+   "ad": "Tıbbi Atık Toplama ve İç Taşıma Talimatı",
+   "birim": [
+    "temizlik",
+    "atik"
+   ],
+   "doldur": "yillik",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Atık taşıma personeli / temizlik sorumlusu",
+   "amac": "Tıbbi atığın bulaş riskine yol açmadan birimlerden geçici depoya ulaşmasını sağlar.",
+   "dayanak": [
+    "DAY03",
+    "DAY04"
+   ],
+   "mevzuat": [
+    "Tıbbi Atıkların Kontrolü Yönetmeliği (RG 25.01.2017/29959; değişiklik RG 18.08.2022/31927) md. 11, 27"
+   ],
+   "bolumler": [
+    {
+     "tip": "metin",
+     "baslik": "Amaç",
+     "paragraf": [
+      "Tıbbi atık torbalarının birimlerden alınıp geçici depoya taşınmasının güvenli yapılmasını sağlamaktır."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Kapsam",
+     "paragraf": [
+      "Hastane içinde tıbbi atık toplayan ve taşıyan tüm personeli kapsar."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Sorumlular",
+     "paragraf": [
+      "Atık taşıma personeli işlemi yapar ve çizelgeyi doldurur; temizlik sorumlusu rotayı planlar; atık yönetimi sorumlusu denetler."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Gerekli ekipman",
+     "maddeler": [
+      "Turuncu renkli, kapaklı, sadece tıbbi atık için ayrılmış taşıma kovası ya da arabası; üzerinde biyotehlike amblemi ve “DİKKAT! TIBBİ ATIK” ibaresi",
+      "Turuncu özel koruyucu giysi, eldiven, koruyucu gözlük, maske, çizme",
+      "Yedek tıbbi atık torbası ve kesici-delici kutusu, dökülme müdahale seti"
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Faaliyet akışı",
+     "maddeler": [
+      "Koruyucu giysi ve ekipmanı eksiksiz giyin; el hijyeni yapın.",
+      "Önceden belirlenen güzergâhı ve saatleri izleyin; hasta ve ziyaretçi yoğunluğu olan, temiz alanlardan geçmekten mümkün olduğunca kaçının.",
+      "Her birimde torba ağzının sıkıca bağlandığını, dörtte üçten fazla dolu olmadığını ve birim etiketinin bulunduğunu kontrol edin.",
+      "Torbayı gövdenizden uzak tutarak taşıma kovasına yerleştirin; torba ve patolojik kaplar elde taşınmaz, sıkıştırılmaz.",
+      "Atık bacasını ve yürüyen şeridi kullanmayın; asansörde mümkünse atık taşıma için ayrılmış saati kullanın.",
+      "Tıbbi atığı başka atıklarla aynı araca yüklemeyin.",
+      "Yeni torba ve kesici-delici kutuyu birime bırakın.",
+      "Geçici depoda atığı boşaltın, kapıyı kilitleyin, kayıt çizelgesine tarih, saat ve ağırlığı yazın.",
+      "Taşıma kovasını ve arabayı her gün temizleyip dezenfekte edin; torba yırtılması ya da dökülme olursa atığı yeni torbaya alın ve kabı hemen dezenfekte edin.",
+      "Çıkarırken koruyucu giysiyi ayrı alana bırakın, eldiveni atın, ellerinizi yıkayın."
+     ],
+     "sirali": true
+    },
+    {
+     "tip": "metin",
+     "baslik": "İlgili dokümanlar",
+     "maddeler": [
+      "AY.FR.42 Tıbbi Atık Geçici Deposu Günlük Kontrol Çizelgesi",
+      "AY.FR.43 Atık Taşıma Kabı Günlük Temizlik Çizelgesi",
+      "AY.TL.42 Atık Dökülme ve Yaralanma Müdahale Talimatı"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "AY.TL.42",
+   "ad": "Atık Dökülme ve Yaralanma Müdahale Talimatı",
+   "birim": [
+    "*"
+   ],
+   "doldur": "yillik",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Atık yönetimi sorumlusu / Çalışan sağlığı sorumlusu",
+   "amac": "Torba yırtılması, atık dökülmesi ya da kesici-delici yaralanma anında ilk yapılacakları göstererek çalışan ve çevre güvenliğini sağlar.",
+   "dayanak": [
+    "DAY03",
+    "DAY05"
+   ],
+   "mevzuat": [
+    "Tıbbi Atıkların Kontrolü Yönetmeliği (RG 25.01.2017/29959; değişiklik RG 18.08.2022/31927) md. 11, 13, 15, 23"
+   ],
+   "bolumler": [
+    {
+     "tip": "metin",
+     "baslik": "Amaç",
+     "paragraf": [
+      "Atık dökülmesi, torba yırtılması ve atıkla ilişkili yaralanmalara karşı hızlı ve güvenli hareket edilmesini sağlamaktır."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Kapsam",
+     "paragraf": [
+      "Atığı toplayan, taşıyan, depolayan ve atığa maruz kalan tüm çalışanları kapsar."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Sorumlular",
+     "paragraf": [
+      "Olayı gören çalışan ilk müdahaleyi yapar ve bildirir; birim sorumlusu bildirimi ulaştırır; atık yönetimi sorumlusu olayı kayda alır; çalışan sağlığı birimi yaralanmayı takip eder."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Atık dökülmesi",
+     "maddeler": [
+      "Alanı işaretleyin, kişilerin geçişini engelleyin, koruyucu ekipman giyin.",
+      "Dökülen katı atığı uygun ekipmanla (maşa, faraş) yeni tıbbi atık torbasına alın; kırık camı ellemeyin.",
+      "Sıvı atığı emici malzemeye emdirip tıbbi atık torbasına koyun.",
+      "Yüzeyi önce su ve deterjanla silin; sonra dezenfektan uygulayıp üreticinin yazdığı temas süresi kadar bekleyin (DS.TL.03).",
+      "Kullandığınız ekipmanı ve torbanın yırtıldığı kovayı ya da konteyneri aynı sırayla temizleyip dezenfekte edin.",
+      "AY.FR.47 Atık Kaza ve Dökülme Bildirim Formunu doldurun."
+     ],
+     "sirali": true
+    },
+    {
+     "tip": "metin",
+     "baslik": "Kesici-delici yaralanma ya da kan-vücut sıvısı teması",
+     "maddeler": [
+      "Yarayı akan suyla ve sabunla yıkayın; göz ve mukozaya sıçramışsa bol suyla yıkayın.",
+      "Yarayı ağızla emmeyin, sıkmayın, fırçalamayın.",
+      "Hemen birim sorumlusuna ve çalışan sağlığı birimine bildirin; kaynak hasta bilgisi için ilgili hekimi bilgilendirin.",
+      "Çalışan sağlığı birimi işleme göre testleri ve aşı/profilaksiyi başlatır.",
+      "Yaralanmayı SÇ.FR.01, sıçramayı SÇ.FR.02 ile kayda geçirin; izlem SÇ.TL.01'e göre yapılır."
+     ],
+     "sirali": true
+    },
+    {
+     "tip": "metin",
+     "baslik": "İlgili dokümanlar",
+     "maddeler": [
+      "AY.FR.47 Atık Kaza ve Dökülme Bildirim Formu"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "AY.FR.40",
+   "ad": "Birim Atık Ayrıştırma Denetim Formu",
+   "birim": [
+    "@hasta",
+    "@lab",
+    "@destek"
+   ],
+   "doldur": "3aylik",
+   "takip": "3aylik",
+   "oncelik": 1,
+   "sorumlu": "Atık yönetimi sorumlusu / Enfeksiyon kontrol hemşiresi",
+   "amac": "Birimlerde atığın kaynağında doğru ayrıştırıldığının gözle denetlenmesini sağlar.",
+   "dayanak": [
+    "DAY02",
+    "DAY03"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Denetim bilgileri",
+     "alanlar": [
+      "Denetim tarihi|tarih",
+      "Denetlenen birim|birim",
+      "Denetleyen",
+      "Görüşülen kişi"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Kaplar ve torbalar",
+     "olcek": "uygun",
+     "maddeler": [
+      "Birimde kırmızı tıbbi atık torbası kullanılan kovalar var",
+      "Tıbbi atık kovalarında biyotehlike amblemi ve ibare var",
+      "Kesici-delici atık kutusu işlem alanında kolay erişimde",
+      "Genel atık kutusu ayrı ve işaretli",
+      "Ambalaj/geri kazanım kutusu ayrı ve işaretli",
+      "Kimyasal ve ilaç atığı için etiketli kap mevcut",
+      "Yedek torba ve kutu birimde mevcut",
+      "Tüm kapaklı kutular pedalı ya da kolay açılır durumda"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Ayrıştırma uygulaması",
+     "olcek": "uygun",
+     "maddeler": [
+      "Genel atık kutusunda tıbbi atık yok",
+      "Tıbbi atık torbasında genel atık ya da ambalaj yok",
+      "Kesici-delici kutusunda iğne dışında sıvı, kâğıt ya da plastik yok",
+      "Kesici-delici kutuları dörtte üçten fazla dolu değil",
+      "Torbalar dörtte üçten fazla dolu değil",
+      "Torbalar sıkıştırılmıyor",
+      "Pil, ilaç ve kimyasal atık genel atığa atılmamış",
+      "Torba ağızları sıkıca bağlı ve birim etiketli"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Çalışan bilgisi",
+     "olcek": "evet",
+     "maddeler": [
+      "Çalışanlar kırmızı torbaya girecek atığı sayabiliyor",
+      "Çalışanlar iğne ucunu kılıfa takmıyor",
+      "Çalışanlar yırtılan torbada ne yapacağını biliyor",
+      "Atık ayrıştırma posteri görünür yerde asılı",
+      "Atık eğitimi alan çalışan sayısı birim kadrosuna uygun"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Sonuç",
+     "alanlar": [
+      "Bulunan uygunsuzluk ve verilen süre|uzun"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Denetleyen",
+      "Birim sorumlusu"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "AY.FR.41",
+   "ad": "Tıbbi Atık Tartım ve Teslim Çizelgesi",
+   "birim": [
+    "atik",
+    "@destek"
+   ],
+   "doldur": "gunluk",
+   "takip": "aylik",
+   "oncelik": 1,
+   "sorumlu": "Atık yönetimi görevlisi",
+   "amac": "Hastanede oluşan tıbbi atığın tartıldığını ve çevrimiçi sistem ya da makbuz yoluyla teslim edildiğini kayda alır.",
+   "dayanak": [
+    "DAY04",
+    "DAY01"
+   ],
+   "mevzuat": [
+    "Tıbbi Atıkların Kontrolü Yönetmeliği (RG 25.01.2017/29959; değişiklik RG 18.08.2022/31927) md. 12, 15, 28"
+   ],
+   "yon": "yatay",
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Üst bilgi",
+     "alanlar": [
+      "Ay/Yıl",
+      "Tartı cihazı no ve kalibrasyon tarihi",
+      "Teslim yöntemi|secim:Bakanlık çevrimiçi sistemi;Atık alındı belgesi/makbuzu"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Tartım ve teslim kaydı",
+     "sutunlar": [
+      "Tarih|tarih",
+      "Enfeksiyöz atık (kg)|sayi",
+      "Kesici-delici (kg)|sayi",
+      "Patolojik (kg)|sayi",
+      "Teslim saati|saat",
+      "Taşıyıcı araç plakası",
+      "Sistem / makbuz no",
+      "Teslim eden (paraf)",
+      "Teslim alan (paraf)"
+     ],
+     "satir": 31
+    },
+    {
+     "tip": "metin",
+     "baslik": "Açıklama",
+     "paragraf": [
+      "Atık, geçici depoda en çok 48 saat bekler; koşullar uygunsa bu süre bir haftayı geçmez. Makbuz kullanılıyorsa üç nüsha düzenlenir ve nüshalar en az üç yıl saklanır. Tüm miktarlar çevrimiçi sistemdeki kayıtla uyumlu olmalıdır."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "AY.FR.42",
+   "ad": "Tıbbi Atık Geçici Deposu Günlük Kontrol ve Temizlik Çizelgesi",
+   "birim": [
+    "atik",
+    "@destek"
+   ],
+   "doldur": "gunluk",
+   "takip": "aylik",
+   "oncelik": 1,
+   "sorumlu": "Atık depo sorumlusu / temizlik görevlisi",
+   "amac": "Geçici deponun kilidi, temizliği, sıcaklığı ve bekleme süresinin her gün izlenmesini sağlar.",
+   "dayanak": [
+    "DAY04"
+   ],
+   "mevzuat": [
+    "Tıbbi Atıkların Kontrolü Yönetmeliği (RG 25.01.2017/29959; değişiklik RG 18.08.2022/31927) md. 12, 13, 14"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Üst bilgi",
+     "alanlar": [
+      "Ay/Yıl",
+      "Depo / konteyner adı"
+     ]
+    },
+    {
+     "tip": "gunluk",
+     "baslik": "Günlük kontrol",
+     "donem": "ay",
+     "maddeler": [
+      "Kapı kilitli, giriş yetkililere ait",
+      "Kapıda biyotehlike amblemi ve uyarı yazısı okunuyor",
+      "Depo, atık alındıktan sonra temizlenip dezenfekte edildi",
+      "Zeminde atık, sıvı ya da leke yok",
+      "Böcek, kemirgen ya da hayvan izi yok",
+      "Koku ve havalandırma uygun",
+      "Torbalar yerden kaldırılmış ve düzenli dizilmiş",
+      "En eski atık 48 saati aşmamış (+4 °C'de tutulan depoda bir haftayı)",
+      "Temizlik malzemesi ve yedek torba yerinde",
+      "Koruyucu ekipman depo yakınında mevcut"
+     ],
+     "alt": [
+      "Kontrol eden (paraf)",
+      "Sorumlu (paraf)"
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Açıklama",
+     "paragraf": [
+      "Depoda ızgaralı drenaj ve su musluğu bulunmaz; bu yüzden depo suyla yıkanmaz, dezenfektanlı bezle ya da paspasla temizlenir. Bekleme +4 °C soğutma ile bir haftaya uzatılıyorsa sıcaklık da her gün yazılır. Temizlik ve dezenfeksiyon talimatı ile bu çizelge depo kapısı dışında asılı olmalıdır."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "AY.FR.43",
+   "ad": "Atık Taşıma Kabı Günlük Temizlik Çizelgesi",
+   "birim": [
+    "atik",
+    "temizlik"
+   ],
+   "doldur": "gunluk",
+   "takip": "aylik",
+   "oncelik": 2,
+   "sorumlu": "Atık taşıma personeli",
+   "amac": "Tıbbi atık taşıma kovası ve arabalarının her gün temizlenip dezenfekte edildiğinin kaydını tutar.",
+   "dayanak": [
+    "DAY03"
+   ],
+   "mevzuat": [
+    "Tıbbi Atıkların Kontrolü Yönetmeliği (RG 25.01.2017/29959; değişiklik RG 18.08.2022/31927) md. 11"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Üst bilgi",
+     "alanlar": [
+      "Ay/Yıl",
+      "Taşıma kabı / araba no"
+     ]
+    },
+    {
+     "tip": "gunluk",
+     "baslik": "Günlük işlem",
+     "donem": "ay",
+     "maddeler": [
+      "Kap içi boşaltıldı ve yıkandı",
+      "Dış yüzey silindi",
+      "Uygun dezenfektan uygulandı",
+      "Dezenfektan temas süresi beklendi",
+      "Durulandı ve kurutuldu",
+      "Kapak ve tekerlekler sağlam",
+      "Biyotehlike amblemi ve ibare okunuyor",
+      "Dökülme/yırtılma sonrası ek dezenfeksiyon yapıldı"
+     ],
+     "alt": [
+      "Yapan (paraf)",
+      "Kontrol eden (paraf)"
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Açıklama",
+     "paragraf": [
+      "Dezenfektan ürünü, konsantrasyonu ve temas süresi Enfeksiyon Kontrol Komitesi'nin onayladığı listeye göre uygulanır."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "AY.FR.44",
+   "ad": "Atık Taşıma Personeli KKD ve Eğitim Kontrol Formu",
+   "birim": [
+    "atik",
+    "temizlik",
+    "isg"
+   ],
+   "doldur": "6aylik",
+   "takip": "6aylik",
+   "oncelik": 1,
+   "sorumlu": "Atık yönetimi sorumlusu / Çalışan sağlığı sorumlusu",
+   "amac": "Tıbbi atıkla çalışan personelin koruyucu ekipman, eğitim, belge ve sağlık kontrolü durumunu doğrular.",
+   "dayanak": [
+    "DAY03",
+    "DAY05"
+   ],
+   "mevzuat": [
+    "Tıbbi Atıkların Kontrolü Yönetmeliği (RG 25.01.2017/29959; değişiklik RG 18.08.2022/31927) md. 9, 11, 23, 27"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Genel bilgiler",
+     "alanlar": [
+      "Kontrol tarihi|tarih",
+      "Kontrol eden"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Personel kontrol listesi",
+     "sutunlar": [
+      "Personel adı soyadı",
+      "Turuncu özel giysi var|secim:Evet;Hayır",
+      "Eldiven, gözlük, maske, çizme tam|secim:Evet;Hayır",
+      "Atık eğitimi tarihi|tarih",
+      "MYK belgesi var|secim:Evet;Hayır;Süreç devam ediyor",
+      "Hepatit B aşısı yapıldı|secim:Evet;Hayır",
+      "Son sağlık kontrolü|tarih",
+      "Sonuç / işlem"
+     ],
+     "satir": 15
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Ekipman ve düzen",
+     "olcek": "uygun",
+     "maddeler": [
+      "Koruyucu giysi ayrı bir yerde saklanıyor",
+      "Giysi ve ekipman hastane tarafından temizleniyor",
+      "Yedek eldiven, maske ve gözlük yeterli",
+      "Çalışanlar el hijyeni için lavabo ve antiseptiğe ulaşıyor",
+      "Dökülme müdahale seti yerinde"
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Açıklama",
+     "paragraf": [
+      "Atık yönetiminde görevli personelin periyodik eğitim alması, bağışıklanması ve en çok altı ayda bir sağlık kontrolünden geçmesi gerekir. MYK belgesi durumu kurum yönetiminin kararıyla izlenir."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "AY.FR.45",
+   "ad": "Tehlikeli Atık İzlem Çizelgesi",
+   "birim": [
+    "atik",
+    "eczane",
+    "radyoloji",
+    "@lab",
+    "teknik"
+   ],
+   "doldur": "olay",
+   "takip": "aylik",
+   "oncelik": 1,
+   "sorumlu": "Birim sorumlusu / atık yönetimi sorumlusu",
+   "amac": "Kimyasal, ilaç, pil, floresan ve röntgen kaynaklı tehlikeli atıkların ayrı toplandığını ve teslim edildiğini gösterir.",
+   "dayanak": [
+    "DAY02",
+    "DAY04"
+   ],
+   "mevzuat": [
+    "Tıbbi Atıkların Kontrolü Yönetmeliği (RG 25.01.2017/29959; değişiklik RG 18.08.2022/31927) md. 25"
+   ],
+   "yon": "yatay",
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Üst bilgi",
+     "alanlar": [
+      "Birim|birim",
+      "Yıl"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Tehlikeli atık kaydı",
+     "sutunlar": [
+      "Tarih|tarih",
+      "Atık türü|secim:Kimyasal;İlaç;Pil/akümülatör;Floresan lamba;Röntgen çözeltisi/film;Yağ;Diğer",
+      "Miktar",
+      "Kap etiketli|secim:Evet;Hayır",
+      "Depoya alan (paraf)",
+      "Teslim tarihi|tarih",
+      "Teslim alan firma ve belge no",
+      "Teslim eden (paraf)"
+     ],
+     "satir": 20
+    },
+    {
+     "tip": "metin",
+     "baslik": "Açıklama",
+     "paragraf": [
+      "Tehlikeli atıklar tıbbi atık ya da genel atıkla karıştırılmaz; kapalı, etiketli ve sızdırmaz kapta ayrı alanda beklerler. Atık kodu ve lisanslı firma bilgisi Atık Yönetimi Yönetmeliği ile firmanın sözleşmesine göre yazılır. Genotoksik (sitotoksik) atık için ayrıca ilgili birim kuralı uygulanır."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "AY.FR.46",
+   "ad": "Sıfır Atık ve Ambalaj Atığı Kayıt Formu",
+   "birim": [
+    "atik",
+    "@destek"
+   ],
+   "doldur": "aylik",
+   "takip": "aylik",
+   "oncelik": 2,
+   "sorumlu": "Atık yönetimi sorumlusu / Sıfır atık sorumlusu",
+   "amac": "Geri kazanıma verilen kâğıt, plastik, cam, metal ve benzeri atığın miktarını aylık izleyerek azaltma çalışmalarına veri sağlar.",
+   "dayanak": [
+    "DAY01",
+    "DAY02"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Üst bilgi",
+     "alanlar": [
+      "Ay/Yıl",
+      "Geri kazanım firması"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Geri kazanılan atık kaydı",
+     "sutunlar": [
+      "Tarih|tarih",
+      "Atık türü|secim:Kâğıt/karton;Plastik;Cam;Metal;Bitkisel yağ;Diğer",
+      "Miktar (kg)|sayi",
+      "Toplama yeri|birim",
+      "Teslim alan firma",
+      "Belge / fiş no",
+      "Teslim eden (paraf)"
+     ],
+     "satir": 20
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Ambalaj atığı ayrı toplama",
+     "olcek": "evet",
+     "maddeler": [
+      "Her katta ambalaj toplama kutuları var",
+      "Kutuların üzerinde toplanacak atık yazılı",
+      "Kutular doldukça boşaltılıyor",
+      "Geri kazanım atığı genel atığa karışmıyor",
+      "Bitkisel yağ atığı lisanslı firmaya teslim ediliyor",
+      "Personele sıfır atık bilgilendirmesi yapıldı"
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Açıklama",
+     "paragraf": [
+      "Kutu renkleri AY.TL.40'taki tabloda yazılıdır. Bu çizelgeden elde edilen miktarlar aylık özet formuna (AY.FR.48) aktarılır."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "AY.FR.47",
+   "ad": "Atık Kaza ve Dökülme Bildirim Formu",
+   "birim": [
+    "*"
+   ],
+   "doldur": "olay",
+   "takip": "yok",
+   "oncelik": 1,
+   "sorumlu": "Olaya karışan ya da olayı gören çalışan",
+   "amac": "Atıkla ilgili dökülme, torba yırtılması ve yaralanma olaylarının kaydedilmesini ve nedeninin araştırılmasını sağlar.",
+   "dayanak": [
+    "DAY03",
+    "DAY05"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Olay bilgileri",
+     "alanlar": [
+      "Olay tarihi|tarih",
+      "Olay saati|saat",
+      "Birim|birim",
+      "Olayın yeri",
+      "Olay türü|secim:Torba yırtılması;Atık dökülmesi;Kesici-delici yaralanma;Kimyasal temas;Depo/konteyner sorunu;Diğer",
+      "Atık türü|secim:Enfeksiyöz;Kesici-delici;Patolojik;Kimyasal;Diğer",
+      "Olayın açıklaması|uzun"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Yaralanma durumu",
+     "alanlar": [
+      "Yaralanan var|secim:Evet;Hayır",
+      "Yaralanan çalışanın adı soyadı",
+      "Yaralanma şekli",
+      "Çalışan sağlığı birimine bildirim tarihi|tarih"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Yapılan müdahale",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Alan işaretlenip güvenli hale getirildi",
+      "Dökülen atık yeni torbaya alındı",
+      "Yüzey dezenfekte edildi",
+      "Yaralı ilk yardım aldı",
+      "Birim sorumlusu bilgilendirildi",
+      "Atık yönetimi sorumlusu bilgilendirildi",
+      "Çalışan sağlığı birimi bilgilendirildi"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Değerlendirme",
+     "alanlar": [
+      "Olası neden|uzun",
+      "Önerilen düzeltici faaliyet|uzun",
+      "DÖF numarası"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Bildiren",
+      "Birim sorumlusu",
+      "Atık yönetimi sorumlusu"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "AY.FR.48",
+   "ad": "Aylık Atık Miktarı Özet Formu",
+   "birim": [
+    "atik",
+    "kalite"
+   ],
+   "doldur": "aylik",
+   "takip": "aylik",
+   "oncelik": 1,
+   "sorumlu": "Atık yönetimi sorumlusu",
+   "amac": "Atık türlerinin aylık miktarlarını yan yana göstererek eğilimi izlemeyi ve azaltma hedefi koymayı sağlar.",
+   "dayanak": [
+    "DAY01"
+   ],
+   "mevzuat": [
+    "Tıbbi Atıkların Kontrolü Yönetmeliği (RG 25.01.2017/29959; değişiklik RG 18.08.2022/31927) md. 9"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Üst bilgi",
+     "alanlar": [
+      "Ay/Yıl",
+      "Aylık yatan hasta gün sayısı|sayi",
+      "Aylık poliklinik sayısı|sayi"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Atık miktarları (kg)",
+     "sutunlar": [
+      "Atık türü",
+      "Bu ay (kg)|sayi",
+      "Önceki ay (kg)|sayi",
+      "Değişim (%)|sayi",
+      "Hasta günü başına (kg)|sayi",
+      "Açıklama"
+     ],
+     "satirlar": [
+      "Enfeksiyöz tıbbi atık",
+      "Kesici-delici atık",
+      "Patolojik atık",
+      "Genel (evsel) atık",
+      "Kâğıt/karton",
+      "Plastik",
+      "Cam",
+      "Tehlikeli atık (toplam)",
+      "Bitkisel yağ",
+      "Toplam"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Değerlendirme",
+     "alanlar": [
+      "Dikkat çeken değişim ve nedeni|uzun",
+      "Azaltma hedefi / yapılacak|uzun",
+      "Komisyona sunuldu|onay"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Hazırlayan",
+      "Atık yönetimi sorumlusu"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "AY.FR.49",
+   "ad": "Atık Yönetimi Yıllık Yükümlülük Takip Formu",
+   "birim": [
+    "atik",
+    "kalite",
+    "yonetim"
+   ],
+   "doldur": "yillik",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Atık yönetimi sorumlusu / Kalite sorumlusu",
+   "amac": "Yönetmeliğin kuruma yüklediği yıllık işlerin zamanında yapıldığını bir listede izler.",
+   "dayanak": [
+    "DAY01",
+    "DAY04",
+    "DAY05"
+   ],
+   "mevzuat": [
+    "Tıbbi Atıkların Kontrolü Yönetmeliği (RG 25.01.2017/29959; değişiklik RG 18.08.2022/31927) md. 9, 22, 23, 28"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Genel bilgiler",
+     "alanlar": [
+      "Yıl",
+      "Kontrol tarihi|tarih",
+      "Kontrol eden"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Yıllık yükümlülükler",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Tıbbi atık yönetim planı güncellendi",
+      "Atık beyan formu Mart sonuna kadar çevrimiçi dolduruldu",
+      "Atık beyan formu çıktısının bir nüshası saklanıyor (beş yıl)",
+      "Belediye ya da yüklenici ile protokol güncel",
+      "Alındı belgesi/makbuz kullanılıyorsa saklanıyor (günde 1 kilograma kadar üretimde; en az üç yıl)",
+      "Atık taşıma ve depolama personeline periyodik eğitim verildi",
+      "Personelin sağlık kontrolü en çok altı ayda bir yapıldı",
+      "Personelin aşıları tamamlandı",
+      "Personelin MYK Mesleki Yeterlilik Belgesi durumu incelendi",
+      "Geçici depo ya da konteyner kapasitesi gözden geçirildi",
+      "Atık yönetim komisyonu toplandı"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Sonuç",
+     "alanlar": [
+      "Eksikler ve planlanan tarih|uzun"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Kontrol eden",
+      "Başhekim yardımcısı"
+     ]
+    }
+   ]
+  }
+ ],
+ "sks": {
+  "DAY01": "Atık yönetimi dokümanı ve kayıtları",
+  "DAY02": "Atığın kaynağında ayrıştırılması",
+  "DAY03": "Atık toplama ve hastane içi taşıma",
+  "DAY04": "Atığın geçici depolanması ve teslimi",
+  "DAY05": "Atık yönetimi eğitimi"
+ },
+ "kaynaklar": [
+  {
+   "ad": "Tıbbi Atıkların Kontrolü Yönetmeliği (RG 25.01.2017/29959)",
+   "url": "https://www.alomaliye.com/2017/01/25/tibbi-atiklarin-kontrolu/",
+   "not": "md. 9-15: kap/torba, taşıma, depo, 48 saat/+4 °C bekleme; md. 22 plan; md. 27-28 KKD, alındı belgesi"
+  },
+  {
+   "ad": "Tıbbi Atıkların Kontrolü Yönetmeliğinde Değişiklik (RG 18.08.2022/31927)",
+   "url": "https://www.alomaliye.com/2022/08/18/tibbi-atiklarin-kontrolu-yonetmeliginde-degisiklik-18-08-2022/",
+   "not": "Çevrimiçi sistem, günlük 1 kg ve 50 kg eşikleri, MYK belgesi, eğitim"
+  },
+  {
+   "ad": "SKS Hastane 6.1 — DAY01-DAY05 standartları (yerel kopya bolum/AY.txt)",
+   "url": "",
+   "not": "Kategoriler, torba doluluk ve depo özellikleri"
+  },
+  {
+   "ad": "Sıfır Atık Yönetmeliği (RG 12.07.2019/30829; değişiklik RG 09.10.2021/31623)",
+   "url": "https://www.lexpera.com.tr/mevzuat/yonetmelikler/sifir-atik-yonetmeligi",
+   "not": "md. 14: kutu renkleri (mavi, sarı, yeşil, açık gri, koyu gri, kahverengi, beyaz)"
+  }
+ ]
+}

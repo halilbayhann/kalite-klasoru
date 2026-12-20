@@ -1,0 +1,4914 @@
+{
+ "klasor": "EN",
+ "dokumanlar": [
+  {
+   "kod": "EN.PR.20",
+   "ad": "Enfeksiyon Kontrol Programı Prosedürü",
+   "birim": [
+    "*"
+   ],
+   "doldur": "olay",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Enfeksiyon kontrol komitesi başkanı / enfeksiyon kontrol hekimi",
+   "amac": "Hastanenin tüm birimlerini kapsayan, yazılı ve izlenebilir bir enfeksiyon kontrol programının varlığını güvenceye alır.",
+   "dayanak": [
+    "SEN01",
+    "SEN02"
+   ],
+   "mevzuat": [
+    "Yataklı Tedavi Kurumları Enfeksiyon Kontrol Yönetmeliği (RG 18.12.2025/33111) md. 5-8"
+   ],
+   "bolumler": [
+    {
+     "tip": "metin",
+     "baslik": "Amaç",
+     "paragraf": [
+      "Bu prosedür, hastanede sağlık hizmeti ile ilişkili enfeksiyonların önlenmesi ve kontrolüne yönelik programın içeriğini, hazırlanma, onay, uygulama ve gözden geçirme esaslarını tanımlar."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Kapsam",
+     "paragraf": [
+      "Hastanenin tüm klinik, laboratuvar, destek ve idari birimleri ile bu birimlerde çalışan tüm personel, hastalar ve ziyaretçiler."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Tanımlar ve kısaltmalar",
+     "maddeler": [
+      "Program: Komitenin belirlediği, yönetim onayı ile uygulanan, hedef ve sorumlulukları içeren yazılı düzenleme.",
+      "SHİE: Sağlık hizmeti ile ilişkili enfeksiyon.",
+      "EKK: Enfeksiyon kontrol komitesi.",
+      "EKE: Enfeksiyon kontrol ekibi."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Sorumlular",
+     "maddeler": [
+      "Enfeksiyon kontrol komitesi: Programı belirler, yönetimin onayına sunar, uygulanmasını izler ve yıl sonunda hedeflere ulaşma düzeyini raporlar.",
+      "Enfeksiyon kontrol ekibi (hekim, mikrobiyoloji temsilcisi, hemşire): Programı birimlerde uygular, gündemi hazırlar ve komite sekretaryasını yürütür.",
+      "Yönetim (başhekim): Programı onaylar, komite kararlarının uygulanması için gerekli tedbirleri alır.",
+      "Birim sorumlu hekim ve hemşireleri: Program gereklerini kendi birimlerinde uygular, eksikleri bildirir.",
+      "Tüm çalışanlar: Standart önlemlere ve komite kararlarına uyar."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Faaliyet akışı",
+     "maddeler": [
+      "Komite her yıl ocak ayında önceki yılın sürveyans verisini ve yıllık çalışma raporunu (EN.YD.22) değerlendirir; öncelikli sorunları ve hedefleri belirler.",
+      "Programda en az şu konular ayrı başlık olarak yer alır: hizmet süreçlerinin enfeksiyon riski, sürveyans, el hijyeni, izolasyon, kontrol demetleri, yoğun bakım-diyaliz-izolasyon odası-immünsüpresif hasta odası-parenteral beslenme gibi özellikli alanlar, bildirimi zorunlu hastalıkların kaydı, akılcı antibiyotik kullanımı, temizlik-dezenfeksiyon-sterilizasyon-asepsi-antisepsi, çalışanların taranması ve bağışıklanması, hava ve su kaynaklı önlemler, inşaat-tadilat, salgın ve olağanüstü durum planları, çamaşırhane-mutfak-morg-atık gibi destek hizmetleri.",
+      "Hizmet sunulan her birim için hangi önlemlerin uygulanacağı, kimin sorumlu olduğu ve nasıl izleneceği yazılır; riskler, risk yönetimi çalışması ile birlikte ele alınır.",
+      "Taslak program komitede görüşülür, karar altına alınır ve başhekim onayına sunulur.",
+      "Onaylanan program ilgili birimlere iletilir; teslim alındığı imza ile kayıt altına alınır.",
+      "Program uygulamaları yıllık çalışma planı (EN.PL.20) ile izlenir; denetim sonuçları ve sürveyans raporları komiteye sunulur.",
+      "Komite, yönetmelikte belirtilen sıklıkta (yoğun bakım varsa üç ayda bir, yılda en az dört; yoğun bakım yoksa yılda en az iki) toplanır ve programın uygulanma durumunu gözden geçirir.",
+      "Rehberler, mevzuat veya hastane hizmetleri değiştiğinde program güncellenir; değişiklik yapıldığında doküman revizyonu yapılır ve eski sürüm kullanımdan kaldırılır."
+     ],
+     "sirali": true
+    },
+    {
+     "tip": "metin",
+     "baslik": "İlgili dokümanlar",
+     "maddeler": [
+      "EN.PL.20 Yıllık Enfeksiyon Kontrol Çalışma Planı",
+      "EN.LS.20 Enfeksiyon Kontrol Komitesi Üye ve Görev Listesi",
+      "EN.YD.20 Komite Toplantı Tutanağı",
+      "EN.YD.22 Yıllık Çalışma Raporu Şablonu",
+      "EN.PR.21 SHİE Sürveyans Prosedürü"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.PR.21",
+   "ad": "Sağlık Hizmeti İlişkili Enfeksiyon Sürveyans Prosedürü",
+   "birim": [
+    "enfeksiyon",
+    "@yatak",
+    "amel",
+    "ybu",
+    "yybu",
+    "diyaliz"
+   ],
+   "doldur": "olay",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Enfeksiyon kontrol hemşiresi / enfeksiyon kontrol hekimi",
+   "amac": "Enfeksiyon verisinin standart tanımlarla toplanmasını, hesaplanmasını, ulusal sisteme girilmesini ve raporlanmasını güvenceye alır.",
+   "dayanak": [
+    "SEN03",
+    "SEN14"
+   ],
+   "mevzuat": [
+    "Yataklı Tedavi Kurumları Enfeksiyon Kontrol Yönetmeliği (RG 18.12.2025/33111) md. 6/1-ç, ı; md. 9/c; md. 13/a, c"
+   ],
+   "bolumler": [
+    {
+     "tip": "metin",
+     "baslik": "Amaç",
+     "paragraf": [
+      "Bu prosedür, sağlık hizmeti ile ilişkili enfeksiyonların aktif ve prospektif sürveyansının yöntemini, veri akışını, hız hesaplamasını ve raporlamasını tanımlar."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Kapsam",
+     "paragraf": [
+      "Hastanede yatan tüm hastalar; invaziv araç ilişkili sürveyans yoğun bakım ve ilgili yataklı birimleri, cerrahi alan enfeksiyonu sürveyansı komitenin seçtiği ameliyat türlerini kapsar."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Tanımlar ve kısaltmalar",
+     "maddeler": [
+      "Hasta günü: Belirlenen saatte yatmakta olan hasta sayılarının günlük toplamı.",
+      "Araç günü: Ventilatör, santral kateter veya üriner kateteri olan hasta sayılarının günlük toplamı.",
+      "Olay tarihi: Enfeksiyon tanı ölçütlerinin ilk karşılandığı tarih.",
+      "USHİESA: Ulusal Sağlık Hizmeti ile İlişkili Enfeksiyonlar Sürveyans Ağı.",
+      "Tanı ölçütleri: Bakanlığın Ulusal SHİE Sürveyans Tanı Rehberi (Nisan 2025)."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Sorumlular",
+     "maddeler": [
+      "Enfeksiyon kontrol hemşiresi: Günlük vizit yapar, laboratuvar sonuçlarını izler, olguları tanı rehberine göre değerlendirir, USHİESA'ya veri girer.",
+      "Enfeksiyon kontrol hekimi: Şüpheli olguların tanı kararına yardım eder, veriyi komite ile birlikte yorumlar, veri girişinin zamanında yapılmasını izler.",
+      "Birim sorumlu hemşiresi: Günlük hasta ve araç günü sayımını eksiksiz kaydeder.",
+      "Mikrobiyoloji laboratuvarı: Pozitif kültür ve direnç sonuçlarını enfeksiyon kontrol ekibine zamanında iletir."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Faaliyet akışı",
+     "maddeler": [
+      "Her iş günü enfeksiyon kontrol hemşiresi birimleri dolaşır (EN.FR.20); kültür pozitifliği, ateş, invaziv araç ve ameliyat sonrası hastalar değerlendirilir.",
+      "Birimler her gün aynı saatte hasta sayısını ve invaziv araçlı hasta sayılarını EN.FR.21 çizelgesine yazar; ay sonunda çizelge enfeksiyon kontrol birimine teslim edilir.",
+      "Şüpheli olgu tanı rehberindeki ölçütlerle değerlendirilir. Araç ilişkili tanı için aracın olay tarihinde ya da bir gün önce yerinde olması ve iki takvim gününden uzun süredir bulunması aranır. Karar verilen olgu EN.FR.22 ile kaydedilir.",
+      "Cerrahi alan enfeksiyonu için komitenin seçtiği ameliyatlar EN.FR.24 ile ameliyat sonrası izlenir; izlem süresi ameliyat türüne göre 30 ya da 90 gündür, taburculuk sonrası da izlem yapılır.",
+      "Her ay EN.FR.23 doldurulur: enfeksiyon sayısı araç gününe bölünüp 1000 ile çarpılır; cerrahi alan enfeksiyonu oranı enfeksiyon sayısının ameliyat sayısına bölünüp 100 ile çarpılmasıyla bulunur.",
+      "Veri ulusal sistemde belirlenen dönemlerde (üç aylık dönem sonunda, tanım gereği ek bir ay süre ile) girilir ve doğruluğu kontrol edilir.",
+      "Üç ayda bir sürveyans raporu (EN.YD.21) hazırlanır: enfeksiyonlar, etkenler, direnç paternleri ve geri bildirimler; komiteye ve yönetime sunulur, birimlere iletilir.",
+      "Hız yüksekliği ya da artış eğilimi olan birimde neden analizi yapılır, iyileştirme faaliyeti planlanır ve sonraki dönemde etkisi izlenir (EN.FR.52)."
+     ],
+     "sirali": true
+    },
+    {
+     "tip": "metin",
+     "baslik": "İlgili dokümanlar",
+     "maddeler": [
+      "EN.FR.20 – EN.FR.24 Sürveyans formları",
+      "EN.YD.21 Üç Aylık Sürveyans Raporu Şablonu",
+      "EN.FR.52 Gösterge İzlem ve İyileştirme Formu"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.PR.22",
+   "ad": "Salgın Yönetimi Prosedürü",
+   "birim": [
+    "*"
+   ],
+   "doldur": "olay",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Enfeksiyon kontrol hekimi / enfeksiyon kontrol komitesi başkanı",
+   "amac": "Salgın şüphesinin hızla fark edilmesini, incelenmesini ve kontrol altına alınmasını güvenceye alır.",
+   "dayanak": [
+    "SEN02",
+    "SEN14"
+   ],
+   "mevzuat": [
+    "Yataklı Tedavi Kurumları Enfeksiyon Kontrol Yönetmeliği (RG 18.12.2025/33111) md. 6/1-g, n; md. 9/f; md. 11/f; md. 13/d"
+   ],
+   "bolumler": [
+    {
+     "tip": "metin",
+     "baslik": "Amaç",
+     "paragraf": [
+      "Bu prosedür, hastanede salgın şüphesi ya da salgın saptandığında yapılacak bildirim, inceleme, kontrol ve raporlama adımlarını tanımlar."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Kapsam",
+     "paragraf": [
+      "Hastane içi enfeksiyon kümelenmeleri, nadir görülen enfeksiyonlar ve halk sağlığı tehdidi oluşturabilecek olaylar."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Tanımlar ve kısaltmalar",
+     "maddeler": [
+      "Salgın şüphesi: Aynı birimde, benzer zamanda, aynı etkenle ya da aynı tablo ile beklenenden fazla olgu görülmesi.",
+      "Kümelenme: Zaman ve yer olarak birbirine yakın olgular.",
+      "Vaka tanımı: Olguyu salgına dahil etmek için kullanılan yazılı ölçüt."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Sorumlular",
+     "maddeler": [
+      "Her sağlık çalışanı: Olağan dışı enfeksiyon artışını enfeksiyon kontrol birimine hemen bildirir.",
+      "Enfeksiyon kontrol hekimi: İncelemeyi başlatır, ekibi bilgilendirir, kontrol önlemlerini belirler.",
+      "Enfeksiyon kontrol hemşiresi: Olgu aramasını ve kayıtları yürütür, önlemlerin uygulanmasını izler.",
+      "Komite: Hasta ve ziyaretçi alımının kısıtlanması ya da durdurulması gibi kararları verir; yönetime yazılı bildirir.",
+      "Başhekim: Akut halk sağlığı tehdidi oluşturan olayı ilgili makamlara bildirir."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Faaliyet akışı",
+     "maddeler": [
+      "Şüphe bildirimi alınır; EN.FR.37 açılır, bildirim tarihi ve saati yazılır.",
+      "Olgular ve etkenler doğrulanır: kültür sonuçları, tanılar ve ortak maruziyetler gözden geçirilir; gerekirse kültür örneklerinin saklanması için laboratuvar uyarılır.",
+      "Geçici bir vaka tanımı yazılır ve olgu listesi oluşturulur (kişi, yer, zaman bilgileri).",
+      "Beklenen ile görülen olgu sayısı karşılaştırılarak salgın olup olmadığına karar verilir.",
+      "Hemen uygulanacak önlemler başlatılır: izolasyon ya da kohortlama, el hijyeni ve çevre temizliğinin güçlendirilmesi, ortak kullanılan malzeme ve cihazların gözden geçirilmesi.",
+      "Gerekirse birime hasta ve ziyaretçi alımı komite kararı ile kısıtlanır ya da durdurulur; karar yazılı yapılır.",
+      "Olası kaynak (hasta, personel, çevre, cihaz, su, besin) araştırılır; çevre ve personel örneklemesi enfeksiyon kontrol hekiminin kararı ile yapılır.",
+      "Olağan dışı ya da halk sağlığını tehdit eden bir olay varsa yönetim yazılı bilgilendirilir ve ilgili sağlık otoritesine bildirim yapılır.",
+      "Yeni olgu görülmeyene kadar günlük izlem yapılır; salgın sonlandırma kararı komitece verilir.",
+      "Salgın sonunda rapor yazılır: olgu sayısı, kaynak, alınan önlemler, öğrenilen dersler ve iyileştirme önerileri; komiteye sunulur."
+     ],
+     "sirali": true
+    },
+    {
+     "tip": "metin",
+     "baslik": "İlgili dokümanlar",
+     "maddeler": [
+      "EN.FR.37 Salgın Şüphesi İnceleme Formu",
+      "EN.TL.20 İzolasyon Önlemleri Talimatı",
+      "EN.FR.46 Denetim Bulgu ve İyileştirme Takip Formu"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.PR.23",
+   "ad": "Çok İlaca Dirençli Etken Yönetimi Prosedürü",
+   "birim": [
+    "@yatak",
+    "ybu",
+    "yybu",
+    "mikro",
+    "enfeksiyon"
+   ],
+   "doldur": "olay",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Enfeksiyon kontrol hemşiresi / mikrobiyoloji laboratuvarı sorumlusu",
+   "amac": "Dirençli etken saptanan hastanın hızla belirlenmesini, izole edilmesini ve izleminin kaydedilmesini güvenceye alır.",
+   "dayanak": [
+    "SEN02",
+    "SEN03",
+    "SEN11"
+   ],
+   "bolumler": [
+    {
+     "tip": "metin",
+     "baslik": "Amaç",
+     "paragraf": [
+      "Bu prosedür, çok ilaca dirençli (ÇİD) mikroorganizma saptanan hastaların bildirimini, izolasyonunu, taranmasını ve izlemini tanımlar."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Kapsam",
+     "paragraf": [
+      "Hastanede kültür sonucunda ÇİD etken (komitenin belirlediği listeye göre; örneğin metisilin dirençli S. aureus, vankomisin dirençli enterokok, karbapenem dirençli Gram negatifler) saptanan tüm hastalar."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Tanımlar ve kısaltmalar",
+     "maddeler": [
+      "ÇİD etken listesi: Komitenin hastane verilerine göre belirlediği ve güncel tuttuğu etken-direnç listesi.",
+      "Kolonizasyon: Belirti vermeyen taşıyıcılık.",
+      "Kohortlama: Aynı etkenle enfekte ya da kolonize hastaların birlikte yatırılması."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Sorumlular",
+     "maddeler": [
+      "Mikrobiyoloji laboratuvarı: ÇİD sonucunu aynı gün enfeksiyon kontrol hemşiresine ve ilgili birime iletir.",
+      "Enfeksiyon kontrol hemşiresi: Bildirimi alır, EN.FR.35 formunu açar, izolasyonun başladığını doğrular.",
+      "Sorumlu hekim: Enfeksiyon ya da kolonizasyon ayrımını yapar, tedavi kararını verir.",
+      "Birim hemşiresi: İzolasyon önlemlerini uygular, izolasyon kartını asar, hasta ve yakınlarını bilgilendirir."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Faaliyet akışı",
+     "maddeler": [
+      "Laboratuvar, listedeki bir etken ya da direnç saptadığında ilgili birime telefon ile bildirir ve sonucu kayda geçirir.",
+      "Enfeksiyon kontrol hemşiresi hastayı aynı gün değerlendirir; EN.FR.35 formuna etken, örnek türü, tarih ve yatış durumu yazılır.",
+      "Hastaya yöntemine göre temas izolasyonu (kırmızı yıldız) başlatılır; tek oda yoksa kohortlama komitenin belirlediği ilkelere göre yapılır (EN.TL.20).",
+      "Hasta EN.LS.21 izolasyon listesine eklenir; tanımlayıcı figür oda girişine asılır.",
+      "Gerekli görülen hasta gruplarında tarama kültürü alınması enfeksiyon kontrol hekiminin kararı ile yapılır; sonuçlar forma işlenir.",
+      "Hasta başka birime ya da kuruma gönderilecekse EN.FR.34 ile alan birim önceden bilgilendirilir.",
+      "Hastanın dosyasına ve bilgi sistemine dirençli etken uyarısı konur; sonraki yatışlarda önlemin hemen başlatılması sağlanır.",
+      "İzolasyonun sonlandırılması komitenin belirlediği ölçütlere göre enfeksiyon kontrol hekimi tarafından kararlaştırılır.",
+      "Aylık olarak etken-direnç dağılımı ve yeni olgu sayısı birim bazında özetlenir; artış varsa salgın şüphesi prosedürü (EN.PR.22) işletilir."
+     ],
+     "sirali": true
+    },
+    {
+     "tip": "metin",
+     "baslik": "İlgili dokümanlar",
+     "maddeler": [
+      "EN.FR.35 Çok İlaca Dirençli Etken Bildirim ve İzlem Formu",
+      "EN.LS.21 İzolasyonlu Hasta Listesi",
+      "EN.TL.20 İzolasyon Önlemleri Talimatı",
+      "EN.FR.34 İzolasyonlu Hasta Transfer Bildirim Formu"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.PR.24",
+   "ad": "Çalışanların Mesleki Enfeksiyonlardan Korunması Prosedürü",
+   "birim": [
+    "*"
+   ],
+   "doldur": "olay",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Enfeksiyon kontrol hekimi / işyeri hekimi",
+   "amac": "Çalışanların enfeksiyon etkenlerine maruziyetinde bağışıklama, profilaksi ve izlem sürecinin tanımlı yürütülmesini güvenceye alır.",
+   "dayanak": [
+    "SEN12",
+    "SEN02"
+   ],
+   "mevzuat": [
+    "Yataklı Tedavi Kurumları Enfeksiyon Kontrol Yönetmeliği (RG 18.12.2025/33111) md. 6/1-m; md. 9/ç"
+   ],
+   "bolumler": [
+    {
+     "tip": "metin",
+     "baslik": "Amaç",
+     "paragraf": [
+      "Bu prosedür, çalışanların çalışma ortamından kaynaklı enfeksiyonlardan korunması için risk bazlı sağlık taraması, bağışıklama ve temas sonrası izlem esaslarını tanımlar."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Kapsam",
+     "paragraf": [
+      "Hastane bünyesinde görev yapan tüm çalışanlar (hekim, hemşire, laboratuvar, temizlik, güvenlik, öğrenci ve stajyerler dahil)."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Tanımlar ve kısaltmalar",
+     "maddeler": [
+      "Maruziyet: Kan, vücut sıvısı, solunum salgısı ya da bulaşıcı hasta ile korunmasız temas.",
+      "Temaslı: Bulaşıcı bir hastalıkla maruziyeti olan kişi.",
+      "İşyeri sağlık ve güvenlik birimi: Çalışan sağlığı hizmetini yürüten birim."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Sorumlular",
+     "maddeler": [
+      "Enfeksiyon kontrol komitesi: Birim risklerine göre tarama ve bağışıklama önerilerini belirler.",
+      "İşyeri sağlık ve güvenlik birimi: Taramaları ve aşıları yapar, kayıtları tutar, maruziyet sonrası izlemi yürütür.",
+      "Enfeksiyon kontrol ekibi: Temaslı çalışanı belirler, risk değerlendirmesine ve iş kısıtlamasına yardım eder.",
+      "Birim sorumlusu: Maruziyeti hemen bildirir, çalışanın izlem programına uymasını sağlar.",
+      "Çalışan: Aşı ve taramalara katılır, belirti halinde birimine bildirir."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Faaliyet akışı",
+     "maddeler": [
+      "Her birimin mesleki enfeksiyon riski (kan yoluyla, solunum yoluyla, temas yoluyla) komitece belirlenir; risk düzeyine göre tarama ve aşı gereksinimi kararlaştırılır.",
+      "İşe başlayan her çalışanın bağışıklık durumu işyeri sağlık ve güvenlik birimi tarafından sorgulanır; aşısı eksik olan, mevzuata ve rehberlere uygun biçimde aşılanır; kayıtlar çalışan dosyasında tutulur.",
+      "Maruziyet olduğunda çalışan yaralı bölgeyi ilk yardım ilkelerine göre temizler, hemen birim sorumlusuna ve işyeri sağlık birimine başvurur.",
+      "Kaynak hasta (biliniyorsa) ve maruz kalan çalışan için gerekli testlere ve profilaksiye hekim bekletmeden karar verir; süreler SÇ.TL.01’dedir.",
+      "Bulaşıcı hasta ile temas ettiği öğrenilen çalışanlar EN.LS.22 listesine yazılır; izlem süresi ve çalışma durumu hastalığa göre enfeksiyon kontrol hekimince belirlenir.",
+      "Belirtisi olan çalışanın gerektiğinde çalışmaya ara verilmesi ya da görev değişikliği yönetime bildirilir.",
+      "Aylık olarak yeni maruziyet ve temaslı sayıları özetlenir; üç aylık komite toplantısına sunulur.",
+      "Maruziyetin nedeni analiz edilir, gerekirse iyileştirme eylemi (eğitim, malzeme, iş akışı değişikliği) planlanır."
+     ],
+     "sirali": true
+    },
+    {
+     "tip": "metin",
+     "baslik": "İlgili dokümanlar",
+     "maddeler": [
+      "EN.LS.22 Çalışan Enfeksiyon Temaslı İzlem Listesi",
+      "EN.TL.21 Kişisel Koruyucu Donanım Giyme-Çıkarma Talimatı",
+      "Sağlıklı Çalışma Yaşamı klasöründeki sağlık tarama ve aşı kayıtları"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.PR.25",
+   "ad": "Akılcı Antibiyotik Kullanımı ve Cerrahi Profilaksi Prosedürü",
+   "birim": [
+    "*"
+   ],
+   "doldur": "olay",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Enfeksiyon kontrol hekimi / eczane sorumlusu",
+   "amac": "Antibiyotik kullanımının izlenmesini, değerlendirilmesini ve komiteye raporlanmasını güvenceye alır.",
+   "dayanak": [
+    "SEN02",
+    "SEN14"
+   ],
+   "mevzuat": [
+    "Yataklı Tedavi Kurumları Enfeksiyon Kontrol Yönetmeliği (RG 18.12.2025/33111) md. 6/1-ğ; md. 9/d"
+   ],
+   "bolumler": [
+    {
+     "tip": "metin",
+     "baslik": "Amaç",
+     "paragraf": [
+      "Bu prosedür, antimikrobiyal yönetim politikasının uygulanmasını, antibiyotik kullanım verilerinin toplanmasını ve cerrahi antibiyotik profilaksisinin kurum rehberine uygunluğunun denetlenmesini tanımlar."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Kapsam",
+     "paragraf": [
+      "Hastanede antibiyotik reçete eden, hazırlayan ve uygulayan tüm hekim, eczacı ve hemşireler."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Tanımlar ve kısaltmalar",
+     "maddeler": [
+      "Profilaksi: Enfeksiyon gelişmesini önlemek için verilen antibiyotik.",
+      "Ampirik tedavi: Etken belirlenmeden başlanan tedavi.",
+      "Gözden geçirme: Başlanan tedavinin kültür sonucuna ve klinik duruma göre yeniden değerlendirilmesi."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Sorumlular",
+     "maddeler": [
+      "Komite: Antimikrobiyal yönetim politikasını ve hastane profilaksi rehberini belirler.",
+      "Eczane sorumlusu: Antibiyotik tüketim verisini komiteye sunar, aseptik ilaç hazırlama ve saklama ilkelerini uygular.",
+      "Enfeksiyon kontrol hekimi: Kullanımı izler, yönlendirir, geri bildirim verir.",
+      "Cerrahi tıp temsilcisi: Profilaksi rehberinin hazırlanması ve eğitimi için komiteye katkı sunar.",
+      "Reçete eden hekim: Rehbere uygun reçete eder, tedaviyi gözden geçirir."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Faaliyet akışı",
+     "maddeler": [
+      "Komite hastane verilerine ve ulusal rehberlere göre antibiyotik kullanım politikasını ve cerrahi profilaksi rehberini yazılı hale getirir; rehberler tüm hekimlere duyurulur.",
+      "Eczane, birim bazında antibiyotik tüketim verisini üç ayda bir enfeksiyon kontrol ekibine iletir.",
+      "Enfeksiyon kontrol hekimi ya da hemşiresi, seçilen hastaların dosyasını EN.FR.38 ile inceler: endikasyon, kültür alınması, seçim, doz, tedavi gözden geçirmesi ve süre.",
+      "Cerrahi profilaksi uygulamaları EN.FR.39 ile örnekleme yöntemiyle denetlenir: antibiyotik adı, veriliş zamanı ve kullanım süresi kurum rehberine göre değerlendirilir.",
+      "Uygunsuz kullanım saptanırsa ilgili hekime doğrudan geri bildirim verilir; tekrarlarsa birim sorumlu hekimi bilgilendirilir.",
+      "Sonuçlar üç aylık özet olarak komiteye sunulur; uygunluk oranları ve en çok kullanılan antibiyotikler raporda yer alır.",
+      "Direnç paternindeki değişiklikler antibiyotik politikasının güncellenmesi için kullanılır; rehberdeki değişiklik tüm hekimlere duyurulur."
+     ],
+     "sirali": true
+    },
+    {
+     "tip": "metin",
+     "baslik": "İlgili dokümanlar",
+     "maddeler": [
+      "EN.FR.38 Antibiyotik Kullanım Kontrol Formu",
+      "EN.FR.39 Cerrahi Antibiyotik Profilaksisi Denetim Formu",
+      "EN.YD.21 Üç Aylık Sürveyans Raporu Şablonu"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.PR.26",
+   "ad": "Bildirimi Zorunlu Hastalıkların Bildirimi Prosedürü",
+   "birim": [
+    "@hasta",
+    "enfeksiyon",
+    "mikro",
+    "kan",
+    "acil"
+   ],
+   "doldur": "olay",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Enfeksiyon kontrol hemşiresi / mikrobiyoloji laboratuvarı sorumlusu",
+   "amac": "Bildirimi zorunlu hastalıkların ilgili sisteme zamanında ve eksiksiz kaydedilmesini güvenceye alır.",
+   "dayanak": [
+    "SEN02"
+   ],
+   "mevzuat": [
+    "Bulaşıcı Hastalıklar Sürveyans ve Kontrol Esasları Yönetmeliği (RG 30.05.2007/26537, değişiklik RG 04.05.2019/30764)"
+   ],
+   "bolumler": [
+    {
+     "tip": "metin",
+     "baslik": "Amaç",
+     "paragraf": [
+      "Bu prosedür, bildirimi zorunlu bulaşıcı hastalık saptandığında yapılacak bildirimin, izlemin ve kaydın nasıl yürütüleceğini tanımlar."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Kapsam",
+     "paragraf": [
+      "Hastanede tanı konan ya da laboratuvarda saptanan, mevzuatta bildirimi zorunlu hastalıklar listesinde yer alan tüm olgular."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Tanımlar ve kısaltmalar",
+     "maddeler": [
+      "Bildirimi zorunlu hastalık: Bulaşıcı Hastalıklar Sürveyans ve Kontrol Esasları Yönetmeliği ekindeki listede yer alan hastalık.",
+      "Bildirim süresi: Yönetmelik, listedeki hastalığın derhal yerel sağlık birimine bildirilmesini ister (md. 10/2). Hastalığa göre saat ve bildirim yolu Bakanlığın güncel bildirim esaslarından alınır: ……",
+      "Bildirim sistemi: Bakanlığın bildirim için kullanılan elektronik kayıt sistemi."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Sorumlular",
+     "maddeler": [
+      "Tanıyı koyan hekim: Olguyu bildirim sistemine kaydeder ya da kayıt için enfeksiyon kontrol birimine iletir.",
+      "Mikrobiyoloji laboratuvarı: Bildirimi zorunlu etkeni saptadığında klinik ve enfeksiyon kontrol birimini bilgilendirir.",
+      "Enfeksiyon kontrol hemşiresi: Bildirimleri izler, EN.FR.36 çizelgesini tutar, eksikleri tamamlatır.",
+      "Enfeksiyon kontrol hekimi: Bildirimi geciken ya da eksik olguları komiteye bildirir."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Faaliyet akışı",
+     "maddeler": [
+      "Hekim tanıyı koyduğunda hastalığın bildirim listesinde olup olmadığını kontrol eder; liste güncel yönetmelik ekinden izlenir.",
+      "Bildirim bekletilmeden, Bakanlığın o hastalık için belirlediği süre içinde elektronik sisteme yapılır; hemen bildirim gerektiren hastalıklarda telefon ile ilgili sağlık otoritesi de bilgilendirilir.",
+      "Laboratuvar, bildirimi zorunlu etken saptadığında sonucu aynı gün klinik ve enfeksiyon kontrol hemşiresine iletir.",
+      "Enfeksiyon kontrol hemşiresi, laboratuvar sonuçlarını ve tanıları tarayarak bildirimi yapılmamış olguları belirler ve hekime hatırlatır.",
+      "Her olgu EN.FR.36 çizelgesine tanı tarihi, bildirim tarihi, bildirimi yapan ve izolasyon bilgisi ile yazılır.",
+      "Bulaşıcılığı yüksek hastalıklarda izolasyon önlemleri başlatılır; temaslı hasta ve çalışanlar belirlenir (EN.LS.22).",
+      "Ay sonunda bildirimi geciken olgu sayısı ve gecikme nedenleri özetlenir; komiteye sunulur.",
+      "Eksik ya da geç bildirim saptanan olgular için düzeltici eylem başlatılır."
+     ],
+     "sirali": true
+    },
+    {
+     "tip": "metin",
+     "baslik": "İlgili dokümanlar",
+     "maddeler": [
+      "EN.FR.36 Bildirimi Zorunlu Hastalık Takip Çizelgesi",
+      "EN.TL.20 İzolasyon Önlemleri Talimatı",
+      "EN.LS.22 Çalışan Enfeksiyon Temaslı İzlem Listesi"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.FR.20",
+   "ad": "Enfeksiyon Kontrol Hemşiresi Günlük Vizit Formu",
+   "birim": [
+    "enfeksiyon"
+   ],
+   "doldur": "gunluk",
+   "takip": "aylik",
+   "oncelik": 1,
+   "sorumlu": "Enfeksiyon kontrol hemşiresi",
+   "amac": "Günlük klinik ziyaretlerde enfeksiyon riski taşıyan hastaların belirlenmesini ve izlenmesini güvenceye alır.",
+   "dayanak": [
+    "SEN03",
+    "SEN14"
+   ],
+   "mevzuat": [
+    "Yataklı Tedavi Kurumları Enfeksiyon Kontrol Yönetmeliği (RG 18.12.2025/33111) md. 13/1-a, b"
+   ],
+   "yon": "yatay",
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Vizit bilgileri",
+     "alanlar": [
+      "Tarih|tarih",
+      "Vizit hemşiresi",
+      "Vizit edilen birimler|coklu:Yoğun bakım;Yenidoğan yoğun bakım;Dahili klinikler;Cerrahi klinikler;Çocuk;Kadın doğum;Diyaliz;Ameliyathane;Palyatif;Diğer"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Vizit kontrolleri",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Mikrobiyoloji laboratuvarı pozitif kültür ve direnç sonuçları tarandı",
+      "Yeni başlanan antibiyotikler ve ateşli hastalar sorgulandı",
+      "Birimin ventilatör, santral kateter ve üriner kateterli hasta sayıları alındı",
+      "İzolasyondaki hastalar ve figürler kontrol edildi",
+      "Ameliyat sonrası hastaların yaraları ve sürveyans listesi gözden geçirildi",
+      "Bildirimi zorunlu hastalık ya da dirençli etken sonuçları değerlendirildi",
+      "Önceki günden bekleyen eylemler izlendi"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Vizitte değerlendirilen hastalar",
+     "sutunlar": [
+      "Birim",
+      "Yatak / protokol no",
+      "İzlem nedeni|secim:Ateş;Pozitif kültür;İnvaziv araç;İzolasyon;Ameliyat sonrası;Antibiyotik;Diğer",
+      "Araçlar|coklu:Ventilatör;Santral kateter;Üriner kateter;Periferik yol;Dren",
+      "Klinik / laboratuvar bulgusu",
+      "SHİE şüphesi|secim:Yok;Var;Değerlendiriliyor",
+      "İzolasyon|secim:Yok;Temas;Damlacık;Solunum",
+      "Yapılan / önerilen",
+      "Paraf"
+     ],
+     "satir": 15
+    },
+    {
+     "tip": "alan",
+     "baslik": "Gün sonu",
+     "alanlar": [
+      "Yeni SHİE olgusu sayısı|sayi",
+      "Salgın şüphesi var mı|secim:Hayır;Evet",
+      "Bildirilen sorunlar|uzun"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.FR.21",
+   "ad": "Günlük Hasta ve Araç Günü Sayım Çizelgesi",
+   "birim": [
+    "@yatak",
+    "amel"
+   ],
+   "doldur": "gunluk",
+   "takip": "aylik",
+   "oncelik": 1,
+   "sorumlu": "Birim sorumlu hemşiresi",
+   "amac": "Hız hesabının paydası olan hasta günü ve invaziv araç günü verisinin her gün eksiksiz toplanmasını sağlar.",
+   "dayanak": [
+    "SEN03"
+   ],
+   "mevzuat": [
+    "Yataklı Tedavi Kurumları Enfeksiyon Kontrol Yönetmeliği (RG 18.12.2025/33111) md. 13/1-a"
+   ],
+   "yon": "yatay",
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Çizelge bilgileri",
+     "alanlar": [
+      "Birim|birim",
+      "Ay ve yıl",
+      "Sayım saati (her gün aynı saat)|saat",
+      "Yatak sayısı|sayi"
+     ]
+    },
+    {
+     "tip": "gunluk",
+     "baslik": "Günlük sayım",
+     "donem": "ay",
+     "maddeler": [
+      "Yatan hasta sayısı",
+      "Ventilatördeki hasta sayısı",
+      "Santral kateterli hasta sayısı",
+      "Üriner kateterli hasta sayısı",
+      "Yeni yatan hasta sayısı",
+      "Yeni gelişen enfeksiyon şüphesi sayısı"
+     ],
+     "alt": [
+      "Sayımı yapan (paraf)",
+      "Kontrol eden (paraf)"
+     ],
+     "deger": true
+    },
+    {
+     "tip": "alan",
+     "baslik": "Ay sonu toplamları",
+     "alanlar": [
+      "Hasta günü toplamı|sayi",
+      "Ventilatör günü toplamı|sayi",
+      "Santral kateter günü toplamı|sayi",
+      "Üriner kateter günü toplamı|sayi",
+      "Toplamları hesaplayan"
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Kullanım notu",
+     "paragraf": [
+      "Her gün aynı saatte o anda yatan ve araçlı hasta sayıları sayılıp günün kutusuna yazılır. Ay sonunda her satır toplanır; toplamlar enfeksiyon kontrol birimine teslim edilir. Hasta aracı olduğu gün sayılır; hasta ventilatörde, santral kateterde ya da idrar sondasında değilse o gün araç gününe eklenmez."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.FR.22",
+   "ad": "Sağlık Hizmeti İlişkili Enfeksiyon Olgu Kayıt Formu",
+   "birim": [
+    "@yatak",
+    "enfeksiyon"
+   ],
+   "doldur": "olay",
+   "takip": "yok",
+   "oncelik": 1,
+   "sorumlu": "Enfeksiyon kontrol hemşiresi / hekim",
+   "amac": "Tanı ölçütlerini karşılayan her enfeksiyon olgusunun standart biçimde kayda geçirilmesini sağlar.",
+   "dayanak": [
+    "SEN03"
+   ],
+   "mevzuat": [
+    "Yataklı Tedavi Kurumları Enfeksiyon Kontrol Yönetmeliği (RG 18.12.2025/33111) md. 13/1-a, c"
+   ],
+   "hasta": true,
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Hasta bilgileri",
+     "alanlar": [
+      "Hasta ad soyad",
+      "Protokol no",
+      "Yaş|sayi",
+      "Cinsiyet|secim:Kadın;Erkek",
+      "Yatış tarihi|tarih",
+      "Enfeksiyonun atfedildiği birim|birim"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Enfeksiyon bilgileri",
+     "alanlar": [
+      "Enfeksiyon türü|secim:VİP;SKİ-KDE;Kİ-ÜSE;CAE;Diğer kan dolaşımı;Diğer pnömoni;Diğer idrar yolu;Diğer",
+      "Olay tarihi|tarih",
+      "Tanıyı doğrulayan hekim",
+      "Etkenler",
+      "Direnç özelliği",
+      "Araçlar|coklu:Ventilatör;Santral kateter;Üriner kateter;Periferik kateter;Ameliyat;Parenteral beslenme;Hemodiyaliz",
+      "Risk faktörleri|coklu:İmmünsüpresyon;Diyabet;Malnütrisyon;İleri yaş;Yenidoğan prematür;Uzun yatış;Önceki antibiyotik"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Tanı doğrulama",
+     "olcek": "evet",
+     "maddeler": [
+      "Tanı ölçütleri ulusal tanı rehberine göre karşılandı",
+      "Olay tarihi hastane gününün üçüncü günü ya da sonrasında",
+      "Araç ilişkili ise araç olay tarihinde ya da bir gün önce yerinde ve iki takvim gününden uzun süredir bulunuyor",
+      "Hastada son iki hafta içinde aynı enfeksiyon bölgesi için kayıtlı olgu yok (tekrarlayan enfeksiyon aralığı dışında)",
+      "Tanı için gerekli bulgular hasta dosyasında yazılı olarak kayıtlı",
+      "Atfetme yeri transfer kuralına göre belirlendi"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Sonuç",
+     "alanlar": [
+      "Ulusal sisteme girildi|onay",
+      "Giriş tarihi|tarih",
+      "Hastanın durumu|secim:Tedavi sürüyor;İyileşti;Taburcu;Exitus;Nakil",
+      "Enfeksiyon ile ilgili görüş ve alınan önlemler|uzun"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.FR.23",
+   "ad": "Sürveyans Aylık Özet ve Hız Hesaplama Formu",
+   "birim": [
+    "@yatak",
+    "enfeksiyon"
+   ],
+   "doldur": "aylik",
+   "takip": "aylik",
+   "oncelik": 1,
+   "sorumlu": "Enfeksiyon kontrol hemşiresi",
+   "amac": "Birim bazında aylık enfeksiyon sayılarından hız ve oranların standart biçimde hesaplanmasını sağlar.",
+   "dayanak": [
+    "SEN03",
+    "SEN14"
+   ],
+   "mevzuat": [
+    "Yataklı Tedavi Kurumları Enfeksiyon Kontrol Yönetmeliği (RG 18.12.2025/33111) md. 6/1-ı; md. 9/c"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Özet bilgileri",
+     "alanlar": [
+      "Birim|birim",
+      "Ay ve yıl",
+      "Hasta günü|sayi",
+      "Hazırlayan"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Araç ilişkili enfeksiyonlar",
+     "sutunlar": [
+      "Gösterge",
+      "Enfeksiyon sayısı|sayi",
+      "Araç günü|sayi",
+      "Hız (‰) = sayı / araç günü x 1000|sayi",
+      "Araç kullanım oranı = araç günü / hasta günü|sayi",
+      "Önceki ay hızı|sayi"
+     ],
+     "satirlar": [
+      "VİP",
+      "SKİ-KDE",
+      "Kİ-ÜSE"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Cerrahi alan enfeksiyonu",
+     "sutunlar": [
+      "İzlenen ameliyat türü",
+      "Ameliyat sayısı|sayi",
+      "CAE sayısı|sayi",
+      "Oran (%) = CAE / ameliyat x 100|sayi",
+      "Sürveyans süresi|secim:30 gün;90 gün"
+     ],
+     "satir": 6
+    },
+    {
+     "tip": "alan",
+     "baslik": "Hastane geneli",
+     "alanlar": [
+      "Tüm SHİE sayısı|sayi",
+      "SHİE hızı (‰) = tüm SHİE / hasta günü x 1000|sayi",
+      "Yeni dirençli etken sayısı|sayi",
+      "Yeni izolasyon sayısı|sayi"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Değerlendirme",
+     "alanlar": [
+      "Önceki aya göre belirgin artış|secim:Yok;Var",
+      "Artış varsa olası neden ve yapılacak iş|uzun"
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Formüller",
+     "maddeler": [
+      "Araç ilişkili enfeksiyon hızı = enfeksiyon sayısı / araç günü x 1000.",
+      "Araç kullanım oranı = araç günü / hasta günü.",
+      "Cerrahi alan enfeksiyonu oranı = seçilen prosedürle ilişkili enfeksiyon sayısı / seçilen prosedür ameliyat sayısı x 100.",
+      "Birimler kendi içinde ve benzer birimlerle karşılaştırılır; araç günü az ise küçük sayılar yanıltıcı olabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.FR.24",
+   "ad": "Cerrahi Alan Enfeksiyonu Sürveyans İzlem Formu",
+   "birim": [
+    "amel",
+    "cerrahi",
+    "dogum",
+    "enfeksiyon"
+   ],
+   "doldur": "olay",
+   "takip": "yok",
+   "oncelik": 1,
+   "sorumlu": "Enfeksiyon kontrol hemşiresi",
+   "amac": "Seçilen ameliyatlarda ameliyat sonrası izlemin, taburculuk sonrası dahil, kayıt altına alınmasını sağlar.",
+   "dayanak": [
+    "SEN03"
+   ],
+   "mevzuat": [
+    "Yataklı Tedavi Kurumları Enfeksiyon Kontrol Yönetmeliği (RG 18.12.2025/33111) md. 13/1-a"
+   ],
+   "hasta": true,
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Hasta ve ameliyat bilgileri",
+     "alanlar": [
+      "Hasta ad soyad",
+      "Protokol no",
+      "Ameliyat tarihi|tarih",
+      "Ameliyat türü (izlenen prosedür)",
+      "Ameliyatı yapan cerrah",
+      "Ameliyat süresi (dakika)|sayi",
+      "Yara sınıfı|secim:Temiz;Temiz-kontamine;Kontamine;Kirli",
+      "Anestezi risk sınıfı (ASA)|secim:1;2;3;4;5",
+      "Sürveyans süresi|secim:30 gün;90 gün",
+      "İmplant kullanıldı|secim:Hayır;Evet",
+      "Acil ameliyat|secim:Hayır;Evet"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Profilaksi",
+     "alanlar": [
+      "Profilaksi verildi|secim:Evet;Hayır;Gerekmedi",
+      "Antibiyotik adı",
+      "Veriliş saati|saat",
+      "İnsizyon saati|saat"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Ameliyat sonrası izlem",
+     "sutunlar": [
+      "Tarih|tarih",
+      "İzlem yöntemi|secim:Servis vizit;Poliklinik;Telefon;Dosya taraması",
+      "Yara durumu|secim:Normal;Şüpheli;CAE",
+      "Bulgular (ateş, akıntı, kızarıklık, ağrı)",
+      "Kültür / görüntüleme",
+      "Paraf"
+     ],
+     "satir": 8
+    },
+    {
+     "tip": "alan",
+     "baslik": "Sonuç",
+     "alanlar": [
+      "CAE gelişti mi|secim:Hayır;Evet",
+      "CAE türü|secim:Yüzeyel insizyonel;Derin insizyonel;Organ / boşluk",
+      "Tanı tarihi|tarih",
+      "Etken",
+      "Taburculuk sonrası saptandı|secim:Hayır;Evet",
+      "İzlem bitiş tarihi|tarih"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.FR.25",
+   "ad": "Cerrahi Alan Enfeksiyonu Önleme Kontrol Formu",
+   "birim": [
+    "amel",
+    "cerrahi",
+    "dogum"
+   ],
+   "doldur": "islem",
+   "takip": "aylik",
+   "oncelik": 1,
+   "sorumlu": "Ameliyathane hemşiresi / enfeksiyon kontrol hemşiresi (gözlemci)",
+   "amac": "Cerrahi alan enfeksiyonu önleme uygulamalarına uyumun hasta bazında gözlemlenmesini sağlar.",
+   "dayanak": [
+    "SEN02",
+    "SEN03"
+   ],
+   "mevzuat": [
+    "Yataklı Tedavi Kurumları Enfeksiyon Kontrol Yönetmeliği (RG 18.12.2025/33111) md. 6/1-b"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Gözlem bilgileri",
+     "alanlar": [
+      "Tarih|tarih",
+      "Ameliyat türü",
+      "Protokol no",
+      "Gözlemci",
+      "Ameliyat odası"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Ameliyat öncesi (servis ve hazırlık)",
+     "olcek": "evet",
+     "maddeler": [
+      "Hasta ameliyat öncesi vücut temizliği yaptı",
+      "Ameliyat bölgesinde kıl alınması gerekmişse klipper ile alındı",
+      "Ameliyat bölgesi ameliyata yakın bir zamanda hazırlandı",
+      "Hastanın aktif enfeksiyon odağı sorgulandı ve kayda geçirildi",
+      "Şeker kontrolü gerekli hastada kayıt altına alındı"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Ameliyat sırasında",
+     "olcek": "evet",
+     "maddeler": [
+      "Profilaktik antibiyotik uygun zamanda verildi",
+      "Cerrahi ekip el antisepsisini kurum talimatına göre yaptı",
+      "Cilt antiseptiği uygulandı ve kuruması beklendi",
+      "Steril önlük, eldiven ve örtüler eksiksiz kullanıldı",
+      "Steril setin gösterge ve ambalaj kontrolü yapıldı",
+      "Ameliyat sırasında kapı açılması ve odadaki kişi sayısı sınırlı tutuldu",
+      "Hastanın vücut ısısı izlendi"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Ameliyat sonrası",
+     "olcek": "evet",
+     "maddeler": [
+      "İnsizyon steril pansumanla örtüldü",
+      "Pansuman değişiminde el hijyeni ve aseptik teknik uygulandı",
+      "Taburculuk eğitimi yara bakımını içerdi",
+      "Sürveyans listesindeki hasta için izlem formu açıldı"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Sonuç",
+     "alanlar": [
+      "Eksik maddeler ve geri bildirim|uzun"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.FR.26",
+   "ad": "Ventilatör İlişkili Pnömoni Demeti Günlük İzlem Formu",
+   "birim": [
+    "ybu",
+    "yybu",
+    "dahiliye",
+    "cerrahi",
+    "acil"
+   ],
+   "doldur": "gunluk",
+   "takip": "aylik",
+   "oncelik": 1,
+   "sorumlu": "Yoğun bakım hemşiresi / enfeksiyon kontrol hemşiresi (gözlemci)",
+   "amac": "Ventilatördeki her hastada demet maddelerinin uygulanıp uygulanmadığının günlük kayda geçirilmesini sağlar.",
+   "dayanak": [
+    "SEN04",
+    "SEN05"
+   ],
+   "yon": "yatay",
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "İzlem bilgileri",
+     "alanlar": [
+      "Birim|birim",
+      "Ay ve yıl",
+      "Gözlemci"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Demet izlemi",
+     "sutunlar": [
+      "Tarih|tarih",
+      "Yatak / protokol no",
+      "Vardiya|secim:Gündüz;Akşam;Gece",
+      "Yatak başı 30-45 derece|secim:Evet;Hayır;Uygulanamaz",
+      "Sedasyon / ekstübasyon değerlendirmesi yapıldı|secim:Evet;Hayır",
+      "Ağız bakımı yapıldı|secim:Evet;Hayır",
+      "Kaf basıncı 20-30 cmH2O|secim:Evet;Hayır;Uygulanamaz",
+      "Devre ve kondensat uygun|secim:Evet;Hayır",
+      "Tam uyum|secim:Evet;Hayır",
+      "Paraf"
+     ],
+     "satir": 18
+    },
+    {
+     "tip": "metin",
+     "baslik": "Kullanım ve hesaplama",
+     "paragraf": [
+      "Demet maddeleri, kurumda geçerli Bakanlık önlem paketine göre komite kararıyla uyarlanabilir. Hasta ventilatörde olduğu her gün ve her vardiya bir satır doldurulur. Maddelerin hepsi Evet ise Tam uyum Evet yazılır; Uygulanamaz (tıbbi engel, kafsız tüp, yenidoğan) hesaba katılmaz.",
+      "Uyum hesabı: Her satırdaki her madde bir eylemdir. Uyum oranı (%) = uygun eylem sayısı / incelenen toplam eylem sayısı x 100. Her demet ayrı hesaplanır; örnekleme 24 saatlik çalışmayı kapsayacak şekilde, kurumun belirlediği düzende yapılır."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.FR.27",
+   "ad": "Santral Kateter Takma Demeti Kontrol Formu",
+   "birim": [
+    "ybu",
+    "yybu",
+    "dahiliye",
+    "cerrahi",
+    "diyaliz",
+    "acil",
+    "kemo",
+    "amel"
+   ],
+   "doldur": "islem",
+   "takip": "aylik",
+   "oncelik": 1,
+   "sorumlu": "Kateteri takan hekim / yardımcı hemşire",
+   "amac": "Santral kateter takılırken aseptik demet önlemlerinin tek tek kontrol edilerek uygulanmasını sağlar.",
+   "dayanak": [
+    "SEN04",
+    "SEN05"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Girişim bilgileri",
+     "alanlar": [
+      "Tarih|tarih",
+      "Saat|saat",
+      "Birim|birim",
+      "Protokol no",
+      "Kateter türü|secim:Geçici (tünelsiz);Tünelli;Port;Umbilikal;Diyaliz kateteri",
+      "Takılan yer|secim:Subklavyen;Juguler;Femoral;Diğer",
+      "Takan hekim",
+      "Kontrol listesini okuyan",
+      "Acil durumda takıldı|secim:Hayır;Evet"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Takma kontrol listesi",
+     "olcek": "evet",
+     "maddeler": [
+      "Kateter endikasyonu hasta dosyasına yazıldı",
+      "Takan kişi ve yardımcı el hijyeni yaptı",
+      "Tüm malzeme işlem öncesi tek sette hazırlandı",
+      "Takan kişi steril önlük, steril eldiven, maske ve bone kullandı",
+      "Hastanın tamamını kaplayan steril örtü kullanıldı",
+      "Cilt antisepsisi klorheksidin bazlı alkollü antiseptikle (küçük bebekte komitenin belirlediği ürünle) yapıldı",
+      "Antiseptiğin kuruması beklendi",
+      "Takma yeri erişkinde mümkün olan en düşük enfeksiyon riskli bölge seçildi",
+      "Takma sonrası yer steril pansumanla örtüldü",
+      "Pansumana takma tarihi ve takan kişi yazıldı",
+      "Asepsi bozulduğunda işlem durduruldu ve düzeltildi"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Sonuç",
+     "alanlar": [
+      "Asepsi sağlanamadan acil takıldıysa kateterin 48 saat içinde değiştirilmesi planlandı|secim:Gerekmedi;Planlandı;Planlanmadı",
+      "Eksik madde ve geri bildirim|uzun"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Kateteri takan hekim",
+      "Kontrol listesini okuyan"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.FR.28",
+   "ad": "Santral Kateter Günlük Bakım İzlem Formu",
+   "birim": [
+    "ybu",
+    "yybu",
+    "dahiliye",
+    "cerrahi",
+    "diyaliz",
+    "kemo"
+   ],
+   "doldur": "gunluk",
+   "takip": "aylik",
+   "oncelik": 1,
+   "sorumlu": "Bakım veren hemşire / enfeksiyon kontrol hemşiresi (gözlemci)",
+   "amac": "Santral kateterli hastalarda günlük bakım maddelerinin her gün uygulanıp kaydedilmesini sağlar.",
+   "dayanak": [
+    "SEN04",
+    "SEN05"
+   ],
+   "yon": "yatay",
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "İzlem bilgileri",
+     "alanlar": [
+      "Birim|birim",
+      "Ay ve yıl",
+      "Gözlemci"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Günlük bakım izlemi",
+     "sutunlar": [
+      "Tarih|tarih",
+      "Yatak / protokol no",
+      "Kateter günü|sayi",
+      "Pansuman temiz, kuru ve yerinde|secim:Evet;Hayır",
+      "Konnektör erişim öncesi antiseptikle silindi|secim:Evet;Hayır",
+      "Kateter yeri gözlendi|secim:Evet;Hayır",
+      "Set ve pansuman üzerinde tarih var|secim:Evet;Hayır",
+      "Kateterin gerekliliği bugün değerlendirildi|secim:Evet;Hayır",
+      "Tam uyum|secim:Evet;Hayır",
+      "Paraf"
+     ],
+     "satir": 18
+    },
+    {
+     "tip": "metin",
+     "baslik": "Kullanım ve hesaplama",
+     "paragraf": [
+      "Kateter takılı olduğu her gün her hasta için bir satır doldurulur. Kateter yerinde kızarıklık, ağrı ya da akıntı varsa hekime ve enfeksiyon kontrol hemşiresine bildirilir, hasta dosyasına yazılır. Kateter gereksizse hekim bilgilendirilir ve kateterin çıkarılması istenir. Tüm maddeler Evet ise Tam uyum Evet yazılır.",
+      "Uyum hesabı: Her satırdaki her madde bir eylemdir. Uyum oranı (%) = uygun eylem sayısı / incelenen toplam eylem sayısı x 100. Her demet ayrı hesaplanır; örnekleme 24 saatlik çalışmayı kapsayacak şekilde, kurumun belirlediği düzende yapılır."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.FR.29",
+   "ad": "Üriner Kateter Demeti İzlem Formu",
+   "birim": [
+    "@yatak",
+    "ybu",
+    "yybu",
+    "amel"
+   ],
+   "doldur": "gunluk",
+   "takip": "aylik",
+   "oncelik": 1,
+   "sorumlu": "Bakım veren hemşire / enfeksiyon kontrol hemşiresi (gözlemci)",
+   "amac": "İdrar sondası takılırken ve günlük bakımda demet önlemlerinin uygulanmasını sağlar.",
+   "dayanak": [
+    "SEN04",
+    "SEN05"
+   ],
+   "yon": "yatay",
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "İzlem bilgileri",
+     "alanlar": [
+      "Birim|birim",
+      "Ay ve yıl",
+      "Gözlemci"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Takma ve günlük bakım izlemi",
+     "sutunlar": [
+      "Tarih|tarih",
+      "Yatak / protokol no",
+      "Kateter günü|sayi",
+      "Takma aseptik teknikle yapıldı|secim:Evet;Hayır;Uygulanamaz",
+      "Gereklilik bugün değerlendirildi|secim:Evet;Hayır",
+      "Kapalı drenaj sistemi bütün|secim:Evet;Hayır",
+      "Torba mesane altında ve zemine değmiyor|secim:Evet;Hayır",
+      "Sabitleme uygun|secim:Evet;Hayır",
+      "Günlük bakım yapıldı|secim:Evet;Hayır",
+      "Tam uyum|secim:Evet;Hayır",
+      "Paraf"
+     ],
+     "satir": 18
+    },
+    {
+     "tip": "metin",
+     "baslik": "Kullanım ve hesaplama",
+     "paragraf": [
+      "Sonda takılı olduğu her gün her hasta için bir satır doldurulur; \"Takma\" sütunu yalnız sondanın takıldığı gün doldurulur, öteki günlerde Uygulanamaz seçilir ve hesaba katılmaz. Endikasyonu kalkan sondanın çıkarılması için hekim bilgilendirilir.",
+      "Uyum hesabı: Her satırdaki her madde bir eylemdir. Uyum oranı (%) = uygun eylem sayısı / incelenen toplam eylem sayısı x 100. Her demet ayrı hesaplanır; örnekleme 24 saatlik çalışmayı kapsayacak şekilde, kurumun belirlediği düzende yapılır."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.FR.30",
+   "ad": "Kontrol Demeti Uyum Üç Aylık Özet Formu",
+   "birim": [
+    "ybu",
+    "yybu",
+    "enfeksiyon",
+    "kalite"
+   ],
+   "doldur": "3aylik",
+   "takip": "3aylik",
+   "oncelik": 1,
+   "sorumlu": "Enfeksiyon kontrol hemşiresi",
+   "amac": "Her yoğun bakımda ve her demet için uyum oranının ayrı ayrı hesaplanmasını, analiz edilmesini ve iyileştirilmesini sağlar.",
+   "dayanak": [
+    "SEN05",
+    "SEN04"
+   ],
+   "mevzuat": [
+    "Yataklı Tedavi Kurumları Enfeksiyon Kontrol Yönetmeliği (RG 18.12.2025/33111) md. 6/1-a, ı"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Özet bilgileri",
+     "alanlar": [
+      "Birim|birim",
+      "Dönem|secim:Ocak-Mart;Nisan-Haziran;Temmuz-Eylül;Ekim-Aralık",
+      "Yıl|sayi",
+      "Hazırlayan"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Demet bazında uyum",
+     "sutunlar": [
+      "Demet",
+      "İncelenen eylem sayısı|sayi",
+      "Uygun eylem sayısı|sayi",
+      "Uyum oranı (%)|sayi",
+      "Önceki dönem (%)|sayi",
+      "Hedef (%)|sayi"
+     ],
+     "satirlar": [
+      "VİP demeti",
+      "SKİ-KDE takma demeti",
+      "SKİ-KDE günlük bakım demeti",
+      "Kİ-ÜSE demeti"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Uyumsuz maddelerin analizi",
+     "sutunlar": [
+      "Demet",
+      "Uyumu düşük madde",
+      "Uygun olmayan sayısı|sayi",
+      "Neden",
+      "Düzeltici / geliştirici eylem",
+      "Sorumlu",
+      "Termin|tarih"
+     ],
+     "satir": 8
+    },
+    {
+     "tip": "alan",
+     "baslik": "Değerlendirme",
+     "alanlar": [
+      "Komiteye sunuldu|onay",
+      "Birime geri bildirim verildi|onay",
+      "Genel yorum|uzun"
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Hesaplama",
+     "paragraf": [
+      "Uyum oranı (%) = uygun şekilde gerçekleştirilen eylem sayısı / incelenen toplam eylem sayısı x 100. Eylem, hasta bazında incelenen demetteki her bir uygulama maddesidir; her demet için ayrı hesaplanır."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.FR.31",
+   "ad": "Periferik Damar Yolu İzlem Formu",
+   "birim": [
+    "@yatak",
+    "acil",
+    "kemo",
+    "diyaliz"
+   ],
+   "doldur": "vardiya",
+   "takip": "yok",
+   "oncelik": 2,
+   "sorumlu": "Hemşire",
+   "amac": "Periferik damar yolunun her vardiyada flebit açısından izlenmesini ve erken çıkarılmasını sağlar.",
+   "dayanak": [
+    "SEN02",
+    "SEN04"
+   ],
+   "yon": "yatay",
+   "hasta": true,
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Hasta ve kateter",
+     "alanlar": [
+      "Hasta ad soyad",
+      "Protokol no",
+      "Birim|birim",
+      "Takılma tarihi|tarih",
+      "Takılma yeri",
+      "Kateter çapı",
+      "Takan"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Günlük izlem",
+     "sutunlar": [
+      "Tarih|tarih",
+      "Vardiya|secim:Gündüz;Akşam;Gece",
+      "VIP skoru|secim:0;1;2;3;4;5",
+      "Pansuman temiz ve yerinde|secim:Evet;Hayır",
+      "Yapılan işlem|secim:İzlem sürdü;Kateter çıkarıldı;Yeniden takıldı;Hekime bildirildi",
+      "Paraf"
+     ],
+     "satir": 12
+    },
+    {
+     "tip": "tablo",
+     "baslik": "Görsel flebit (VIP) skoru",
+     "sutunlar": [
+      "Skor",
+      "Kateter yerinde görünüm",
+      "Yapılacak"
+     ],
+     "satirlar": [
+      [
+       "0",
+       "Belirti yok",
+       "İzlemi sürdür"
+      ],
+      [
+       "1",
+       "Giriş yerinde hafif kızarıklık ya da ağrı",
+       "Yakından izle"
+      ],
+      [
+       "2",
+       "Ağrı, kızarıklık ve şişlikten ikisi birden var",
+       "Kateteri çıkar, yeni yerden tak"
+      ],
+      [
+       "3",
+       "Damar boyunca ağrı, kızarıklık ve sertlik üçü birden var",
+       "Kateteri çıkar, hekimi bilgilendir"
+      ],
+      [
+       "4",
+       "Skor 3 bulguları yaygın; ele kordon gibi sertleşmiş damar geliyor",
+       "Kateteri çıkar, hekime hemen bildir"
+      ],
+      [
+       "5",
+       "Skor 4 bulgularına ateş eklenmiş (akıntı da görülebilir)",
+       "Kateteri çıkar, hekime hemen bildir, sistemik enfeksiyon açısından değerlendir"
+      ]
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Not",
+     "paragraf": [
+      "Skor 2 ve üzeri flebit olarak kayda geçirilir; aylık flebit oranı enfeksiyon kontrol hemşiresine bildirilir. Yapılacak işlemler kurum protokolüne göre uyarlanabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.FR.32",
+   "ad": "İzolasyon Önlemleri Uyum Denetim Formu",
+   "birim": [
+    "@yatak",
+    "ybu",
+    "yybu",
+    "enfeksiyon"
+   ],
+   "doldur": "aylik",
+   "takip": "aylik",
+   "oncelik": 1,
+   "sorumlu": "Enfeksiyon kontrol hemşiresi",
+   "amac": "Temas, damlacık ve solunum izolasyonu uygulamalarına uyumun birimde gözlemle ölçülmesini sağlar.",
+   "dayanak": [
+    "SEN11",
+    "SEN12"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Denetim bilgileri",
+     "alanlar": [
+      "Tarih|tarih",
+      "Birim|birim",
+      "Denetleyen",
+      "İzolasyondaki hasta sayısı|sayi",
+      "Denetlenen izolasyon türleri|coklu:Temas;Damlacık;Solunum"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Ortak maddeler (tüm izolasyonlar)",
+     "olcek": "uygun",
+     "maddeler": [
+      "İzolasyon istemi hasta dosyasında yazılı",
+      "Odanın kapısında uygun tanımlayıcı figür asılı",
+      "Hasta EN.LS.21 listesinde kayıtlı",
+      "Oda girişinde el antiseptiği ve gerekli koruyucu donanım hazır",
+      "Hasta ve yakınlarına izolasyon hakkında bilgi verilmiş",
+      "Hastaya özel ya da tek kullanımlık bakım malzemeleri kullanılıyor",
+      "Oda çıkışında donanım çıkarılıp atık kabına atılıyor",
+      "Odanın günlük temizlik ve dezenfeksiyonu kayıtlı"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Temas izolasyonu (kırmızı yıldız)",
+     "olcek": "uygun",
+     "maddeler": [
+      "Hasta tek odada ya da kohortta",
+      "Girişte önlük ve eldiven giyiliyor",
+      "Önlük ve eldiven oda içinde çıkarılıyor",
+      "Çıkış sonrası el hijyeni yapılıyor",
+      "Steteskop, tansiyon aleti ve termometre hastaya özel ya da dezenfekte ediliyor",
+      "Sık dokunulan yüzeyler temizlenip dezenfekte ediliyor"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Damlacık izolasyonu (mavi çiçek)",
+     "olcek": "uygun",
+     "maddeler": [
+      "Hasta tek odada ya da kohortta",
+      "Hastaya yaklaşırken cerrahi maske takılıyor",
+      "Hastanın odadan çıkışı kısıtlanmış",
+      "Odadan çıkması gereken hasta cerrahi maske takıyor",
+      "Ziyaretçiler maske ve el hijyeni konusunda bilgilendirilmiş"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Solunum izolasyonu (sarı yaprak)",
+     "olcek": "uygun",
+     "maddeler": [
+      "Hasta negatif basınçlı ya da komite kararındaki uygun odada",
+      "Oda kapısı kapalı tutuluyor",
+      "Girişte solunum maskesi (FFP2/N95) takılıyor",
+      "Solunum maskesi oda dışında çıkarılıyor",
+      "Hasta transferinde cerrahi maske takıyor",
+      "Odaya girenler solunum maskesi oturma kontrolü yapıyor",
+      "Negatif basınç göstergesi ya da kontrolü kayıtlı"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Sonuç",
+     "alanlar": [
+      "Genel uygunluk gözlemi ve eksikler|uzun"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Denetleyen",
+      "Birim sorumlusu"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.FR.33",
+   "ad": "İzolasyon Hasta ve Yakını Bilgilendirme Formu",
+   "birim": [
+    "@yatak",
+    "ybu",
+    "yybu",
+    "enfeksiyon"
+   ],
+   "doldur": "olay",
+   "takip": "yok",
+   "oncelik": 2,
+   "sorumlu": "Hemşire",
+   "amac": "İzolasyon uygulanan hasta ve yakınlarının nedeni ve kuralları konusunda bilgilendirildiğinin kayıt altına alınmasını sağlar.",
+   "dayanak": [
+    "SEN11"
+   ],
+   "hasta": true,
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Hasta bilgileri",
+     "alanlar": [
+      "Hasta ad soyad",
+      "Protokol no",
+      "Oda / yatak",
+      "İzolasyon türü|secim:Temas;Damlacık;Solunum;Koruyucu",
+      "Tarih ve saat"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Anlatılan konular",
+     "olcek": "yapildi",
+     "maddeler": [
+      "İzolasyonun neden uygulandığı anlatıldı",
+      "Kapıdaki figürün anlamı gösterildi",
+      "Hastaya ve yakınlarına el hijyeni nasıl yapılacağı gösterildi",
+      "Ziyaretçilerin giymesi gereken donanım (varsa) anlatıldı",
+      "Odadan çıkma ve tetkike gitme kuralları anlatıldı",
+      "Öksürük ve hapşırık sırasında alınacak önlemler anlatıldı",
+      "Hastanın eşyalarının ve yemek kaplarının kullanımı konusunda bilgi verildi",
+      "Soruları yanıtlandı"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Bilgilendirme",
+     "alanlar": [
+      "Bilgilendirilen kişi|secim:Hasta;Hasta yakını",
+      "Yakınlık derecesi",
+      "Bilgilendirme anlaşıldı|secim:Evet;Hayır, tekrar anlatıldı"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Bilgilendirilen",
+      "Bilgilendiren sağlık çalışanı"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.FR.34",
+   "ad": "İzolasyonlu Hasta Transfer Bildirim Formu",
+   "birim": [
+    "@yatak",
+    "ybu",
+    "yybu",
+    "enfeksiyon",
+    "radyoloji",
+    "amel",
+    "diyaliz"
+   ],
+   "doldur": "olay",
+   "takip": "yok",
+   "oncelik": 2,
+   "sorumlu": "Gönderen birim hemşiresi",
+   "amac": "İzolasyondaki hastanın tetkik, ameliyat ya da başka birime nakli sırasında önlemlerin kesintisiz sürmesini sağlar.",
+   "dayanak": [
+    "SEN11"
+   ],
+   "hasta": true,
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Transfer bilgileri",
+     "alanlar": [
+      "Hasta ad soyad",
+      "Protokol no",
+      "Gönderen birim|birim",
+      "Alan birim|birim",
+      "Transfer nedeni",
+      "İzolasyon türü|secim:Temas;Damlacık;Solunum;Koruyucu",
+      "Etken / tanı",
+      "Transfer tarihi|tarih",
+      "Transfer saati|saat"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Transfer öncesi kontrol",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Alan birim telefonla önceden bilgilendirildi",
+      "Alan birimde hastanın karşılanması için uygun oda ya da zaman planlandı",
+      "Taşıma görevlisi gerekli önlemler konusunda bilgilendirildi",
+      "Hastaya izolasyon türüne uygun maske takıldı (damlacık ve solunum için)",
+      "Açık yara ya da salgı varsa örtüldü",
+      "Sedye ya da tekerlekli sandalye temizlenebilir yüzeyle hazırlandı"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Transfer sonrası kontrol",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Kullanılan sedye ve araçlar dezenfekte edildi",
+      "Alan birimde çalışanlar önlemleri uyguladı",
+      "Hastanın odasındaki izolasyon figürü ve liste kaydı güncel"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Not",
+     "alanlar": [
+      "Transferde yaşanan sorun|uzun"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Gönderen hemşire",
+      "Alan birim hemşiresi"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.FR.35",
+   "ad": "Çok İlaca Dirençli Etken Bildirim ve İzlem Formu",
+   "birim": [
+    "@yatak",
+    "ybu",
+    "yybu",
+    "mikro",
+    "enfeksiyon"
+   ],
+   "doldur": "olay",
+   "takip": "yok",
+   "oncelik": 1,
+   "sorumlu": "Enfeksiyon kontrol hemşiresi",
+   "amac": "Dirençli etken saptanan hastanın bildirimini, izolasyonunu ve izlemini tek formda kayıt altına alır.",
+   "dayanak": [
+    "SEN02",
+    "SEN03",
+    "SEN11"
+   ],
+   "hasta": true,
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Hasta bilgileri",
+     "alanlar": [
+      "Hasta ad soyad",
+      "Protokol no",
+      "Yaş|sayi",
+      "Birim|birim",
+      "Yatış tarihi|tarih",
+      "Son dönemde başka sağlık kuruluşunda yatış|secim:Yok;Var;Bilinmiyor"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Etken bilgileri",
+     "alanlar": [
+      "Örnek tarihi|tarih",
+      "Örnek türü|secim:Kan;İdrar;Solunum;Yara;Tarama (burun, rektal);Diğer",
+      "Etken",
+      "Direnç özelliği",
+      "Laboratuvarın bildirim tarihi|tarih",
+      "Durum|secim:Enfeksiyon;Kolonizasyon;Değerlendiriliyor",
+      "SHİE olarak kaydedildi|secim:Hayır;Evet"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Alınan önlemler",
+     "olcek": "evet",
+     "maddeler": [
+      "Aynı gün enfeksiyon kontrol hemşiresine bildirildi",
+      "Temas izolasyonu başlatıldı",
+      "Tek oda ya da kohort sağlandı",
+      "Kapıya figür asıldı ve hasta izolasyon listesine yazıldı",
+      "Hasta ve yakınları bilgilendirildi",
+      "Dosya ve bilgi sisteminde dirençli etken uyarısı var",
+      "Enfeksiyon durumunda tedavi kararı hekim tarafından verildi"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "İzlem",
+     "sutunlar": [
+      "Tarih|tarih",
+      "Tarama / kontrol kültürü",
+      "Sonuç",
+      "İzolasyon sürüyor mu|secim:Evet;Hayır",
+      "Yapılan işlem",
+      "Paraf"
+     ],
+     "satir": 6
+    },
+    {
+     "tip": "alan",
+     "baslik": "Sonlandırma",
+     "alanlar": [
+      "İzolasyon bitiş tarihi|tarih",
+      "Sonlandırma ölçütü",
+      "Karar veren hekim"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.FR.36",
+   "ad": "Bildirimi Zorunlu Hastalık Takip Çizelgesi",
+   "birim": [
+    "@hasta",
+    "enfeksiyon",
+    "mikro"
+   ],
+   "doldur": "gunluk",
+   "takip": "aylik",
+   "oncelik": 1,
+   "sorumlu": "Enfeksiyon kontrol hemşiresi",
+   "amac": "Bildirimi zorunlu hastalıkların bildirim süresi içinde yapılıp yapılmadığının izlenmesini sağlar.",
+   "dayanak": [
+    "SEN02"
+   ],
+   "mevzuat": [
+    "Bulaşıcı Hastalıklar Sürveyans ve Kontrol Esasları Yönetmeliği (RG 30.05.2007/26537)"
+   ],
+   "yon": "yatay",
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Çizelge bilgileri",
+     "alanlar": [
+      "Ay ve yıl",
+      "Çizelgeyi tutan"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Olgu takibi",
+     "sutunlar": [
+      "Tanı tarihi|tarih",
+      "Protokol no",
+      "Birim",
+      "Hastalık / tanı",
+      "Tanıyı koyan hekim",
+      "Bildirim yapıldı|secim:Evet;Hayır",
+      "Bildirim tarihi|tarih",
+      "Bildirimi yapan",
+      "İzolasyon / temaslı izlemi|secim:Gerekmedi;Yapıldı;Yapılmadı",
+      "Paraf"
+     ],
+     "satir": 15
+    },
+    {
+     "tip": "alan",
+     "baslik": "Ay sonu",
+     "alanlar": [
+      "Toplam olgu sayısı|sayi",
+      "Bildirimi geciken ya da yapılmayan olgu sayısı|sayi",
+      "Gecikme nedenleri ve eylem|uzun"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.FR.37",
+   "ad": "Salgın Şüphesi İnceleme Formu",
+   "birim": [
+    "*"
+   ],
+   "doldur": "olay",
+   "takip": "yok",
+   "oncelik": 1,
+   "sorumlu": "Enfeksiyon kontrol hekimi / enfeksiyon kontrol hemşiresi",
+   "amac": "Salgın şüphesinin bildirimini, olgu listesini, alınan önlemleri ve sonucu tek dosyada toplar.",
+   "dayanak": [
+    "SEN02",
+    "SEN14"
+   ],
+   "mevzuat": [
+    "Yataklı Tedavi Kurumları Enfeksiyon Kontrol Yönetmeliği (RG 18.12.2025/33111) md. 6/1-g; md. 9/f"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Bildirim",
+     "alanlar": [
+      "Bildirim tarihi|tarih",
+      "Bildirim saati|saat",
+      "Bildiren kişi ve birim",
+      "Şüphelenilen durum",
+      "Etken (biliniyorsa)",
+      "Etkilenen birimler",
+      "İlk olgu tarihi|tarih",
+      "Beklenenden fazla olgu var mı|secim:Evet;Hayır;Değerlendiriliyor"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Vaka tanımı",
+     "alanlar": [
+      "Geçici vaka tanımı (kişi, yer, zaman, klinik)|uzun"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Olgu listesi",
+     "sutunlar": [
+      "Olgu no",
+      "Protokol no",
+      "Birim / oda",
+      "Başlangıç tarihi|tarih",
+      "Belirti / tanı",
+      "Etken",
+      "Ortak maruziyet / risk"
+     ],
+     "satir": 12
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Alınan önlemler",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Enfeksiyon kontrol ekibi bilgilendirildi",
+      "İzolasyon ya da kohortlama başlatıldı",
+      "El hijyeni ve çevre temizliği güçlendirildi",
+      "Ortak kullanılan malzeme ve cihazlar gözden geçirildi",
+      "Kültür ve laboratuvar örnekleri için laboratuvar bilgilendirildi",
+      "Gerekirse çevre, su ya da personel örneklemesi yapıldı",
+      "Hasta ve ziyaretçi alımı için komite kararı alındı",
+      "Yönetim yazılı bilgilendirildi",
+      "Halk sağlığı tehdidi söz konusuysa ilgili makama bildirim yapıldı"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Sonuç",
+     "alanlar": [
+      "Salgın kararı|secim:Salgın;Kümelenme, salgın değil;Salgın dışı",
+      "Olası kaynak",
+      "Sonlandırma tarihi|tarih",
+      "Toplam olgu sayısı|sayi",
+      "Öğrenilen dersler ve iyileştirme önerileri|uzun"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Enfeksiyon kontrol hekimi",
+      "Komite başkanı"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.FR.38",
+   "ad": "Antibiyotik Kullanım Kontrol Formu",
+   "birim": [
+    "@yatak",
+    "ybu",
+    "yybu",
+    "eczane",
+    "enfeksiyon"
+   ],
+   "doldur": "aylik",
+   "takip": "3aylik",
+   "oncelik": 1,
+   "sorumlu": "Enfeksiyon kontrol hekimi / enfeksiyon kontrol hemşiresi",
+   "amac": "Seçilen hastalarda antibiyotik kullanımının endikasyon, kültür, seçim, doz ve süre açısından rehbere uygunluğunun izlenmesini sağlar.",
+   "dayanak": [
+    "SEN02",
+    "SEN14"
+   ],
+   "mevzuat": [
+    "Yataklı Tedavi Kurumları Enfeksiyon Kontrol Yönetmeliği (RG 18.12.2025/33111) md. 6/1-ğ; md. 9/d"
+   ],
+   "yon": "yatay",
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Denetim bilgileri",
+     "alanlar": [
+      "Birim|birim",
+      "Tarih|tarih",
+      "Denetleyen",
+      "İncelenen hasta sayısı|sayi"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Birim düzeyi kontroller",
+     "olcek": "uygun",
+     "maddeler": [
+      "Hastane antibiyotik rehberi birimde ulaşılabilir durumda",
+      "Kısıtlı kullanım listesindeki ilaçlar için onay kaydı bulunuyor",
+      "Antibiyotik hazırlama alanı temiz ve düzenli",
+      "Hazırlanan ilaçların etiketinde hazırlama tarihi ve saati var"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Hasta dosyası incelemesi",
+     "sutunlar": [
+      "Protokol no",
+      "Antibiyotik",
+      "Endikasyon dosyada yazılı|secim:Evet;Hayır",
+      "Başlamadan önce kültür alındı|secim:Evet;Hayır;Uygulanamaz",
+      "Seçim rehbere uygun|secim:Evet;Hayır",
+      "Doz ve yol uygun|secim:Evet;Hayır",
+      "Kurumun belirlediği sürede gözden geçirildi|secim:Evet;Hayır",
+      "Süre uygun|secim:Evet;Hayır",
+      "Genel uygunluk|secim:Uygun;Uygun değil"
+     ],
+     "satir": 12
+    },
+    {
+     "tip": "alan",
+     "baslik": "Sonuç",
+     "alanlar": [
+      "Uygun kullanım oranı (%) = uygun hasta / incelenen hasta x 100|sayi",
+      "Hekime / birime verilen geri bildirim|uzun",
+      "Planlanan iyileştirme|uzun"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.FR.39",
+   "ad": "Cerrahi Antibiyotik Profilaksisi Denetim Formu",
+   "birim": [
+    "amel",
+    "cerrahi",
+    "dogum",
+    "enfeksiyon",
+    "eczane"
+   ],
+   "doldur": "aylik",
+   "takip": "3aylik",
+   "oncelik": 1,
+   "sorumlu": "Enfeksiyon kontrol hemşiresi",
+   "amac": "Cerrahi profilaksinin antibiyotik adı, veriliş zamanı ve süresi açısından kurum rehberine uygunluğunu ölçer.",
+   "dayanak": [
+    "SEN02",
+    "SEN03"
+   ],
+   "mevzuat": [
+    "Yataklı Tedavi Kurumları Enfeksiyon Kontrol Yönetmeliği (RG 18.12.2025/33111) md. 6/1-ğ, o"
+   ],
+   "yon": "yatay",
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Denetim bilgileri",
+     "alanlar": [
+      "Dönem|secim:Ocak-Mart;Nisan-Haziran;Temmuz-Eylül;Ekim-Aralık",
+      "Yıl|sayi",
+      "Denetleyen",
+      "Kullanılan kurum profilaksi rehberinin sürümü"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Ameliyat bazında inceleme",
+     "sutunlar": [
+      "Tarih|tarih",
+      "Protokol no",
+      "Ameliyat türü",
+      "Antibiyotik",
+      "Ad ve doz rehbere uygun|secim:Evet;Hayır",
+      "Veriliş zamanı rehbere uygun|secim:Evet;Hayır",
+      "Kullanım süresi rehbere uygun|secim:Evet;Hayır",
+      "Genel uygunluk|secim:Uygun;Uygun değil",
+      "Cerrah"
+     ],
+     "satir": 15
+    },
+    {
+     "tip": "alan",
+     "baslik": "Sonuç",
+     "alanlar": [
+      "İncelenen toplam profilaksi sayısı|sayi",
+      "Uygun profilaksi sayısı|sayi",
+      "Uygunluk oranı (%) = uygun profilaksi / incelenen profilaksi x 100|sayi",
+      "Hekim bazında geri bildirim ve eylemler|uzun"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.FR.40",
+   "ad": "Klinik Enfeksiyon Kontrol Denetim Formu",
+   "birim": [
+    "dahiliye",
+    "cerrahi",
+    "cocuk",
+    "dogum",
+    "palyatif",
+    "psikiyatri",
+    "nakil",
+    "kemo",
+    "enfeksiyon"
+   ],
+   "doldur": "6aylik",
+   "takip": "6aylik",
+   "oncelik": 1,
+   "sorumlu": "Enfeksiyon kontrol hemşiresi / enfeksiyon kontrol hekimi",
+   "amac": "Yataklı kliniklerde enfeksiyon önleme uygulamalarının gözlemle denetlenmesini ve eksiklerin takibini sağlar.",
+   "dayanak": [
+    "SEN02",
+    "SEN11",
+    "SEN14"
+   ],
+   "mevzuat": [
+    "Tıbbi Atıkların Kontrolü Yönetmeliği md. 10"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Denetim bilgileri",
+     "alanlar": [
+      "Tarih|tarih",
+      "Birim|birim",
+      "Denetleyen",
+      "Birimde görevli yetkili",
+      "Denetim türü|secim:Planlı (6 aylık);Plansız;Salgın / olay sonrası"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "El hijyeni malzemeleri ve donanım",
+     "olcek": "uygun",
+     "maddeler": [
+      "El antiseptiği hasta bakım alanında kolay erişilir yerde ve dolu",
+      "Lavabolarda sıvı sabun ve kağıt havlu mevcut",
+      "Lavabo yanında pedallı ya da dokunmasız atık kutusu var",
+      "Temiz ve kullanıma hazır eldiven her bakım alanında bulunuyor",
+      "Maske, önlük ve gözlük/siperlik ulaşılabilir yerde",
+      "El hijyeni ve eldiven kullanımı afişleri görünür yerde"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "İzolasyon",
+     "olcek": "uygun",
+     "maddeler": [
+      "İzolasyonlu hastaların figürleri oda kapısında asılı",
+      "İzolasyon listesi güncel",
+      "İzolasyon odasının girişinde donanım ve el antiseptiği var",
+      "Dirençli etkenli hastalar için kohort ya da tek oda kullanılıyor"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "İnvaziv araç ve bakım",
+     "olcek": "uygun",
+     "maddeler": [
+      "Santral kateterli hastalarda pansuman temiz, kuru ve tarihli",
+      "İdrar torbaları mesane düzeyinin altında ve zemine değmiyor",
+      "Periferik kateterler tarihli ve belirtisiz",
+      "İnfüzyon setlerinde açılış tarihi yazılı",
+      "Kontrol demeti kayıtları güncel tutuluyor"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "İlaç ve temiz hazırlık",
+     "olcek": "uygun",
+     "maddeler": [
+      "İlaç hazırlama alanı temiz ve düzenli",
+      "Çoklu doz flakonlarda açılış tarihi ve saati yazılı",
+      "Hazırlanan ilaçların üzerinde etiket bulunuyor",
+      "İlaç hazırlama alanında yiyecek ve içecek yok",
+      "Enjektör ve iğneler tek kullanımlık olarak yeniden kullanılmıyor"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Çevre ve temizlik",
+     "olcek": "uygun",
+     "maddeler": [
+      "Hasta odası ve banyolar temiz",
+      "Sık dokunulan yüzeyler günlük temizlik kaydında yer alıyor",
+      "Temizlik malzemeleri (bez, paspas) renk koduna ya da bölgeye göre ayrılmış",
+      "Kirli çamaşır kapalı torbada ve temiz çamaşırdan ayrı bekliyor",
+      "Kirli ve temiz malzeme ayrı alanlarda"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Atık ve kesici-delici",
+     "olcek": "uygun",
+     "maddeler": [
+      "Tıbbi atık kutuları doğru renkte ve kapağı kapalı",
+      "Kesici-delici kutuları dörtte üç doluluk sınırını aşmıyor",
+      "Atık kutuları yan yana ve doğru ayrıştırılmış yerleşimde",
+      "Atık ara depoya zamanında taşınıyor"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Sonuç",
+     "alanlar": [
+      "Genel değerlendirme ve öncelikli eksikler|uzun",
+      "Düzeltici eylem formu açıldı|onay"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Denetleyen",
+      "Birim sorumlusu"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.FR.41",
+   "ad": "Yoğun Bakım Ünitesi Enfeksiyon Kontrol Denetim Formu",
+   "birim": [
+    "ybu",
+    "enfeksiyon"
+   ],
+   "doldur": "6aylik",
+   "takip": "6aylik",
+   "oncelik": 1,
+   "sorumlu": "Enfeksiyon kontrol hemşiresi / enfeksiyon kontrol hekimi",
+   "amac": "Yoğun bakımda enfeksiyon riski yüksek uygulamaların altı ayda bir gözlemle denetlenmesini sağlar.",
+   "dayanak": [
+    "SEN02",
+    "SEN04",
+    "SEN14"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Denetim bilgileri",
+     "alanlar": [
+      "Tarih|tarih",
+      "Birim|birim",
+      "Denetleyen",
+      "Birimde görevli yetkili",
+      "Denetim türü|secim:Planlı (6 aylık);Plansız;Salgın / olay sonrası"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Fiziksel düzen ve girişler",
+     "olcek": "uygun",
+     "maddeler": [
+      "Ünite girişinde el hijyeni ve ziyaretçi bilgilendirme düzeni var",
+      "Hasta yatakları arasında bakım yapılabilecek açıklık var",
+      "Her yatakta el antiseptiği hasta başında ulaşılabilir",
+      "İzolasyon odaları kullanılabilir durumda",
+      "Ünitede temiz ve kirli alanlar ayrılmış"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Demet uygulamaları",
+     "olcek": "uygun",
+     "maddeler": [
+      "Ventilatördeki hastaların yatak başı yüksekliği uygun",
+      "Ağız bakımı yapılıyor ve kayıtlı",
+      "Kaf basıncı kayıtlı ve uygun",
+      "Santral kateter pansumanları temiz ve tarihli",
+      "Üriner kateterler kapalı sistemle ve torbası uygun konumda",
+      "Günlük kateter gereksinimi sorgulanıyor ve kayıtlı",
+      "Demet izlem formları eksiksiz dolduruluyor"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Aseptik uygulamalar ve ilaç",
+     "olcek": "uygun",
+     "maddeler": [
+      "Santral kateter takarken kontrol listesi kullanılıyor",
+      "İlaç ve infüzyon hazırlığı temiz alanda yapılıyor",
+      "İnfüzyon setleri ve açık flakonlar tarihli",
+      "Aspirasyon işlemleri steril ya da temiz teknikle yapılıyor",
+      "Solunum devreleri ve nemlendiriciler talimata göre yönetiliyor"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Cihaz, ortam ve temizlik",
+     "olcek": "uygun",
+     "maddeler": [
+      "Ventilatör, monitör ve pompa yüzeyleri temiz",
+      "Hastada kullanılan ortak cihazlar her hastadan sonra temizleniyor",
+      "Yatak ve hasta çevresi günlük temizlik kaydında yer alıyor",
+      "Lavabo ve atık kutuları kullanıma uygun",
+      "Kirli ve temiz çamaşır ayrı bekliyor"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "İzolasyon ve ziyaret",
+     "olcek": "uygun",
+     "maddeler": [
+      "İzolasyonlu hastaların figürleri asılı",
+      "Dirençli etkenli hastalar için ayrı bakım malzemesi kullanılıyor",
+      "Ziyaretçi sayısı ve kıyafet kuralları uygulanıyor",
+      "Hastaların tarama ve izlem kültürleri kayıtlı"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Sonuç",
+     "alanlar": [
+      "Genel değerlendirme ve öncelikli eksikler|uzun",
+      "Düzeltici eylem formu açıldı|onay"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Denetleyen",
+      "Birim sorumlusu"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.FR.42",
+   "ad": "Yenidoğan Yoğun Bakım Enfeksiyon Kontrol Denetim Formu",
+   "birim": [
+    "yybu",
+    "enfeksiyon"
+   ],
+   "doldur": "6aylik",
+   "takip": "6aylik",
+   "oncelik": 1,
+   "sorumlu": "Enfeksiyon kontrol hemşiresi / enfeksiyon kontrol hekimi",
+   "amac": "Yenidoğan yoğun bakımında bebeğe özgü enfeksiyon risklerinin altı ayda bir gözlemle denetlenmesini sağlar.",
+   "dayanak": [
+    "SEN02",
+    "SEN04",
+    "SEN14"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Denetim bilgileri",
+     "alanlar": [
+      "Tarih|tarih",
+      "Birim|birim",
+      "Denetleyen",
+      "Birimde görevli yetkili",
+      "Denetim türü|secim:Planlı (6 aylık);Plansız;Salgın / olay sonrası"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Giriş ve el hijyeni",
+     "olcek": "uygun",
+     "maddeler": [
+      "Girişte el yıkama alanı ve el hijyeni talimatı var",
+      "Girişte çalışanlar için kıyafet değişim düzeni uygulanıyor",
+      "Her bebek yatağında el antiseptiği ulaşılabilir",
+      "Belirtisi olan çalışanların çalışmaması için bildirim sistemi işliyor",
+      "Ziyaretçi kuralları duyurulmuş ve uygulanıyor"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Bebek bakımı",
+     "olcek": "uygun",
+     "maddeler": [
+      "Umbilikal ve santral kateterler kontrol listesiyle izleniyor",
+      "Santral kateter pansumanları temiz ve tarihli",
+      "Göbek ve cilt bakımı kurum talimatına uygun yapılıyor",
+      "Bebeğe özel kullanılan malzeme (termometre, steteskop) ayrı",
+      "Fototerapi ve monitör kabloları her bebekten sonra temizleniyor"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Beslenme ve ilaç",
+     "olcek": "uygun",
+     "maddeler": [
+      "Anne sütü hazırlama ve saklama alanı ayrı, temiz ve soğutmalı",
+      "Süt ve mama kapları etiketli (ad, tarih, saat)",
+      "Parenteral beslenme ve ilaç hazırlama alanı temiz ve ayrı",
+      "Hazırlanan solüsyonlar etiketli ve süresinde kullanılıyor",
+      "Biberon ve emzik temizliği talimata uygun"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Cihaz ve çevre",
+     "olcek": "uygun",
+     "maddeler": [
+      "Küvöz ve açık bakım ünitesi temizliği kayıtlı",
+      "Nemlendirici suyu steril ve talimata göre değiştiriliyor",
+      "Solunum desteği (CPAP, ventilatör) aksesuarları talimata göre yönetiliyor",
+      "Yatak ve hasta çevresi temiz",
+      "Atık kutuları ve kesici-delici kutuları doğru yerleşimde"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "İzolasyon ve izlem",
+     "olcek": "uygun",
+     "maddeler": [
+      "İzolasyondaki bebekler için figür asılı",
+      "Dirençli etkenli bebekler ayrı ya da kohortta bakılıyor",
+      "Sürveyans için hasta ve araç günü verisi günlük kaydediliyor",
+      "Anne ve yakınlara el hijyeni ve bulaş önleme bilgisi veriliyor"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Sonuç",
+     "alanlar": [
+      "Genel değerlendirme ve öncelikli eksikler|uzun",
+      "Düzeltici eylem formu açıldı|onay"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Denetleyen",
+      "Birim sorumlusu"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.FR.43",
+   "ad": "Ameliyathane Enfeksiyon Kontrol Denetim Formu",
+   "birim": [
+    "amel",
+    "enfeksiyon"
+   ],
+   "doldur": "6aylik",
+   "takip": "6aylik",
+   "oncelik": 1,
+   "sorumlu": "Enfeksiyon kontrol hemşiresi / ameliyathane sorumlusu",
+   "amac": "Ameliyathane alanı, havalandırma ve aseptik uygulamaların altı ayda bir denetlenmesini sağlar.",
+   "dayanak": [
+    "SEN02",
+    "SEN14"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Denetim bilgileri",
+     "alanlar": [
+      "Tarih|tarih",
+      "Birim|birim",
+      "Denetleyen",
+      "Birimde görevli yetkili",
+      "Denetim türü|secim:Planlı (6 aylık);Plansız;Salgın / olay sonrası"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Bölge düzeni ve kıyafet",
+     "olcek": "uygun",
+     "maddeler": [
+      "Ameliyathane alanı kısıtlı, temiz ve kirli bölgeler ayrılmış",
+      "Girişte çalışanlar için kıyafet değişim ve geçiş düzeni uygulanıyor",
+      "Ameliyathane kıyafeti, bone ve maske uygun giyiliyor",
+      "Ameliyat odalarının kapıları ameliyat sırasında kapalı tutuluyor",
+      "Ameliyat odasında gereksiz kişi bulunmuyor"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Havalandırma ve ortam",
+     "olcek": "uygun",
+     "maddeler": [
+      "Ameliyat odalarının hava basıncı komşu alanlara göre yönü kayıtlı ve uygun",
+      "Hava filtresi bakım ve değişim kayıtları güncel",
+      "Sıcaklık ve nem izlem kayıtları var",
+      "Tavan, duvar ve zemin yüzeyleri bütün ve temizlenebilir",
+      "Hava kanalları ve çıkış ızgaraları görünür biçimde temiz"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Aseptik uygulama ve alet",
+     "olcek": "uygun",
+     "maddeler": [
+      "Cerrahi el antisepsisi için gerekli malzeme ve süre uyarısı mevcut",
+      "Steril malzemelerin ambalaj bütünlüğü ve gösterge kontrolü yapılıyor",
+      "Steril set açılışında son kullanma ve sterilizasyon göstergesi kontrol ediliyor",
+      "Cerrahi aletlerin taşınması kirli ve temiz yol ayrımına göre yapılıyor",
+      "İmplant ve özel malzemelerin sterilizasyon kaydı hasta dosyasında"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Temizlik ve atık",
+     "olcek": "uygun",
+     "maddeler": [
+      "Her ameliyat arasında oda temizliği yapılıyor ve kaydediliyor",
+      "Gün sonu terminal temizliği kayıtlı",
+      "Enfekte vakalardan sonra ek temizlik uygulanıyor",
+      "Kesici-delici kutuları ve atık kutuları doğru yerleşimde",
+      "Atık ve kirli çamaşır ameliyat odasından ayrı yoldan çıkıyor"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Profilaksi ve izlem",
+     "olcek": "uygun",
+     "maddeler": [
+      "Cerrahi profilaksi zamanı ameliyat formuna kaydediliyor",
+      "Cilt antiseptiği kurum onaylı ve süresine uyuluyor",
+      "Ameliyat sonrası CAE sürveyans listesi hazır",
+      "Anestezi cihaz ve aksesuarlarının temizliği yapılıyor"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Sonuç",
+     "alanlar": [
+      "Genel değerlendirme ve öncelikli eksikler|uzun",
+      "Düzeltici eylem formu açıldı|onay"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Denetleyen",
+      "Ameliyathane sorumlusu"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.FR.44",
+   "ad": "Diyaliz Ünitesi Enfeksiyon Kontrol Denetim Formu",
+   "birim": [
+    "diyaliz",
+    "enfeksiyon"
+   ],
+   "doldur": "6aylik",
+   "takip": "6aylik",
+   "oncelik": 1,
+   "sorumlu": "Enfeksiyon kontrol hemşiresi / diyaliz ünitesi sorumlusu",
+   "amac": "Diyalizde kan yoluyla bulaş ve damar yolu enfeksiyonu risklerinin altı ayda bir denetlenmesini sağlar.",
+   "dayanak": [
+    "SEN02",
+    "SEN14"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Denetim bilgileri",
+     "alanlar": [
+      "Tarih|tarih",
+      "Birim|birim",
+      "Denetleyen",
+      "Birimde görevli yetkili",
+      "Denetim türü|secim:Planlı (6 aylık);Plansız;Salgın / olay sonrası"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Hasta yerleşimi ve tarama",
+     "olcek": "uygun",
+     "maddeler": [
+      "Hastaların hepatit B, hepatit C ve HIV durumu dosyada kayıtlı",
+      "Kan yoluyla bulaşan hastalar için kurum politikasına uygun ayrı alan ya da cihaz kullanılıyor",
+      "Hepatit B aşı durumu hastalarda ve çalışanlarda kayıtlı",
+      "Yeni hasta kabulünde tarama sonuçları alınana kadar uygulanan önlem tanımlı"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Damar yolu ve işlem",
+     "olcek": "uygun",
+     "maddeler": [
+      "Kateter bağlantı ve çıkarmada steril teknik uygulanıyor",
+      "Fistül iğnelemeden önce cilt antisepsisi yapılıyor ve kuruması bekleniyor",
+      "Kateter pansumanları temiz, kuru ve tarihli",
+      "Her hastada eldiven her işlemde değiştiriliyor ve el hijyeni yapılıyor",
+      "İlaç ve heparin hazırlığı temiz, ayrı bir alanda yapılıyor"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Cihaz, su ve dezenfeksiyon",
+     "olcek": "uygun",
+     "maddeler": [
+      "Diyaliz cihazı yüzeyleri her seanstan sonra dezenfekte ediliyor",
+      "Cihaz iç dezenfeksiyonu üretici ve kurum talimatına göre kayıtlı",
+      "Diyaliz suyu kalite izlemi kurum planına göre yapılıyor ve kayıtlı",
+      "Su arıtma sistemi bakım ve dezenfeksiyon kayıtları güncel",
+      "Diyalizör yeniden kullanılıyorsa işlem talimatı ve kayıtları var"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Çevre ve atık",
+     "olcek": "uygun",
+     "maddeler": [
+      "Hasta koltukları ve yatakları her hastadan sonra temizleniyor",
+      "Ortak kullanılan malzeme (stetoskop, tansiyon aleti, tepsi) hastaya özel ya da dezenfekte ediliyor",
+      "Temiz ve kirli malzeme için ayrı alanlar kullanılıyor",
+      "Kesici-delici ve tıbbi atık kutuları doğru yerleşimde",
+      "Kan ve vücut sıvısı dökülmelerinde müdahale talimatı uygulanıyor"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Çalışan ve izlem",
+     "olcek": "uygun",
+     "maddeler": [
+      "Çalışanların hepatit B bağışıklık durumu kayıtlı",
+      "Kateter ilişkili kan dolaşımı enfeksiyonları ve pozitif kültürler kayıt altında",
+      "Seans çizelgesi ve hasta sayısı kayıtlı"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Sonuç",
+     "alanlar": [
+      "Genel değerlendirme ve öncelikli eksikler|uzun",
+      "Düzeltici eylem formu açıldı|onay"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Denetleyen",
+      "Birim sorumlusu"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.FR.45",
+   "ad": "Destek Hizmetleri Enfeksiyon Kontrol Denetim Formu",
+   "birim": [
+    "enfeksiyon",
+    "temizlik",
+    "mutfak",
+    "camasir",
+    "atik",
+    "teknik"
+   ],
+   "doldur": "6aylik",
+   "takip": "6aylik",
+   "oncelik": 1,
+   "sorumlu": "Enfeksiyon kontrol hemşiresi / hastane müdürü temsilcisi",
+   "amac": "Temizlik, havalandırma, su, mutfak, çamaşırhane ve atık yönetiminin enfeksiyon önleme yönünden altı ayda bir denetlenmesini sağlar.",
+   "dayanak": [
+    "SEN02",
+    "SEN14"
+   ],
+   "mevzuat": [
+    "Yataklı Tedavi Kurumları Enfeksiyon Kontrol Yönetmeliği (RG 18.12.2025/33111) md. 9/g"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Denetim bilgileri",
+     "alanlar": [
+      "Tarih|tarih",
+      "Denetlenen hizmet|coklu:Hastane temizliği;Havalandırma;Su sistemleri;Mutfak;Çamaşırhane;Atık yönetimi",
+      "Denetleyen",
+      "Birimde görevli yetkili",
+      "Denetim türü|secim:Planlı (6 aylık);Plansız;Salgın / olay sonrası"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Hastane temizliği",
+     "olcek": "uygun",
+     "maddeler": [
+      "Temizlik talimatları ve kullanılan dezenfektan listesi uygulama alanında asılı",
+      "Kullanılan dezenfektanlar kurum onaylı ve derişimi kayıtlı",
+      "Temizlik bezi ve paspas renk koduna ya da bölgeye göre ayrılmış",
+      "Temizlik malzemesi her kullanımdan sonra yıkanıp kurutuluyor",
+      "Temizlik görevlileri koruyucu donanımı kullanıyor"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Havalandırma ve su",
+     "olcek": "uygun",
+     "maddeler": [
+      "Havalandırma bakım ve filtre değişim kayıtları güncel",
+      "Özellikli alanların (ameliyathane, izolasyon odaları) hava yönü kontrol kayıtlı",
+      "Su depoları ve tesisat temizlik-bakım kayıtları güncel",
+      "Sıcak ve soğuk su izlem kayıtları kurum su güvenliği planına göre tutuluyor",
+      "Az kullanılan musluk ve duşlarda suyun akıtılması düzenli uygulanıyor"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Mutfak",
+     "olcek": "uygun",
+     "maddeler": [
+      "Mutfak çalışanlarının sağlık kontrolleri güncel",
+      "Hazırlama ve dağıtım alanları temiz ve ayrı",
+      "Gıda saklama sıcaklık kayıtları tutuluyor",
+      "Numune saklama kayıtları eksiksiz",
+      "Yemek taşıma arabaları temizlik kaydına sahip"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Çamaşırhane",
+     "olcek": "uygun",
+     "maddeler": [
+      "Kirli ve temiz çamaşır alanları ve yolları ayrılmış",
+      "Enfekte çamaşır için ayrı torba ve işlem uygulanıyor",
+      "Yıkama işlemi kurum talimatına uygun kayıt altında",
+      "Temiz çamaşır kapalı ve temiz araçla taşınıyor"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Atık yönetimi",
+     "olcek": "uygun",
+     "maddeler": [
+      "Tıbbi atıklar kaynağında doğru ayrıştırılıyor",
+      "Atık ara deposu kilitli, temiz ve kayıtlı",
+      "Atık taşıma arabaları ve güzergâhı kirli-temiz ayrımına uygun",
+      "Atık teslim ve takip kayıtları güncel"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Sonuç",
+     "alanlar": [
+      "Genel değerlendirme ve öncelikli eksikler|uzun",
+      "Düzeltici eylem formu açıldı|onay"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Denetleyen",
+      "Hizmet sorumlusu"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.FR.46",
+   "ad": "Denetim Bulgu ve İyileştirme Takip Formu",
+   "birim": [
+    "enfeksiyon",
+    "kalite"
+   ],
+   "doldur": "olay",
+   "takip": "6aylik",
+   "oncelik": 1,
+   "sorumlu": "Enfeksiyon kontrol hemşiresi",
+   "amac": "Birim denetimlerinde saptanan eksiklerin sorumlu ve süre ile izlenip kapatılmasını sağlar.",
+   "dayanak": [
+    "SEN14"
+   ],
+   "mevzuat": [
+    "Yataklı Tedavi Kurumları Enfeksiyon Kontrol Yönetmeliği (RG 18.12.2025/33111) md. 9/e, g, ğ"
+   ],
+   "yon": "yatay",
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Takip dönemi",
+     "alanlar": [
+      "Dönem|secim:Ocak-Haziran;Temmuz-Aralık",
+      "Yıl|sayi",
+      "Takibi yapan"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Bulgu ve eylem takibi",
+     "sutunlar": [
+      "Denetim tarihi|tarih",
+      "Birim",
+      "Form kodu",
+      "Bulgu",
+      "Risk|secim:Düşük;Orta;Yüksek",
+      "Düzeltici eylem",
+      "Sorumlu",
+      "Termin|tarih",
+      "Kapanış tarihi|tarih",
+      "Durum|secim:Açık;Kapandı;Süre uzatıldı"
+     ],
+     "satir": 14
+    },
+    {
+     "tip": "alan",
+     "baslik": "Dönem sonu",
+     "alanlar": [
+      "Toplam bulgu sayısı|sayi",
+      "Kapanan bulgu sayısı|sayi",
+      "Komite toplantısına sunuldu|onay",
+      "Tekrar eden bulgular ve sistem önerileri|uzun"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.FR.47",
+   "ad": "İnşaat-Tadilat Enfeksiyon Risk Değerlendirme (ICRA) Formu",
+   "birim": [
+    "teknik",
+    "enfeksiyon",
+    "@destek",
+    "yonetim"
+   ],
+   "doldur": "olay",
+   "takip": "yok",
+   "oncelik": 1,
+   "sorumlu": "Teknik servis sorumlusu / enfeksiyon kontrol hemşiresi",
+   "amac": "İnşaat ve tadilat işi başlamadan önce proje türü ile etkilenecek hasta grubuna göre önlem sınıfının belirlenmesini sağlar.",
+   "dayanak": [
+    "SEN02"
+   ],
+   "mevzuat": [
+    "Yataklı Tedavi Kurumları Enfeksiyon Kontrol Yönetmeliği (RG 18.12.2025/33111) md. 6/1-f"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Çalışma bilgileri",
+     "alanlar": [
+      "Başvuru tarihi|tarih",
+      "Çalışmanın yeri (birim / alan)",
+      "Çalışma türü (yıkım, tavan, tesisat, zemin vb.)",
+      "Tahmini başlangıç ve bitiş tarihleri",
+      "Yüklenici / çalışan ekip",
+      "Teknik servis sorumlusu",
+      "Etkilenen komşu birimler"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Risk belirleme",
+     "alanlar": [
+      "Proje türü|secim:A - Denetim, toz çıkarmayan işler;B - Küçük ölçekli, kısa süreli, az toz;C - Orta-fazla toz, tavan yüzeyi açma;D - Büyük yıkım ve yapım",
+      "Etkilenen alandaki hasta risk grubu|secim:Düşük;Orta;Yüksek;En yüksek",
+      "Bulunan önlem sınıfı (I-IV)|secim:I;II;III;IV",
+      "Komite görüşü alındı|secim:Gerekmedi;Alındı;Bekleniyor"
+     ]
+    },
+    {
+     "tip": "tablo",
+     "baslik": "Proje türleri",
+     "sutunlar": [
+      "Tür",
+      "Tanım"
+     ],
+     "satirlar": [
+      [
+       "A",
+       "Denetim ve toz çıkarmayan işler: tavan paneli kaldırarak bakış, zımparasız boya, duvar kâğıdı, elektrik tesisat kontrolü gibi."
+      ],
+      [
+       "B",
+       "Küçük ölçekli, kısa süreli, az toz çıkaran işler: kablo çekme için tavan paneli açma, küçük duvar kesme."
+      ],
+      [
+       "C",
+       "Orta ya da çok toz çıkaran, aynı vardiyada bitmeyen işler: duvar ve zemin kesme, tavan yüzeyi söküm, küçük odalarda kabin yapımı."
+      ],
+      [
+       "D",
+       "Büyük yıkım ve yapım: ağır yıkım, kalıcı alan değişikliği, çok vardiyaya yayılan işler."
+      ]
+     ]
+    },
+    {
+     "tip": "tablo",
+     "baslik": "Hasta risk grupları (örnekler, komite kararına göre uyarlanır)",
+     "sutunlar": [
+      "Grup",
+      "Örnek alanlar"
+     ],
+     "satirlar": [
+      [
+       "Düşük",
+       "İdari ofisler, arşiv, depolar"
+      ],
+      [
+       "Orta",
+       "Poliklinikler, fizik tedavi, radyoloji, endoskopi, eğitim alanları"
+      ],
+      [
+       "Yüksek",
+       "Acil servis, doğumhane, laboratuvarlar, yenidoğan, eczane, dahili ve cerrahi servisler"
+      ],
+      [
+       "En yüksek",
+       "Ameliyathane, yoğun bakımlar, onkoloji ve hematoloji, nakil birimi, izolasyon odaları, sterilizasyon, bağışıklığı baskılanmış hastaların bulunduğu alanlar"
+      ]
+     ]
+    },
+    {
+     "tip": "tablo",
+     "baslik": "Önlem sınıfı matrisi",
+     "sutunlar": [
+      "Hasta risk grubu",
+      "Tür A",
+      "Tür B",
+      "Tür C",
+      "Tür D"
+     ],
+     "satirlar": [
+      [
+       "Düşük",
+       "I",
+       "II",
+       "II",
+       "III veya IV"
+      ],
+      [
+       "Orta",
+       "I",
+       "II",
+       "III",
+       "IV"
+      ],
+      [
+       "Yüksek",
+       "I",
+       "II",
+       "III veya IV",
+       "IV"
+      ],
+      [
+       "En yüksek",
+       "II",
+       "III veya IV",
+       "III veya IV",
+       "IV"
+      ]
+     ]
+    },
+    {
+     "tip": "tablo",
+     "baslik": "Sınıfa göre temel önlemler",
+     "sutunlar": [
+      "Sınıf",
+      "Temel önlemler"
+     ],
+     "satirlar": [
+      [
+       "I",
+       "Toz kaldırmadan çalışma, iş bitince çevre temizliği, çıkarılan tavan panelinin hemen yerine konması."
+      ],
+      [
+       "II",
+       "Toz yayılmasını önleyici etkin önlem (nemlendirme), kullanılmayan kapıların kapatılması, havalandırma çıkışlarının kapatılması, yüzeylerin nemli silinmesi, kapalı kaplarla moloz taşıma, giriş ve çıkışta yapışkan paspas."
+      ],
+      [
+       "III",
+       "Çalışma alanının havalandırmasını ayır, tam bariyer (başlamadan önce) kur, HEPA filtreli negatif hava makinesi kullan, iş bitince tüm alanı temizleyip bariyeri kaldırmadan enfeksiyon kontrol onayı al."
+      ],
+      [
+       "IV",
+       "Sınıf III önlemlerine ek olarak: çalışanlar için giriş-çıkışta geçiş alanı (antre), çalışma sonrası koruyucu giysi değişimi, hasta alanında iş bitene dek sıkı kapalı güzergâh, süreç boyunca günlük enfeksiyon kontrol denetimi."
+      ]
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Planlanan önlemler",
+     "olcek": "evet",
+     "maddeler": [
+      "Toz bariyeri ya da kapalı bölme planlandı",
+      "Havalandırma kanalları korunacak",
+      "Giriş ve çıkışlara yapışkan paspas konulacak",
+      "Hasta, malzeme ve moloz için ayrı güzergâh belirlendi",
+      "Etkilenecek hastaların yer değişikliği ya da koruma planı yapıldı",
+      "Su sistemi ve su kaynaklı risk (örneğin Legionella) için kontrol planlandı",
+      "Çalışanlara ve yükleniciye enfeksiyon önlemleri anlatıldı",
+      "İş bitiminde temizlik ve enfeksiyon kontrol onayı planlandı"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Onay",
+     "alanlar": [
+      "Enfeksiyon kontrol hekiminin görüşü|uzun",
+      "Onay|secim:Uygun;Koşullu uygun;Uygun değil"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Enfeksiyon kontrol hekimi",
+      "Teknik servis sorumlusu",
+      "İşi yaptıran birim sorumlusu"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.FR.48",
+   "ad": "İnşaat ve Tadilat Haftalık Kontrol Çizelgesi",
+   "birim": [
+    "teknik",
+    "enfeksiyon",
+    "@destek"
+   ],
+   "doldur": "haftalik",
+   "takip": "aylik",
+   "oncelik": 1,
+   "sorumlu": "Teknik servis sorumlusu / enfeksiyon kontrol hemşiresi",
+   "amac": "Çalışma sürerken toz ve su kaynaklı risklerin haftalık kontrolünü ve kaydını sağlar.",
+   "dayanak": [
+    "SEN02"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Çalışma bilgileri",
+     "alanlar": [
+      "Çalışma yeri",
+      "Önlem sınıfı|secim:I;II;III;IV",
+      "ICRA form tarihi|tarih",
+      "Hafta başlangıç tarihi|tarih"
+     ]
+    },
+    {
+     "tip": "gunluk",
+     "baslik": "Haftalık kontroller",
+     "donem": "hafta",
+     "maddeler": [
+      "Toz bariyeri bütün ve kapalı",
+      "Giriş ve çıkış kapıları kapalı, yapışkan paspas yerinde",
+      "Hasta alanına toz geçişi yok",
+      "Negatif hava makinesi çalışıyor (gerekiyorsa)",
+      "Havalandırma kanalları ve çıkışları korunuyor",
+      "Moloz kapalı kaplarla ve ayrılmış güzergâhtan taşınıyor",
+      "Çalışma alanı çevresi ve koridorlar temiz",
+      "Çalışanlar çıkışta koruyucu giysi değiştiriyor",
+      "Çalışma alanındaki su sistemi ve kullanılmayan musluklar kontrol edildi",
+      "Hasta ve çalışanlarda şikâyet / enfeksiyon bildirimi yok"
+     ],
+     "alt": [
+      "Kontrol eden (paraf)",
+      "Teknik servis sorumlusu (paraf)"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.FR.49",
+   "ad": "Su Numune İzlem Formu",
+   "birim": [
+    "enfeksiyon",
+    "teknik",
+    "diyaliz",
+    "amel",
+    "ybu",
+    "mutfak"
+   ],
+   "doldur": "aylik",
+   "takip": "3aylik",
+   "oncelik": 1,
+   "sorumlu": "Enfeksiyon kontrol hemşiresi / teknik servis",
+   "amac": "Hastane su sistemlerinden alınan numunelerin sonuçlarının ve alınan önlemlerin izlenmesini sağlar.",
+   "dayanak": [
+    "SEN02"
+   ],
+   "mevzuat": [
+    "Yataklı Tedavi Kurumları Enfeksiyon Kontrol Yönetmeliği (RG 18.12.2025/33111) md. 6/1-ö, p"
+   ],
+   "yon": "yatay",
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "İzlem bilgileri",
+     "alanlar": [
+      "Dönem",
+      "Hazırlayan",
+      "Kullanılan su güvenliği planı ve sürümü"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Numune izlemi",
+     "sutunlar": [
+      "Tarih|tarih",
+      "Numune noktası",
+      "Numune türü|secim:İçme-kullanma suyu;Sıcak su (Legionella);Diyaliz suyu;El yıkama / cerrahi;Diğer",
+      "Laboratuvar",
+      "Sonuç",
+      "Karar sınırı (komite / plan)",
+      "Uygun mu|secim:Evet;Hayır",
+      "Yapılan eylem",
+      "Tekrar numune tarihi|tarih"
+     ],
+     "satir": 14
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Su sistemi izlem kontrolleri",
+     "olcek": "uygun",
+     "maddeler": [
+      "Su depoları temizlik ve bakım kayıtları güncel",
+      "Numune alma noktaları komite tarafından belirlenmiş",
+      "Sıcak su sistemi sıcaklık izlemi kayıtlı",
+      "Diyaliz suyu kalite izlemi kurum planına göre yapılıyor",
+      "Uygun olmayan sonuçlarda tekrar ve düzeltici eylem kayıtlı",
+      "Az kullanılan çıkış noktalarında suyun akıtılması uygulanıyor"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Değerlendirme",
+     "alanlar": [
+      "Uygun olmayan sonuç sayısı|sayi",
+      "Komiteye bildirildi|onay",
+      "Notlar|uzun"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.FR.50",
+   "ad": "Hava ve Havalandırma İzlem Formu",
+   "birim": [
+    "enfeksiyon",
+    "teknik",
+    "amel",
+    "ybu",
+    "@destek"
+   ],
+   "doldur": "aylik",
+   "takip": "3aylik",
+   "oncelik": 1,
+   "sorumlu": "Teknik servis sorumlusu / enfeksiyon kontrol hemşiresi",
+   "amac": "Özellikli alanlarda havalandırma düzeninin ve hava izleminin kayıt altına alınmasını sağlar.",
+   "dayanak": [
+    "SEN02"
+   ],
+   "mevzuat": [
+    "Yataklı Tedavi Kurumları Enfeksiyon Kontrol Yönetmeliği (RG 18.12.2025/33111) md. 6/1-p"
+   ],
+   "yon": "yatay",
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "İzlem bilgileri",
+     "alanlar": [
+      "Dönem",
+      "Hazırlayan",
+      "Kullanılan havalandırma planı"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Hava ve havalandırma izlemi",
+     "sutunlar": [
+      "Tarih|tarih",
+      "Alan (oda / birim)",
+      "Parametre|secim:Basınç yönü;Filtre kontrolü;Hava numunesi;Yüzey örneği;Sıcaklık-nem",
+      "Ölçüm / sonuç",
+      "Beklenen (plan)",
+      "Uygun mu|secim:Evet;Hayır",
+      "Yapılan eylem",
+      "Kontrol eden"
+     ],
+     "satir": 14
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Havalandırma kontrolleri",
+     "olcek": "uygun",
+     "maddeler": [
+      "Ameliyat odaları ile komşu alanlar arasındaki hava yönü kayıtlı ve uygun",
+      "İzolasyon odalarının basınç göstergesi çalışıyor ve kontrol ediliyor",
+      "Filtre değişim ve bakım kayıtları güncel",
+      "Hava çıkış ve giriş ızgaraları temiz",
+      "Özellikli alanların kapıları kapalı tutuluyor",
+      "İnşaat ve tadilat sırasında etkilenen alanlarda hava izlemi yapılıyor"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Değerlendirme",
+     "alanlar": [
+      "Uygun olmayan sonuç sayısı|sayi",
+      "Komiteye bildirildi|onay",
+      "Notlar|uzun"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.FR.51",
+   "ad": "Kan Kültürü ve Numune Alma Uygunluk Gözlem Formu",
+   "birim": [
+    "@hasta",
+    "mikro",
+    "enfeksiyon"
+   ],
+   "doldur": "aylik",
+   "takip": "3aylik",
+   "oncelik": 2,
+   "sorumlu": "Enfeksiyon kontrol hemşiresi / mikrobiyoloji temsilcisi",
+   "amac": "Kültür örneği alırken aseptik tekniğe ve etiketlemeye uyumun gözlemle ölçülmesini sağlar.",
+   "dayanak": [
+    "SEN02",
+    "SEN03"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Gözlem bilgileri",
+     "alanlar": [
+      "Tarih|tarih",
+      "Birim|birim",
+      "Gözlemci",
+      "Gözlenen kişinin görevi|secim:Hekim;Hemşire;Laboratuvar personeli;Diğer",
+      "Örnek türü|secim:Kan kültürü;İdrar;Solunum;Yara;Diğer"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Hazırlık",
+     "olcek": "uygun",
+     "maddeler": [
+      "Hasta kimliği ve istem doğrulandı",
+      "Malzeme eksiksiz hazırlandı ve son kullanma tarihleri kontrol edildi",
+      "İşlem öncesi el hijyeni yapıldı",
+      "Mümkünse antibiyotik başlanmadan örnek alındı"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Alma tekniği",
+     "olcek": "uygun",
+     "maddeler": [
+      "Cilt antiseptiği uygulandı ve kuruması beklendi",
+      "Antiseptik uygulanan bölgeye yeniden dokunulmadı",
+      "Kan kültüründe iki ayrı bölgeden örnek alındı",
+      "Şişelerin kapakları antiseptikle silinip kurumaya bırakıldı",
+      "Kateterli hastada idrar örneği kateterin örnek alma portundan alındı",
+      "Örnek hacmi üretici talimatına uygun"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Etiketleme ve taşıma",
+     "olcek": "uygun",
+     "maddeler": [
+      "Etiket örnek alınırken hasta başında yapıştırıldı",
+      "Etikette ad, protokol no, tarih, saat ve alım yeri var",
+      "Örnek laboratuvara uygun koşullarda ve gecikmeden iletildi",
+      "İstem formunda ön tanı ve antibiyotik kullanım bilgisi yazılı"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Sonuç",
+     "alanlar": [
+      "Geri bildirim|uzun"
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Kontaminasyon izlemi",
+     "paragraf": [
+      "Üç ayda bir kan kültürü kontaminasyon oranı hesaplanır: kontamine kan kültürü sayısı / alınan toplam kan kültürü sayısı x 100. Hedef değer komite kararı ile belirlenir: ……"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.FR.52",
+   "ad": "Enfeksiyon Kontrol Gösterge İzlem ve İyileştirme Formu",
+   "birim": [
+    "enfeksiyon",
+    "kalite",
+    "@yatak"
+   ],
+   "doldur": "3aylik",
+   "takip": "3aylik",
+   "oncelik": 1,
+   "sorumlu": "Enfeksiyon kontrol hekimi / hemşiresi ve birim sorumlusu",
+   "amac": "Enfeksiyonların önlenmesine ilişkin göstergelerin dönemsel analiz edilip iyileştirme faaliyetine bağlanmasını sağlar.",
+   "dayanak": [
+    "SEN14",
+    "SEN05",
+    "SEN03"
+   ],
+   "yon": "yatay",
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Dönem bilgileri",
+     "alanlar": [
+      "Birim|birim",
+      "Dönem|secim:Ocak-Mart;Nisan-Haziran;Temmuz-Eylül;Ekim-Aralık",
+      "Yıl|sayi",
+      "Hazırlayan"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Gösterge analizi",
+     "sutunlar": [
+      "Gösterge",
+      "Dönem değeri|sayi",
+      "Hedef|sayi",
+      "Önceki dönem|sayi",
+      "Sapma nedeni",
+      "İyileştirme faaliyeti",
+      "Sorumlu",
+      "Termin|tarih"
+     ],
+     "satirlar": [
+      "El hijyeni uyum oranı (%)",
+      "VİP hızı (‰)",
+      "SKİ-KDE hızı (‰)",
+      "Kİ-ÜSE hızı (‰)",
+      "Seçilen ameliyatta CAE oranı (%)",
+      "Kontrol demeti uyum oranı (%)",
+      "Cerrahi profilaksi uygunluk oranı (%)",
+      "Kan kültürü kontaminasyon oranı (%)",
+      "İzolasyon uyum oranı (%)"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Önceki dönem faaliyetleri",
+     "alanlar": [
+      "Geçen dönemde planlanan faaliyetler yapıldı mı|secim:Evet;Kısmen;Hayır",
+      "Etkisi|uzun",
+      "Komite toplantısında görüşüldü|onay"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.FR.53",
+   "ad": "Kişisel Koruyucu Donanım Giyme-Çıkarma Gözlem Formu",
+   "birim": [
+    "@hasta",
+    "enfeksiyon"
+   ],
+   "doldur": "aylik",
+   "takip": "3aylik",
+   "oncelik": 2,
+   "sorumlu": "Enfeksiyon kontrol hemşiresi (gözlemci)",
+   "amac": "Koruyucu donanımın doğru sırayla giyilip çıkarıldığının gözlemle doğrulanmasını sağlar.",
+   "dayanak": [
+    "SEN12",
+    "SEN11"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Gözlem bilgileri",
+     "alanlar": [
+      "Tarih|tarih",
+      "Birim|birim",
+      "Gözlemci",
+      "Gözlenen kişinin görevi|secim:Hekim;Hemşire;Temizlik görevlisi;Diğer",
+      "İzolasyon türü|secim:Temas;Damlacık;Solunum;Standart önlem"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Giyme",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Giymeden önce el hijyeni yapıldı",
+      "Önlük tam kapatıldı ve bağları bağlandı",
+      "Maske burun ve çeneyi kapatacak şekilde takıldı",
+      "Solunum maskesinde oturma kontrolü yapıldı",
+      "Gözlük ya da siperlik takıldı (gerektiğinde)",
+      "Eldiven önlük kolluğunu örtecek şekilde en son giyildi"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Çıkarma",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Eldiven ilk önce, dışına dokunulmadan çıkarıldı",
+      "Eldiven çıkarıldıktan sonra el hijyeni yapıldı",
+      "Gözlük ya da siperlik sapından tutularak çıkarıldı",
+      "Önlük içi dışa gelecek şekilde çıkarıldı",
+      "Maske ön yüzüne dokunmadan çıkarıldı",
+      "Donanım doğru atık kutusuna atıldı",
+      "Çıkarma sonunda el hijyeni yapıldı"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Sonuç",
+     "alanlar": [
+      "Gözlemde saptanan hata ve verilen geri bildirim|uzun"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.TL.20",
+   "ad": "İzolasyon Önlemleri Talimatı",
+   "birim": [
+    "@hasta",
+    "@yatak",
+    "ybu",
+    "yybu"
+   ],
+   "doldur": "islem",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Hemşire / birim sorumlu hemşiresi",
+   "amac": "Standart ve bulaş yoluna göre ek izolasyon önlemlerinin hastaya özgü doğru uygulanmasını sağlar.",
+   "dayanak": [
+    "SEN11",
+    "SEN12"
+   ],
+   "bolumler": [
+    {
+     "tip": "metin",
+     "baslik": "Amaç",
+     "paragraf": [
+      "Bu talimat, enfekte ya da kolonize hastalarda uygulanacak standart önlemleri ve temas, damlacık ve solunum izolasyonu adımlarını tanımlar."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Kapsam",
+     "paragraf": [
+      "Hasta bakımında görev alan tüm sağlık çalışanları, temizlik ve taşıma görevlileri; hastalar ve ziyaretçiler."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Tanımlar ve kısaltmalar",
+     "maddeler": [
+      "Standart önlemler: Tanısı ne olursa olsun her hastada uygulanan önlemler.",
+      "Temas izolasyonu: Doğrudan ya da çevre yoluyla bulaşan etkenler için; figürü kırmızı yıldız.",
+      "Damlacık izolasyonu: İri solunum damlacıkları ile bulaşan etkenler için; figürü mavi çiçek.",
+      "Solunum izolasyonu: Havada asılı kalabilen küçük parçacıklarla bulaşan etkenler için; figürü sarı yaprak.",
+      "Koruyucu izolasyon: Bağışıklığı ileri derecede baskılanmış hastayı (örneğin ağır nötropeni) çevreden ve çalışandan gelecek mikroorganizmalardan korumak için; ayrı figürü yoktur, kuralları komite belirler."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Sorumlular",
+     "maddeler": [
+      "Hekim: İzolasyon gereksinimini belirler, istemi hasta dosyasına yazar.",
+      "Birim hemşiresi: Önlemleri uygular, figürü asar, hasta ve yakınlarını bilgilendirir.",
+      "Enfeksiyon kontrol hemşiresi: Uygulamaları izler, sorulara yanıt verir, listeyi günceller.",
+      "Temizlik görevlisi: İzolasyon odasının temizliğini bu talimata ve temizlik talimatına göre yapar.",
+      "Tüm çalışanlar: Figürü görünce önlemleri uygular."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Faaliyet akışı",
+     "maddeler": [
+      "Her hastada standart önlemleri uygula: el hijyeni, gereken kişisel koruyucu donanım, solunum hijyeni ve öksürük adabı, güvenli enjeksiyon, kesici-delici atığın güvenli atımı, çevre ve alet temizliği.",
+      "Kesin ya da olası tanıda izolasyon gereksinimi varsa hekim ya da enfeksiyon kontrol hemşiresi ile hemen kararlaştır; laboratuvar sonucu beklenmeden belirti ve tabloya göre önlem başlat.",
+      "Temas izolasyonu (kırmızı yıldız): Hastayı tek odaya al, tek oda yoksa aynı etkenli hastalarla birlikte yerleştir (kohort). Odaya girmeden önce önlük ve eldiven giy, çıkışta odada çıkar, el hijyeni yap. Tansiyon aleti, steteskop ve termometre gibi araçları hastaya özel tut; ortak kullanılacaksa her hastadan sonra dezenfekte et. Sık dokunulan yüzeyleri günlük ve gerektiğinde temizle-dezenfekte et.",
+      "Clostridioides difficile ve norovirüs ishalinde el antiseptiği yeterli değildir: eldiveni çıkarınca elini su ve sabunla yıka; oda ve tuvalet komitenin belirlediği klorlu (sporlara etkili) ürünle dezenfekte edilir.",
+      "Damlacık izolasyonu (mavi çiçek): Hastayı tek odaya ya da kohorta al. Hastaya yaklaşırken cerrahi maske tak; maskeyi oda çıkışında en son çıkar, at ve el hijyeni yap. Hasta zorunlu olmadıkça odadan çıkmaz; çıkarsa cerrahi maske takar. Yatağı ve ziyaretçileri hastadan en az bir metre uzakta tut.",
+      "Solunum izolasyonu (sarı yaprak): Hastayı odası negatif basınçlı tek odaya al, kapıyı kapalı tut. Negatif basınçlı oda yoksa durumu enfeksiyon kontrol hekimine bildir ve komite kararına göre tek odada kapalı kapı ile bakım ver. Odaya girmeden önce solunum maskesi (filtreli, FFP2/N95 düzeyi) tak, uygun oturup oturmadığını kontrol et; maskeyi odadan çıktıktan ve kapıyı kapattıktan sonra çıkar. Hasta transferinde hastaya cerrahi maske tak.",
+      "Koruyucu izolasyonda hastayı tek odaya al; odaya enfeksiyon belirtisi olan çalışan ve ziyaretçi alma, girmeden önce el hijyeni yap ve maske tak, odayı sıradaki ilk oda olarak temizlet. Öteki kurallar: ……",
+      "Figürü oda kapısına ve gerektiğinde yatak başına as. Figürle birlikte önlemin adını ve uygulama şeklini yazan kartı kullan. Hasta ve yakınlarına nedenini ve kurallarını anlat, EN.FR.33 ile kayıt al.",
+      "Hastayı EN.LS.21 listesine yaz. Transferde (tetkik, ameliyat, başka birim) alan birimi önceden ara, EN.FR.34'ü doldur; önlemleri yol boyunca sürdür.",
+      "İzolasyonu sonlandırmaya hekim ya da enfeksiyon kontrol hekimi karar verir. Sonlanınca figürü kaldır, listeye bitiş tarihini yaz, odanın son temizliğini yaptır.",
+      "Enfeksiyon kontrol ekibi uygulamayı EN.FR.32 ile düzenli denetler; eksikler birim sorumlusu ile paylaşılır."
+     ],
+     "sirali": true
+    },
+    {
+     "tip": "tablo",
+     "baslik": "Sık görülen etkenler için örnekler (kesin liste komite kararıdır)",
+     "sutunlar": [
+      "İzolasyon türü",
+      "Örnek etken / hastalık"
+     ],
+     "satirlar": [
+      [
+       "Temas (kırmızı yıldız)",
+       "MRSA, VRE, karbapeneme dirençli Gram negatif bakteriler, C. difficile, norovirüs ve rotavirüs ishali, uyuz"
+      ],
+      [
+       "Damlacık (mavi çiçek)",
+       "Grip (influenza), meningokok enfeksiyonu (etkin tedavinin ilk 24 saati), boğmaca, kabakulak"
+      ],
+      [
+       "Solunum (sarı yaprak)",
+       "Akciğer ve gırtlak tüberkülozu, kızamık; suçiçeği ve yaygın zona (bu ikisinde ek olarak temas önlemi)"
+      ]
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "İlgili dokümanlar",
+     "maddeler": [
+      "EN.LS.21 İzolasyonlu Hasta Listesi",
+      "EN.FR.32 İzolasyon Önlemleri Uyum Denetim Formu",
+      "EN.TL.21 Kişisel Koruyucu Donanım Giyme-Çıkarma Talimatı",
+      "EN.FR.33 İzolasyon Bilgilendirme Formu",
+      "EN.FR.34 İzolasyonlu Hasta Transfer Bildirim Formu"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.TL.21",
+   "ad": "Kişisel Koruyucu Donanım Giyme-Çıkarma Talimatı",
+   "birim": [
+    "*"
+   ],
+   "doldur": "islem",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Sağlık çalışanı / birim sorumlusu",
+   "amac": "Kişisel koruyucu donanımın doğru sırayla giyilip çıkarılarak çalışanın ve hastanın bulaştan korunmasını sağlar.",
+   "dayanak": [
+    "SEN12",
+    "SEN11"
+   ],
+   "bolumler": [
+    {
+     "tip": "metin",
+     "baslik": "Amaç",
+     "paragraf": [
+      "Bu talimat, önlük, maske, gözlük/siperlik ve eldivenin giyilme ve çıkarılma sırasını tanımlar."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Kapsam",
+     "paragraf": [
+      "Hasta bakımı, temizlik, örnek taşıma ve atık işlerinde kişisel koruyucu donanım kullanan tüm çalışanlar."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Tanımlar ve kısaltmalar",
+     "maddeler": [
+      "KKD: Kişisel koruyucu donanım.",
+      "Kirli bölge: Donanımın dış yüzeyi ve hastaya yakın alan.",
+      "Temiz bölge: Donanım çıkarıldıktan sonra el hijyeni yapılan alan."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Sorumlular",
+     "maddeler": [
+      "Çalışan: Gereken donanımı doğru sırayla giyer, çıkarır ve atar.",
+      "Birim sorumlusu: Donanımın yeterli ve ulaşılabilir olmasını sağlar, gözlem yapar.",
+      "Enfeksiyon kontrol hemşiresi: Eğitim verir, uygulamayı EN.FR.53 ile gözler."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Faaliyet akışı",
+     "maddeler": [
+      "Önce hastanın izolasyon türüne ve yapılacak işleme göre hangi donanımın gerektiğini belirle; gerekli donanımı oda dışında hazırla.",
+      "Giyme sırası: Önce el hijyeni yap. Önlüğü giy ve arkadan bağla. Maskeyi burun ve çeneyi kapatacak şekilde tak, burun telini şekillendir; solunum maskesinde oturma kontrolü yap. Gözlük ya da siperliği tak. En son eldiveni giy; eldiven önlüğün kolluğunu örtmelidir.",
+      "Odaya gir; çalışırken yüzüne, maskene ve gözlüğüne dokunma, temiz yüzeylere kirli eldivenle dokunma.",
+      "Çıkarma sırası, odanın çıkışında ya da kapının hemen yanındaki alanda: Önce eldiveni, dış yüzeyine çıplak elle dokunmadan çıkar ve atığa at. El hijyeni yap. Gözlük ya da siperliği sapından tutarak çıkar. Önlüğü içi dışa gelecek şekilde, boyun ve bel bağlarından çözerek vücuttan uzaklaştırıp çıkar ve atığa at.",
+      "Maskeyi son olarak, ön yüzüne dokunmadan bağlarından ya da lastiğinden tutarak çıkar; solunum izolasyonunda bu işlemi kapı dışında yap.",
+      "Son olarak el hijyeni yap.",
+      "Kullanılmış donanım ve sarf malzemesi tıbbi atık kurallarına göre atılır; yeniden kullanılabilir gözlük ve siperlik her kullanımdan sonra temizlenip dezenfekte edilir.",
+      "Donanım yırtılır, ıslanır ya da kirlenirse işlem durdurulur, donanım değiştirilir ve el hijyeni yapılır."
+     ],
+     "sirali": true
+    },
+    {
+     "tip": "metin",
+     "baslik": "İlgili dokümanlar",
+     "maddeler": [
+      "EN.TL.20 İzolasyon Önlemleri Talimatı",
+      "EN.FR.53 KKD Giyme-Çıkarma Gözlem Formu"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.TL.22",
+   "ad": "İnşaat ve Tadilat Sırasında Enfeksiyon Kontrol Talimatı",
+   "birim": [
+    "teknik",
+    "enfeksiyon",
+    "@destek"
+   ],
+   "doldur": "islem",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Teknik servis sorumlusu / enfeksiyon kontrol hemşiresi",
+   "amac": "İnşaat, onarım ve tadilat çalışmalarında toz ve su kaynaklı enfeksiyon riskinin önceden belirlenip kontrol altında tutulmasını sağlar.",
+   "dayanak": [
+    "SEN02"
+   ],
+   "mevzuat": [
+    "Yataklı Tedavi Kurumları Enfeksiyon Kontrol Yönetmeliği (RG 18.12.2025/33111) md. 6/1-f"
+   ],
+   "bolumler": [
+    {
+     "tip": "metin",
+     "baslik": "Amaç",
+     "paragraf": [
+      "Bu talimat, hastane içinde ya da bitişiğinde yapılacak inşaat, tadilat ve onarım işlerinde enfeksiyon risk değerlendirmesinin ve koruyucu önlemlerin işleyişini tanımlar."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Kapsam",
+     "paragraf": [
+      "Hastane binalarında hasta, ziyaretçi ya da çalışanları etkileyebilecek tüm yapım, yıkım, onarım ve tesisat çalışmaları."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Tanımlar ve kısaltmalar",
+     "maddeler": [
+      "ICRA: İnşaat-tadilat enfeksiyon risk değerlendirmesi.",
+      "Proje türü: İşin toz ve gürültü yaratma düzeyi (A, B, C, D).",
+      "Hasta risk grubu: Etkilenecek alandaki hastaların enfeksiyona yatkınlık düzeyi.",
+      "Önlem sınıfı: Proje türü ile risk grubunun kesişiminden bulunan uygulama düzeyi (I-IV)."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Sorumlular",
+     "maddeler": [
+      "Teknik servis / işi yaptıran birim: Çalışma başlamadan önce EN.FR.47 formunun doldurulmasını sağlar.",
+      "Enfeksiyon kontrol ekibi: Risk değerlendirmesini yapar, önlemleri belirler, komiteye bilgi verir.",
+      "Yüklenici / çalışan firma: Önlemlere uyar, çalışanlarını bilgilendirir.",
+      "Enfeksiyon kontrol komitesi: İstendiğinde plan hakkında görüş bildirir.",
+      "Birim sorumlusu: Hasta güvenliği için önlemlerin sürdüğünü izler."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Faaliyet akışı",
+     "maddeler": [
+      "İş planlanır planlanmaz teknik servis, çalışma yerini ve süresini enfeksiyon kontrol hemşiresine bildirir.",
+      "Enfeksiyon kontrol ekibi EN.FR.47 ile proje türünü ve etkilenecek alandaki hasta risk grubunu belirler; matristen önlem sınıfını bulur.",
+      "Önlem sınıfı yüksek olan işlerde enfeksiyon kontrol komitesinin görüşü alınır; çalışma, hasta yerleşimi ve yol güzergâhı planlanır.",
+      "İş başlamadan önce: toz bariyeri ya da kapalı bölme kurulur, havalandırma kanalları korunur, yapışkan paspas yerleştirilir, hasta yolundan ayrı malzeme-atık güzergâhı belirlenir.",
+      "Çalışma sırasında EN.FR.48 ile her gün bariyer bütünlüğü, toz, yol temizliği, havalandırma ve su sisteminin durumu kontrol edilir.",
+      "Moloz kapalı kaplarda taşınır; mümkün olduğunca nemlendirme ile toz kaldırmadan çalışılır; çalışanlar çıkışta kıyafetlerini silkeler ya da koruyucu giysi değiştirir.",
+      "Bulgu ya da hasta sorunu olursa iş durdurulur; enfeksiyon kontrol hekimi bilgilendirilir.",
+      "İş bitince alan temizlenir; hava ve su sistemleri kontrol edilir; alan enfeksiyon kontrol onayı alınmadan hasta bakımına açılmaz.",
+      "Hasta enfeksiyonu (özellikle küf, Aspergillus, Legionella şüphesi) gelişirse olay salgın prosedürü ile incelenir."
+     ],
+     "sirali": true
+    },
+    {
+     "tip": "metin",
+     "baslik": "İlgili dokümanlar",
+     "maddeler": [
+      "EN.FR.47 ICRA Formu",
+      "EN.FR.48 İnşaat Haftalık Kontrol Çizelgesi",
+      "EN.FR.49 Su Numune İzlem Formu",
+      "EN.FR.50 Hava ve Havalandırma İzlem Formu"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.TL.23",
+   "ad": "Kan Kültürü ve Numune Alma Talimatı",
+   "birim": [
+    "@hasta",
+    "mikro"
+   ],
+   "doldur": "islem",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Numune alan hemşire / hekim",
+   "amac": "Kültür ve diğer mikrobiyolojik örneklerin kontaminasyonsuz alınmasını ve doğru taşınmasını sağlar.",
+   "dayanak": [
+    "SEN02",
+    "SEN03"
+   ],
+   "bolumler": [
+    {
+     "tip": "metin",
+     "baslik": "Amaç",
+     "paragraf": [
+      "Bu talimat, kan kültürü ile idrar, solunum ve yara örneklerinin alınması ve laboratuvara iletilmesinde uyulacak temel kuralları tanımlar."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Kapsam",
+     "paragraf": [
+      "Hastanede kültür örneği alan tüm hekim ve hemşireler."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Tanımlar ve kısaltmalar",
+     "maddeler": [
+      "Kontaminasyon: Örneğe cilt florası ya da çevre mikroorganizmasının bulaşması.",
+      "Set: Aynı anda alınan aerop ve anaerop şişe çifti."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Sorumlular",
+     "maddeler": [
+      "Örneği alan sağlık çalışanı: Örneği doğru zamanda, doğru teknikle alır ve etiketler.",
+      "Mikrobiyoloji laboratuvarı: Alım ve taşıma koşullarını belirler, uygunsuz örneği reddeder, geri bildirim verir.",
+      "Enfeksiyon kontrol hemşiresi: Kontaminasyon oranını izler, eğitim verir, EN.FR.51 ile gözlem yapar."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Faaliyet akışı",
+     "maddeler": [
+      "Örnek alınmadan önce, mümkün olduğu sürece antibiyotik başlanmadan alınmasını sağla. Hastanın istemini ve kimlik bilgilerini doğrula.",
+      "Gerekli malzemeyi eksiksiz hazırla: uygun kültür şişesi veya kabı, cilt antiseptiği, steril eldiven, enjektör, etiket. Şişenin son kullanma tarihini kontrol et.",
+      "El hijyeni yap. Kan kültüründe damar bölgesini klorheksidin ya da kurum antiseptiği ile temizle ve antiseptiğin kendi kuruma süresini bekle; kuruyan bölgeye yeniden dokunma.",
+      "Kan kültürünü iki ayrı damar bölgesinden, en az iki set olacak şekilde al; kateter ilişkili enfeksiyon şüphesinde kateterden alınan örneği hekim istemine göre ek olarak gönder.",
+      "Şişenin lastik kapağını antiseptikle silip kurumasını bekle; kanı üretici talimatındaki hacme göre şişeye aktar; şişeyi çalkalamadan birkaç kez yavaşça alt üst et.",
+      "İdrar kültüründe: Kateterli hastada örneği kateterin örnek alma portundan aseptik teknikle al, torbadan alma. Kateterli olmayan hastada orta akım idrarı için hastaya genital temizlik ve alma yöntemini anlat.",
+      "Solunum örneğinde (balgam, trakeal aspirat) örneği salya değil alt solunum yolu salgısı olacak şekilde, steril kaba al. Yara örneğinde yüzeyi temizledikten sonra sürüntüyü yara tabanından al.",
+      "Kabı ve şişeyi hastanın adı, protokol numarası, alım yeri, tarih ve saatle etiketle; etiket hastanın başında ve örneğin alındığı anda yapıştırılır.",
+      "Örneği laboratuvarın bildirdiği koşullarda, mümkün olan en kısa sürede ulaştır; kan kültürü şişesi en geç iki saat içinde laboratuvarda olmalıdır. Şişe bekleyecekse oda sıcaklığında, buzdolabına koymadan tut.",
+      "Laboratuvar uygunsuz, etiketsiz veya kontamine örnekleri bildirir; enfeksiyon kontrol hemşiresi kontaminasyon verisini üç ayda bir birimlere bildirir."
+     ],
+     "sirali": true
+    },
+    {
+     "tip": "metin",
+     "baslik": "İlgili dokümanlar",
+     "maddeler": [
+      "EN.FR.51 Kan Kültürü ve Numune Alma Gözlem Formu",
+      "Mikrobiyoloji laboratuvarı numune kabul ve ret ölçütleri"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.TL.24",
+   "ad": "Ventilatör İlişkili Pnömoni Önleme Demeti Talimatı",
+   "birim": [
+    "ybu",
+    "yybu",
+    "dahiliye",
+    "cerrahi",
+    "acil"
+   ],
+   "doldur": "vardiya",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Yoğun bakım hemşiresi / sorumlu hekim",
+   "amac": "Mekanik ventilasyondaki hastada ventilatör ilişkili pnömoninin demet önlemleriyle kesintisiz önlenmesini sağlar.",
+   "dayanak": [
+    "SEN04",
+    "SEN05"
+   ],
+   "bolumler": [
+    {
+     "tip": "metin",
+     "baslik": "Amaç",
+     "paragraf": [
+      "Bu talimat, mekanik ventilatöre bağlı hastaların bakımında her gün, her vardiya uygulanacak önlemleri tanımlar."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Kapsam",
+     "paragraf": [
+      "Entübe ya da trakeostomili ve ventilatöre bağlı tüm hastalar ve onlara bakım veren sağlık çalışanları."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Tanımlar ve kısaltmalar",
+     "maddeler": [
+      "VİP: Ventilatör ilişkili pnömoni.",
+      "Demet: Birlikte uygulandığında etkisi artan kanıta dayalı önlemler listesi.",
+      "Kaf: Endotrakeal tüpün balonu."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Sorumlular",
+     "maddeler": [
+      "Hekim: Ventilasyon ve sedasyon gereksinimini her gün değerlendirir.",
+      "Yoğun bakım hemşiresi: Demet önlemlerini uygular ve EN.FR.26'ya kaydeder.",
+      "Enfeksiyon kontrol hemşiresi: Uyumu izler, hız ve uyum verisini birime bildirir.",
+      "Solunum terapisti / ilgili çalışan: Devre ve aspirasyon işlemlerinde asepsiye uyar."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Faaliyet akışı",
+     "maddeler": [
+      "Bu talimattaki maddeler genel kabul gören demet öğeleridir; kurumda geçerli Bakanlık önlem paketine göre komite onayıyla uyarlanır.",
+      "Her aspirasyon, devre ve ağız bakımı işleminden önce ve sonra el hijyeni yap; gerekli donanımı kullan.",
+      "Hastanın yatak başı yüksekliğini tıbbi bir engel yoksa 30-45 derece olarak tut; vardiya başında kontrol et.",
+      "Her gün hekimle birlikte sedasyonun azaltılabilirliğini ve ekstübasyona hazır olma durumunu değerlendir; sonucu kayda yaz.",
+      "Ağız bakımını kurumun belirlediği ürün ve sıklıkta yap; diş fırçalama ve ağız mukozası değerlendirmesini kayda geçir.",
+      "Kaf basıncını düzenli aralıklarla ölçüp 20-30 cmH2O aralığında tut; her vardiyada kayda yaz.",
+      "Yenidoğan yoğun bakımda yatak başı açısı, kaf (kafsız tüp) ve ağız bakımı ölçütlerini yenidoğana özgü önlem paketinden al; erişkin değerlerini doğrudan uygulama.",
+      "Subglottik aspirasyon özelliği olan tüp varsa kullanımını kurum talimatına göre sürdür; aspirasyonu steril ve gerektiğinde yap.",
+      "Ventilatör devresini görünür kirlenme ya da bozulma olmadıkça rutin olarak değiştirme; devredeki yoğuşma suyunu hastaya doğru akıtmadan, eldivenle ve aseptik biçimde boşalt.",
+      "Nemlendirici ve nebülizatör sıvısı için steril sıvı kullan; aletleri üretici ve kurum talimatına göre temizle ve dezenfekte et.",
+      "Her vardiyada ventilatör gerekliliğini sorgula; gerek kalmayan hastada ekstübasyon için hekimi bilgilendir.",
+      "Uygulananları EN.FR.26'ya kaydet; tam uyum olmayan maddeleri aynı gün sorumlu hemşire ile gider."
+     ],
+     "sirali": true
+    },
+    {
+     "tip": "metin",
+     "baslik": "İlgili dokümanlar",
+     "maddeler": [
+      "EN.FR.26 VİP Demeti Günlük İzlem Formu",
+      "EN.FR.21 Günlük Hasta ve Araç Günü Sayım Çizelgesi",
+      "EN.FR.30 Demet Uyum Üç Aylık Özet Formu"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.TL.25",
+   "ad": "Santral Kateter İlişkili Kan Dolaşımı Enfeksiyonu Önleme Demeti Talimatı",
+   "birim": [
+    "ybu",
+    "yybu",
+    "dahiliye",
+    "cerrahi",
+    "diyaliz",
+    "acil",
+    "kemo"
+   ],
+   "doldur": "islem",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Kateteri takan hekim / bakım veren hemşire",
+   "amac": "Santral kateter takılması ve günlük bakımında enfeksiyon önlemlerinin eksiksiz uygulanmasını sağlar.",
+   "dayanak": [
+    "SEN04",
+    "SEN05"
+   ],
+   "bolumler": [
+    {
+     "tip": "metin",
+     "baslik": "Amaç",
+     "paragraf": [
+      "Bu talimat, santral venöz kateterin takılması sırasında ve takıldıktan sonra günlük bakımda uygulanacak önlemleri tanımlar."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Kapsam",
+     "paragraf": [
+      "Santral kateter (geçici, tünelli, port, umbilikal, diyaliz kateteri dahil) takılan ve bakımı yapılan tüm hastalar."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Tanımlar ve kısaltmalar",
+     "maddeler": [
+      "SKİ-KDE: Santral kateter ilişkili kan dolaşımı enfeksiyonu.",
+      "Maksimum bariyer önlemi: Kateteri takan kişide steril önlük, steril eldiven, maske, bone; hastanın tamamını kaplayan steril örtü.",
+      "Konnektör: Kateter girişindeki iğnesiz bağlantı."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Sorumlular",
+     "maddeler": [
+      "Kateteri takan hekim: Önlemleri uygular, endikasyonu ve yeri belirler, EN.FR.27'yi doldurur.",
+      "Yardımcı hemşire: Kontrol listesini okur, aseptik kuraldan sapmayı durdurur.",
+      "Bakım veren hemşire: Günlük bakımı yapar ve EN.FR.28'e kaydeder.",
+      "Enfeksiyon kontrol hemşiresi: Uyumu izler ve hız verisini bildirir."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Faaliyet akışı",
+     "maddeler": [
+      "Bu talimattaki maddeler genel kabul gören demet öğeleridir; kurumda geçerli Bakanlık önlem paketine göre komite onayıyla uyarlanır.",
+      "Takmadan önce: Kateter endikasyonunu belirle; erişkinde uygunsa femoral ven dışındaki bölgeleri değerlendir. Malzemeyi tek bir sette hazırla.",
+      "Kateteri takacak kişi ve yardımcı el hijyeni yapar. Takan kişi maksimum bariyer önlemlerini uygular.",
+      "Cilt antisepsisini klorheksidin bazlı (alkollü) bir antiseptikle yap; antiseptiğin kuruması beklenir.",
+      "İki aydan küçük bebekte ve özellikle prematürede klorheksidin ciltte yanık ve tahriş yapabilir; kullanılacak antiseptiği komite ve yenidoğan uzmanı belirler: ……",
+      "Kateter takıldıktan sonra yeri steril, kurum talimatında belirlenen pansumanla kapat; takma tarihini ve takan kişiyi pansumana ve forma yaz.",
+      "Her kateter erişiminden önce konnektörü kurum talimatındaki antiseptikle sil, silinen yüzeyin kurumasını bekle; erişim öncesi ve sonrası el hijyeni yap.",
+      "Her vardiyada kateter yerini kızarıklık, ağrı, akıntı ve pansumanın bütünlüğü açısından gözle; kirlenen, gevşeyen ya da nemlenen pansumanı hemen değiştir.",
+      "Kan ürünü ve lipid solüsyonu setlerini ve diğer infüzyon setlerini kurumun belirlediği sürelerde değiştir; set üzerine açılış tarihini yaz.",
+      "Kateterin gerekliliğini her gün hekimle birlikte değerlendir; gereksiz kateteri hemen çıkarılması için hekime bildir.",
+      "Günlük bakımı ve tüm kontrolleri EN.FR.28'e kaydet; ateş ya da pozitif kan kültürü varsa enfeksiyon kontrol hemşiresini bilgilendir."
+     ],
+     "sirali": true
+    },
+    {
+     "tip": "metin",
+     "baslik": "İlgili dokümanlar",
+     "maddeler": [
+      "EN.FR.27 SKİ-KDE Takma Demeti Kontrol Formu",
+      "EN.FR.28 SKİ-KDE Günlük Bakım İzlem Formu",
+      "EN.TL.23 Kan Kültürü ve Numune Alma Talimatı",
+      "EN.FR.30 Demet Uyum Üç Aylık Özet Formu"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.TL.26",
+   "ad": "Kateter İlişkili Üriner Sistem Enfeksiyonu Önleme Demeti Talimatı",
+   "birim": [
+    "@yatak",
+    "ybu",
+    "yybu",
+    "amel"
+   ],
+   "doldur": "islem",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Sondayı takan hemşire / hekim",
+   "amac": "Üriner kateter endikasyonunun, aseptik takılmasının ve günlük bakımının enfeksiyon önlemlerine uygun yapılmasını sağlar.",
+   "dayanak": [
+    "SEN04",
+    "SEN05"
+   ],
+   "bolumler": [
+    {
+     "tip": "metin",
+     "baslik": "Amaç",
+     "paragraf": [
+      "Bu talimat, üriner kateterin takılması, bakımı ve çıkarılması sırasında uygulanacak önlemleri tanımlar."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Kapsam",
+     "paragraf": [
+      "İdrar sondası takılan ve bakımı yapılan tüm hastalar."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Tanımlar ve kısaltmalar",
+     "maddeler": [
+      "Kİ-ÜSE: Kateter ilişkili üriner sistem enfeksiyonu.",
+      "Kapalı drenaj sistemi: Sonda ile torbanın birleşimine hiç açılmadan kullanılan sistem.",
+      "Endikasyon: Sondanın takılmasını haklı kılan klinik gerekçe."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Sorumlular",
+     "maddeler": [
+      "Hekim: Endikasyonu belirler, günlük gereksinimi değerlendirir.",
+      "Sondayı takan hemşire: Aseptik tekniği uygular, EN.FR.29'a kaydeder.",
+      "Bakım veren hemşire: Günlük bakım ve torba yönetimini yapar.",
+      "Enfeksiyon kontrol hemşiresi: Uyumu izler, hız verisini bildirir."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Faaliyet akışı",
+     "maddeler": [
+      "Bu talimattaki maddeler genel kabul gören demet öğeleridir; kurumda geçerli Bakanlık önlem paketine göre komite onayıyla uyarlanır.",
+      "Kateter takmadan önce endikasyonu doğrula (örneğin idrar retansiyonu, hassas ölçüm gerektiren hasta, belirli ameliyatlar, kurumun belirlediği diğer durumlar); kolaylık veya bakım kolaylığı için takma. Mümkünse alternatif yöntemleri (aralıklı kateterizasyon, kondom sonda) değerlendir.",
+      "Takacak kişi el hijyeni yapar, steril eldiven giyer; uygun örtü ve steril malzeme kullanır. Meatus bölgesini kurum talimatındaki antiseptik ya da steril sıvı ile temizle.",
+      "Mümkün olan en küçük çaplı, hastaya uygun sondayı kullan; kayganlaştırıcıyı tek kullanımlık steril olarak uygula.",
+      "Kapalı drenaj sistemini kullan; sonda ve torba bağlantısını yalnız zorunluysa aseptik şekilde aç.",
+      "Sondayı hastanın bacağına ya da karnına çekilmeyecek şekilde sabitle.",
+      "Torbayı mesane düzeyinin altında tut, zemine değdirme; hortumda büklüm, katlanma ve sıvı birikmesi olmasın.",
+      "Torbayı dolmadan önce, ayrı temiz bir kapla ve eldivenle boşalt; boşaltma musluğunun kaba ya da zemine temas etmesine izin verme.",
+      "Günlük bakımda meatus bölgesini yıkama ve temizleme işlemini kurum talimatına göre yap; her vardiya kateter yerini ve idrar rengini gözle.",
+      "Her gün hekimle birlikte sondaya gereksinimi sorgula; endikasyonu kalkan sondayı çıkar. Kateter takma ve çıkarma saatini kaydet.",
+      "İdrar örneği gerektiğinde örnek alma portundan aseptik tekniği izleyerek al; torbadan alma."
+     ],
+     "sirali": true
+    },
+    {
+     "tip": "metin",
+     "baslik": "İlgili dokümanlar",
+     "maddeler": [
+      "EN.FR.29 Üriner Kateter Demeti İzlem Formu",
+      "EN.FR.30 Demet Uyum Üç Aylık Özet Formu",
+      "EN.TL.23 Kan Kültürü ve Numune Alma Talimatı"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.TL.27",
+   "ad": "Cerrahi Alan Enfeksiyonu Önleme Talimatı",
+   "birim": [
+    "amel",
+    "cerrahi",
+    "dogum",
+    "@yatak"
+   ],
+   "doldur": "islem",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Cerrahi ekip / ameliyathane hemşiresi / servis hemşiresi",
+   "amac": "Ameliyat öncesi, sırası ve sonrasında cerrahi alan enfeksiyonu önlemlerinin tutarlı uygulanmasını sağlar.",
+   "dayanak": [
+    "SEN02",
+    "SEN03"
+   ],
+   "bolumler": [
+    {
+     "tip": "metin",
+     "baslik": "Amaç",
+     "paragraf": [
+      "Bu talimat, ameliyat hastalarında cerrahi alan enfeksiyonu riskini azaltan hazırlık, ameliyat içi ve ameliyat sonrası uygulamaları tanımlar."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Kapsam",
+     "paragraf": [
+      "Ameliyathanede cerrahi girişim uygulanan tüm hastalar ve bu girişime katılan ekipler."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Tanımlar ve kısaltmalar",
+     "maddeler": [
+      "CAE: Cerrahi alan enfeksiyonu.",
+      "Cerrahi profilaksi: Ameliyat öncesi kısa süreli antibiyotik uygulaması.",
+      "Normotermi: Vücut ısısının normal sınırlarda tutulması."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Sorumlular",
+     "maddeler": [
+      "Cerrah: Endikasyonu, profilaksi ve girişim planını belirler; ameliyat sonrası yara izlemini yapar.",
+      "Anestezi ekibi: Profilaksinin zamanında verilmesini, ısı ve şeker kontrolünü sağlar.",
+      "Ameliyathane hemşiresi: Steril alan, alet ve ortam kurallarını uygular.",
+      "Servis hemşiresi: Hazırlık ve yara bakımı uygular.",
+      "Enfeksiyon kontrol hemşiresi: Sürveyans ve uyum gözlemi yapar."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Faaliyet akışı",
+     "maddeler": [
+      "Ameliyat öncesinde hastanın cilt, idrar yolu ve diğer enfeksiyon odaklarını sorgula; varsa ameliyatı yapacak hekimi bilgilendir.",
+      "Hastaya ameliyat öncesi duş ya da vücut temizliği yapmasını hatırlat. Kılların alınması gerekiyorsa tıraş makinesi (klipper) kullan, ameliyat sahasını ameliyata mümkün olan en yakın zamanda hazırla; ustura kullanma.",
+      "Cerrahi profilaksiyi kurum profilaksi rehberine göre, kesiden önceki bir saat içinde (vankomisin ve florokinolonda uzun sürede verildiği için iki saat içinde başlanır), rehberde belirtilen antibiyotik ve dozla uygula; zamanı ve ilacı forma yaz. Uzun süren ya da çok kanamalı ameliyatta ek dozu rehbere göre ver. Profilaksi ameliyatla biter; hekim gerekçe yazmadıkça 24 saati aşmaz.",
+      "Cerrahi el antisepsisini kurum talimatına göre yap; steril önlük ve eldiven giy.",
+      "Cilt antisepsisini kurumda onaylanmış (alkol içeren) antiseptikle, kuruma süresine uyarak uygula.",
+      "Ameliyathanede kapı açma ve kişi sayısını sınırla; ortam ve havalandırma kurallarına uy; steril malzemelerin ambalaj bütünlüğünü ve göstergelerini kontrol et.",
+      "Ameliyat süresince hastanın vücut ısısını ve kan şekerini hekim kararına göre kontrol altında tut.",
+      "Kapanış sonrası insizyonu kurum talimatına uygun steril pansumanla koru; pansuman değişiminde el hijyeni yap ve aseptik teknik kullan.",
+      "Hasta ve yakınına yara bakımı ve enfeksiyon belirtilerini anlat; taburculuk sonrası belirti halinde başvuracakları yeri söyle.",
+      "Komitenin izleme aldığı ameliyatları EN.FR.24 ile izle; uyumu EN.FR.25 ile ve profilaksi uygunluğunu EN.FR.39 ile kayıt altına al."
+     ],
+     "sirali": true
+    },
+    {
+     "tip": "metin",
+     "baslik": "İlgili dokümanlar",
+     "maddeler": [
+      "EN.FR.24 CAE Sürveyans İzlem Formu",
+      "EN.FR.25 CAE Önleme Kontrol Formu",
+      "EN.FR.39 Cerrahi Antibiyotik Profilaksisi Denetim Formu"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.TL.28",
+   "ad": "Periferik Damar Yolu Bakım Talimatı",
+   "birim": [
+    "@yatak",
+    "acil",
+    "kemo",
+    "diyaliz",
+    "ybu"
+   ],
+   "doldur": "islem",
+   "takip": "yillik",
+   "oncelik": 2,
+   "sorumlu": "Hemşire",
+   "amac": "Periferik damar yolunun aseptik takılmasını, günlük izlemini ve gerektiğinde çıkarılmasını sağlar; flebit ve kateter ilişkili enfeksiyonu önler.",
+   "dayanak": [
+    "SEN02",
+    "SEN04"
+   ],
+   "bolumler": [
+    {
+     "tip": "metin",
+     "baslik": "Amaç",
+     "paragraf": [
+      "Bu talimat, periferik damar yolunun takılması, bakımı ve çıkarılması sırasında enfeksiyon önlemlerini tanımlar."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Kapsam",
+     "paragraf": [
+      "Periferik intravenöz kateter takılan tüm hastalar."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Tanımlar ve kısaltmalar",
+     "maddeler": [
+      "Flebit: Kateter yerindeki damar iltihabı.",
+      "VIP skoru: Flebit için görsel infüzyon flebit skoru (0-5).",
+      "Ekstravazasyon: Sıvının damar dışına sızması."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Sorumlular",
+     "maddeler": [
+      "Hemşire: Kateteri takar, her vardiya yeri değerlendirir, EN.FR.31'e kaydeder.",
+      "Hekim: Gereksinimi değerlendirir, gerektiğinde çıkarılmasını ister.",
+      "Enfeksiyon kontrol hemşiresi: Flebit oranını izler ve eğitim verir."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Faaliyet akışı",
+     "maddeler": [
+      "Damar yolu gereksinimini hekim istemine göre doğrula; mümkünse intravenöz tedaviyi gereksiz uzatma.",
+      "El hijyeni yap, temiz eldiven giy. Cildi kurum antiseptiği ile temizle ve antiseptiğin kurumasını bekle; kuruyan yere yeniden dokunma.",
+      "Kateteri uygun bölge ve çapta tak; mümkünse eklem bölgesinden kaçın. Takma tarihini, saatini ve takanı kayıt altına al.",
+      "Yeri steril şeffaf ya da steril gazlı bir pansumanla kapat; kirlenen, gevşeyen ya da nemlenen pansumanı hemen değiştir.",
+      "Her kullanımdan önce kateter girişini antiseptikle sil; antiseptik kuruyana kadar bekle; el hijyeni yap.",
+      "Her vardiya kateter yerini gözle ve dokunarak değerlendir: ağrı, kızarıklık, şişlik, sıcaklık, damar boyunca sertlik ve akıntıya bak; sonucu EN.FR.31'e VIP skoru ile yaz.",
+      "Flebit belirtisi, tıkanma, sızıntı ya da endikasyon bitmesi durumunda kateteri hekimi bilgilendirerek çıkar; çıkarma tarihini yaz.",
+      "Kateterin yenisi ile değiştirme aralığı ve rutin değişim kararı kurum protokolüne göre uygulanır: ……",
+      "Kateter takılı hastada kan örneği ve ilaç uygulamalarında aseptik tekniği sürdür; infüzyon setlerini kurumun belirlediği sürelerde değiştir ve tarih yaz."
+     ],
+     "sirali": true
+    },
+    {
+     "tip": "metin",
+     "baslik": "İlgili dokümanlar",
+     "maddeler": [
+      "EN.FR.31 Periferik Damar Yolu İzlem Formu",
+      "EN.TL.25 SKİ-KDE Önleme Demeti Talimatı"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.PL.20",
+   "ad": "Yıllık Enfeksiyon Kontrol Çalışma Planı",
+   "birim": [
+    "enfeksiyon",
+    "kalite",
+    "yonetim"
+   ],
+   "doldur": "yillik",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Enfeksiyon kontrol hekimi / enfeksiyon kontrol hemşiresi",
+   "amac": "Yıl içinde yapılacak enfeksiyon kontrol faaliyetlerinin planlanmasını ve gerçekleşmesinin izlenmesini sağlar.",
+   "dayanak": [
+    "SEN01",
+    "SEN02",
+    "SEN14"
+   ],
+   "mevzuat": [
+    "Yataklı Tedavi Kurumları Enfeksiyon Kontrol Yönetmeliği (RG 18.12.2025/33111) md. 6/1-d; md. 7/1; md. 9/g, ğ"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Plan bilgileri",
+     "alanlar": [
+      "Plan yılı|sayi",
+      "Hastane yatak sayısı|sayi",
+      "Yoğun bakım ünitesi var mı|secim:Var;Yok",
+      "Komitenin planı onayladığı toplantı tarihi|tarih",
+      "Komite başkanı"
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Planlama notu",
+     "paragraf": [
+      "Yoğun bakım ünitesi olan hastanelerde komite üçer aylık dönemlerle yılda en az dört kez, olmayanlarda yılda en az iki kez toplanır. Sürveyans raporu üç ayda bir hazırlanır. Yüksek riskli birimler ile destek hizmetleri altı ayda bir denetlenir. Plan her yıl ocak ayında önceki yılın verisine göre güncellenir."
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Faaliyet planı ve gerçekleşme",
+     "sutunlar": [
+      "Faaliyet",
+      "Sorumlu",
+      "Planlanan tarih|tarih",
+      "Gerçekleşme tarihi|tarih",
+      "Durum|secim:Yapıldı;Kısmen;Yapılmadı;Ertelendi",
+      "Açıklama"
+     ],
+     "satirlar": [
+      "Komite toplantısı - 1. dönem",
+      "Komite toplantısı - 2. dönem",
+      "Komite toplantısı - 3. dönem",
+      "Komite toplantısı - 4. dönem",
+      "Üç aylık sürveyans raporu (4 rapor)",
+      "Ulusal sürveyans ağına veri girişi (her dönem)",
+      "Yüksek riskli birim denetimi - 1. altı ay",
+      "Yüksek riskli birim denetimi - 2. altı ay",
+      "Destek hizmetleri denetimi - 1. altı ay",
+      "Destek hizmetleri denetimi - 2. altı ay",
+      "Kontrol demeti uyum izlemi (aylık)",
+      "El hijyeni gözlemleri (El Hijyeni klasörü planına göre)",
+      "Antibiyotik kullanım analizi (üç aylık)",
+      "Su ve hava izlemi",
+      "Çalışan bağışıklama ve tarama gözden geçirmesi",
+      "Enfeksiyon kontrol eğitimleri (EN.PL.21)",
+      "Program ve talimatların gözden geçirilmesi",
+      "Yıllık çalışma raporu",
+      "Yeni yıl hedeflerinin belirlenmesi"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Plan dışı / olağanüstü toplantı ve faaliyetler",
+     "sutunlar": [
+      "Tarih|tarih",
+      "Konu",
+      "Neden",
+      "Sorumlu",
+      "Sonuç"
+     ],
+     "satir": 5
+    }
+   ]
+  },
+  {
+   "kod": "EN.PL.21",
+   "ad": "Yıllık Enfeksiyon Kontrol Eğitim Planı",
+   "birim": [
+    "enfeksiyon",
+    "egitim"
+   ],
+   "doldur": "yillik",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Enfeksiyon kontrol hemşiresi / eğitim birimi",
+   "amac": "Enfeksiyonların önlenmesine yönelik eğitim ihtiyacının birim ve meslek bazında planlanmasını ve izlenmesini sağlar.",
+   "dayanak": [
+    "SEN13",
+    "SEN02"
+   ],
+   "mevzuat": [
+    "Yataklı Tedavi Kurumları Enfeksiyon Kontrol Yönetmeliği (RG 18.12.2025/33111) md. 6/1-c, o"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Plan bilgileri",
+     "alanlar": [
+      "Plan yılı|sayi",
+      "Eğitim ihtiyacının belirlendiği tarih|tarih",
+      "Hazırlayan"
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Planlama notu",
+     "paragraf": [
+      "Eğitim ihtiyacı sürveyans sonuçlarına, denetim bulgularına ve hastanenin hizmet içi eğitim kurallarına göre birim ve meslek grubu bazında belirlenir. Yeni başlayanlar uyum eğitiminde, temizlik ve destek hizmeti çalışanları kendi görev alanlarına özgü içerikle eğitilir. Katılım kaydı için Eğitim Yönetimi klasöründeki katılım formu kullanılır."
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Eğitim konuları ve planı",
+     "sutunlar": [
+      "Eğitim konusu",
+      "Hedef grup",
+      "Eğitimi verecek",
+      "Planlanan tarih|tarih",
+      "Yapıldığı tarih|tarih",
+      "Katılan kişi sayısı|sayi"
+     ],
+     "satirlar": [
+      "Standart önlemler ve el hijyeni",
+      "İzolasyon önlemleri ve tanımlayıcı figürler",
+      "Kişisel koruyucu donanım giyme-çıkarma",
+      "Ventilatör ilişkili pnömoni önleme demeti",
+      "Santral kateter önleme demeti",
+      "Üriner kateter önleme demeti",
+      "Cerrahi alan enfeksiyonu önleme (cerrahi tıp temsilcisi)",
+      "Kültür alma ve numune gönderme (mikrobiyoloji temsilcisi)",
+      "Aseptik ilaç hazırlama ve saklama (eczane sorumlusu)",
+      "Akılcı antibiyotik kullanımı ve cerrahi profilaksi",
+      "Kesici-delici yaralanma ve maruziyet sonrası yönetim",
+      "Temizlik, dezenfeksiyon ve çevre hijyeni",
+      "Atık yönetimi ve çamaşır-yemek hizmetlerinde enfeksiyon önleme",
+      "İnşaat ve tadilat sırasında enfeksiyon önlemleri",
+      "Salgın ve olağanüstü durum yönetimi",
+      "Sürveyans ve bildirimi zorunlu hastalıklar",
+      "Yeni başlayan personel enfeksiyon kontrol uyum eğitimi"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Plan dışı eğitimler",
+     "sutunlar": [
+      "Tarih|tarih",
+      "Konu",
+      "Hedef grup",
+      "Eğitici",
+      "Katılan sayısı|sayi",
+      "Neden planlandı"
+     ],
+     "satir": 5
+    }
+   ]
+  },
+  {
+   "kod": "EN.PL.22",
+   "ad": "Yıllık Birim ve Destek Hizmetleri Denetim Takvimi",
+   "birim": [
+    "enfeksiyon",
+    "kalite"
+   ],
+   "doldur": "yillik",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Enfeksiyon kontrol hemşiresi",
+   "amac": "Yüksek riskli birimlerin ve destek hizmetlerinin yılda iki kez denetlenmesinin planlanmasını ve izlenmesini sağlar.",
+   "dayanak": [
+    "SEN14",
+    "SEN02"
+   ],
+   "mevzuat": [
+    "Yataklı Tedavi Kurumları Enfeksiyon Kontrol Yönetmeliği (RG 18.12.2025/33111) md. 9/g, ğ"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Takvim bilgileri",
+     "alanlar": [
+      "Plan yılı|sayi",
+      "Denetim ekibi"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Denetim takvimi",
+     "sutunlar": [
+      "Birim / hizmet",
+      "1. denetim planı|tarih",
+      "1. denetim yapıldı|tarih",
+      "2. denetim planı|tarih",
+      "2. denetim yapıldı|tarih",
+      "Kullanılan form",
+      "Denetçi"
+     ],
+     "satirlar": [
+      "Yoğun bakım ünitesi",
+      "Yenidoğan yoğun bakım ünitesi",
+      "Palyatif bakım",
+      "Hematoloji-onkoloji / kemoterapi",
+      "Diyaliz ünitesi",
+      "Ameliyathane",
+      "Merkezi sterilizasyon ünitesi",
+      "Endoskopi ünitesi",
+      "Klinikler (dahili, cerrahi, çocuk, kadın doğum)",
+      "Hastane temizliği",
+      "Havalandırma sistemi",
+      "Su sistemleri",
+      "Mutfak",
+      "Çamaşırhane",
+      "Atık yönetimi"
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Kullanım notu",
+     "paragraf": [
+      "Yüksek riskli birimler ve destek hizmetleri altı ayda bir olmak üzere yılda iki kez denetlenir; sonuçlar komiteye sunulur. Klinik denetimi için EN.FR.40, yoğun bakım için EN.FR.41, yenidoğan için EN.FR.42, ameliyathane için EN.FR.43, diyaliz için EN.FR.44, destek hizmetleri için EN.FR.45 kullanılır. Sterilizasyon ve endoskopi denetimi Dezenfeksiyon ve Sterilizasyon klasöründeki formlarla yapılır."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.LS.20",
+   "ad": "Enfeksiyon Kontrol Komitesi Üye ve Görev Listesi",
+   "birim": [
+    "enfeksiyon",
+    "yonetim",
+    "kalite"
+   ],
+   "doldur": "yillik",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Enfeksiyon kontrol hemşiresi (sekreterya)",
+   "amac": "Komite üyelerinin ve görev sürelerinin yönetmeliğe uygun olarak güncel tutulmasını sağlar.",
+   "dayanak": [
+    "SEN01"
+   ],
+   "mevzuat": [
+    "Yataklı Tedavi Kurumları Enfeksiyon Kontrol Yönetmeliği (RG 18.12.2025/33111) md. 5, 6, 7"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Komite bilgileri",
+     "alanlar": [
+      "Komiteyi kuran onay tarih ve sayısı",
+      "Komite başkanı",
+      "Hastane yatak sayısı|sayi",
+      "Yoğun bakım türleri|coklu:Erişkin;Çocuk;Yenidoğan;Yok",
+      "Tıbbi sekreter görevlendirildi mi|secim:Evet;Hayır;Gerekmiyor"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Komite üyeleri",
+     "sutunlar": [
+      "Komitedeki görev",
+      "Ad soyad",
+      "Unvan / branş",
+      "Görev başlangıcı|tarih",
+      "Görev bitişi|tarih",
+      "Dahili no",
+      "İmza"
+     ],
+     "satirlar": [
+      "Yönetici veya görevlendirdiği başhekim yardımcısı",
+      "Enfeksiyon hastalıkları ve klinik mikrobiyoloji temsilcisi",
+      "Çocuk sağlığı ve hastalıkları temsilcisi",
+      "Dahili tıp temsilcisi",
+      "Cerrahi tıp temsilcisi",
+      "Erişkin yoğun bakım temsilcisi (varsa)",
+      "Çocuk yoğun bakım temsilcisi (varsa)",
+      "Yenidoğan yoğun bakım temsilcisi (varsa)",
+      "Epidemiyoloji yan dal uzmanı (varsa)",
+      "Tıbbi mikrobiyoloji laboratuvarı temsilcisi",
+      "Sağlık bakım hizmetleri müdürü",
+      "Enfeksiyon kontrol hekimi",
+      "Enfeksiyon kontrol hemşiresi",
+      "Eczane sorumlusu",
+      "Hastane müdürü",
+      "Kalite yönetim sorumlusu",
+      "İşyeri sağlık ve güvenlik birimi temsilcisi",
+      "Tıbbi sekreter (yatak sayısı 150 üzerindeyse)"
+     ]
+    },
+    {
+     "tip": "tablo",
+     "baslik": "Üyelerin komitedeki görevleri",
+     "sutunlar": [
+      "Üye",
+      "Görev (yönetmelik maddesi ya da komite kararı)"
+     ],
+     "satirlar": [
+      [
+       "Yönetici",
+       "Komite kararlarının uygulanması için tedbir alır; toplantı davetini ve gündemi üyelere en az iki gün önce bildirir (md. 7, 8)"
+      ],
+      [
+       "Enfeksiyon hastalıkları ve klinik mikrobiyoloji temsilcisi",
+       "Komite başkanlığını yürütür; yoksa görevli yönetici başkanlık eder (md. 7/3)"
+      ],
+      [
+       "Enfeksiyon kontrol hekimi",
+       "Haftada en az bir kez enfeksiyon kontrol hemşireleri ile bir araya gelir; hemşire çalışmalarını ve eğitimi denetler; salgın şüphesinde inceleme başlatır (md. 11)"
+      ],
+      [
+       "Enfeksiyon kontrol hemşiresi",
+       "Sürveyansı yürütür, günlük klinik ziyaret yapar, ulusal sisteme veri girer, eğitim verir (md. 13)"
+      ],
+      [
+       "Eczane sorumlusu",
+       "Akılcı antibiyotik kullanımı ile aseptik ilaç hazırlama ve saklama konularında eğitim verir; antibiyotik kullanım verisini sunar (md. 6/1-o)"
+      ],
+      [
+       "Tıbbi mikrobiyoloji laboratuvarı temsilcisi",
+       "Kültür alma yöntemleri konusunda eğitim verir (md. 6/1-o); enfeksiyon kontrol ekibinin üyesidir (md. 4/f)"
+      ],
+      [
+       "Cerrahi tıp temsilcisi",
+       "Cerrahi antibiyotik profilaksisi konusunda eğitim verir (md. 6/1-o)"
+      ],
+      [
+       "Hastane müdürü",
+       "Temizlik, atık, çamaşır, yemek gibi destek hizmetlerinin mevzuata uygun yürütülmesini sağlar (md. 4/ı)"
+      ],
+      [
+       "Sağlık bakım hizmetleri müdürü",
+       "Enfeksiyon kontrol hemşirelerinin seçiminde onay verir (md. 12/1)"
+      ],
+      [
+       "Kalite yönetim sorumlusu ve işyeri sağlık-güvenlik temsilcisi",
+       "Komite kararıyla belirlenen görevleri yürütür; çalışan sağlığı ve doküman/denetim süreçlerini komite ile eşgüdümler"
+      ]
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Notlar",
+     "maddeler": [
+      "Üyeler dört yıl süre ile görevlendirilir.",
+      "Komite, üye tam sayısının salt çoğunluğuyla toplanır ve katılanların oy çokluğu ile karar alır; oylar eşitse başkanın görüşü geçerlidir (md. 7/6).",
+      "Kurumda enfeksiyon hastalıkları ve klinik mikrobiyoloji uzmanı yoksa aynı il içindeki bir hastanenin enfeksiyon kontrol hekiminden danışmanlık alınır.",
+      "Belediye sınırları içinde enfeksiyon hastalıkları uzmanı yoksa enfeksiyon kontrol hekimliğini, tercihen iç hastalıkları ya da çocuk hastalıkları olmak üzere dahili branştan bir uzman yürütür (md. 10/1).",
+      "Komite önerisiyle ana bilim dalı başkanları, ünite sorumluları ve idari birim temsilcileri de komiteye eklenebilir."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.LS.21",
+   "ad": "İzolasyonlu Hasta Listesi",
+   "birim": [
+    "@yatak",
+    "ybu",
+    "yybu",
+    "enfeksiyon"
+   ],
+   "doldur": "gunluk",
+   "takip": "yok",
+   "oncelik": 1,
+   "sorumlu": "Birim sorumlu hemşiresi / enfeksiyon kontrol hemşiresi",
+   "amac": "İzolasyon önlemi uygulanan hastaların güncel olarak izlenmesini ve önlemlerin zamanında sonlandırılmasını sağlar.",
+   "dayanak": [
+    "SEN11"
+   ],
+   "yon": "yatay",
+   "hasta": true,
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Liste bilgileri",
+     "alanlar": [
+      "Birim|birim",
+      "Liste başlangıç tarihi|tarih"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "İzolasyonlu hastalar",
+     "sutunlar": [
+      "Başlama tarihi|tarih",
+      "Oda / yatak",
+      "Hasta (ad soyad ya da protokol no)",
+      "İzolasyon türü|secim:Temas;Damlacık;Solunum;Koruyucu",
+      "Neden (tanı / etken)",
+      "Tabela asıldı|secim:Evet;Hayır",
+      "Hasta-yakın bilgilendirildi|secim:Evet;Hayır",
+      "Bitiş tarihi|tarih",
+      "Sonlandıran hekim",
+      "Paraf"
+     ],
+     "satir": 14
+    },
+    {
+     "tip": "metin",
+     "baslik": "Kullanım notu",
+     "paragraf": [
+      "Solunum izolasyonu için sarı yaprak, damlacık izolasyonu için mavi çiçek, temas izolasyonu için kırmızı yıldız figürü kullanılır. Liste her gün güncellenir; sonlanan izolasyon satırına bitiş tarihi yazılır."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.LS.22",
+   "ad": "Çalışan Enfeksiyon Temaslı İzlem Listesi",
+   "birim": [
+    "*"
+   ],
+   "doldur": "olay",
+   "takip": "yok",
+   "oncelik": 1,
+   "sorumlu": "Enfeksiyon kontrol hemşiresi / işyeri hekimi",
+   "amac": "Bulaşıcı hastalık ile temas eden çalışanların izlenmesini ve gerekli profilaksi ile iş kısıtlamasının atlanmamasını sağlar.",
+   "dayanak": [
+    "SEN12"
+   ],
+   "mevzuat": [
+    "Yataklı Tedavi Kurumları Enfeksiyon Kontrol Yönetmeliği (RG 18.12.2025/33111) md. 6/1-m"
+   ],
+   "yon": "yatay",
+   "hasta": true,
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Liste bilgileri",
+     "alanlar": [
+      "Liste yılı|sayi",
+      "Sorumlu"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Temaslı çalışanlar",
+     "sutunlar": [
+      "Temas tarihi|tarih",
+      "Çalışan ad soyad",
+      "Birim",
+      "Temas türü|secim:Kan-vücut sıvısı;Solunum;Temas;Diğer",
+      "Kaynak hasta / hastalık",
+      "Yapılan işlem (aşı, profilaksi, test)",
+      "İzlem bitiş tarihi|tarih",
+      "Sonuç",
+      "İş kısıtlaması|secim:Yok;Var",
+      "Paraf"
+     ],
+     "satir": 14
+    },
+    {
+     "tip": "metin",
+     "baslik": "Kullanım notu",
+     "paragraf": [
+      "Kayıt gizlilik ilkesine göre tutulur; liste yalnız enfeksiyon kontrol ekibi, işyeri hekimi ve yönetimin yetkili kişileri tarafından görülür. İzlem süresi ve iş kısıtlaması hastalığa göre enfeksiyon kontrol hekimi tarafından belirlenir."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.YD.20",
+   "ad": "Enfeksiyon Kontrol Komitesi Toplantı Tutanağı",
+   "birim": [
+    "enfeksiyon",
+    "yonetim",
+    "kalite"
+   ],
+   "doldur": "3aylik",
+   "takip": "3aylik",
+   "oncelik": 1,
+   "sorumlu": "Enfeksiyon kontrol hemşiresi (sekreterya) / komite başkanı",
+   "amac": "Komite toplantısının gündem, katılım, görüşme ve kararlarının imzalı olarak kayıt altına alınmasını sağlar.",
+   "dayanak": [
+    "SEN01",
+    "SEN03",
+    "SEN14"
+   ],
+   "mevzuat": [
+    "Yataklı Tedavi Kurumları Enfeksiyon Kontrol Yönetmeliği (RG 18.12.2025/33111) md. 7, 8"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Toplantı bilgileri",
+     "alanlar": [
+      "Toplantı no",
+      "Toplantı türü|secim:Olağan;Olağanüstü",
+      "Tarih|tarih",
+      "Saat|saat",
+      "Yer",
+      "Davetin yönetime sunulduğu tarih|tarih",
+      "Üyelere duyuru tarihi|tarih",
+      "Önceden iletilen gündem|onay",
+      "Yeter sayı sağlandı|onay",
+      "Başkan"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Katılım durumu",
+     "sutunlar": [
+      "Komitedeki görev",
+      "Ad soyad",
+      "Katılım|secim:Katıldı;Mazeretli;Mazeretsiz",
+      "Yazılı mazeret yönetime bildirildi|secim:Evet;Hayır;Gerekmiyor",
+      "İmza"
+     ],
+     "satirlar": [
+      "Yönetici / başhekim yardımcısı",
+      "Enfeksiyon hastalıkları ve klinik mikrobiyoloji temsilcisi",
+      "Çocuk sağlığı temsilcisi",
+      "Dahili tıp temsilcisi",
+      "Cerrahi tıp temsilcisi",
+      "Yoğun bakım temsilcisi",
+      "Mikrobiyoloji laboratuvarı temsilcisi",
+      "Sağlık bakım hizmetleri müdürü",
+      "Enfeksiyon kontrol hekimi",
+      "Enfeksiyon kontrol hemşiresi",
+      "Eczane sorumlusu",
+      "Hastane müdürü",
+      "Kalite yönetim sorumlusu",
+      "İşyeri sağlık ve güvenlik temsilcisi",
+      "Diğer katılımcı"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Gündem, görüşme ve kararlar",
+     "sutunlar": [
+      "Gündem maddesi",
+      "Görüşme özeti",
+      "Karar",
+      "Sorumlu",
+      "Termin|tarih"
+     ],
+     "satirlar": [
+      "Açılış, yeter sayı ve önceki toplantı kararlarının izlenmesi",
+      "Sürveyans raporu: enfeksiyon hızları, etkenler, direnç paternleri",
+      "Kontrol demetlerine uyum (VİP, SKİ-KDE, Kİ-ÜSE)",
+      "El hijyeni uyum ve malzeme izlemi sonuçları",
+      "İzolasyon uygulamaları ve çok ilaca dirençli etkenler",
+      "Birim ve destek hizmetleri denetim sonuçları",
+      "Antibiyotik kullanım analizi ve cerrahi profilaksi uygunluğu",
+      "Salgın, kümelenme ve bildirimi zorunlu hastalıklar",
+      "Çalışan sağlığı: maruziyetler ve bağışıklama",
+      "İnşaat-tadilat, hava ve su izlemi",
+      "Eğitim faaliyetleri",
+      "Antiseptik, dezenfektan, sterilizasyon ve malzeme alımlarına ilişkin görüşler",
+      "Hedefler ve iyileştirme faaliyetleri",
+      "Dilek ve öneriler"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Karşı görüş ve sonraki toplantı",
+     "alanlar": [
+      "Karşı görüş bildiren üye ve gerekçesi|uzun",
+      "Bir sonraki toplantı tarihi|tarih",
+      "Kararların yönetime yazılı iletildiği tarih|tarih"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Komite başkanı",
+      "Enfeksiyon kontrol hekimi",
+      "Enfeksiyon kontrol hemşiresi (raportör)"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.YD.21",
+   "ad": "Üç Aylık Sürveyans Raporu Şablonu",
+   "birim": [
+    "enfeksiyon",
+    "ybu",
+    "yybu",
+    "yonetim"
+   ],
+   "doldur": "3aylik",
+   "takip": "3aylik",
+   "oncelik": 1,
+   "sorumlu": "Enfeksiyon kontrol hekimi / enfeksiyon kontrol hemşiresi",
+   "amac": "Enfeksiyonların, etkenlerin ve direnç paternlerinin üç ayda bir komiteye, yönetime ve birimlere raporlanmasını sağlar.",
+   "dayanak": [
+    "SEN03",
+    "SEN14"
+   ],
+   "mevzuat": [
+    "Yataklı Tedavi Kurumları Enfeksiyon Kontrol Yönetmeliği (RG 18.12.2025/33111) md. 6/1-ı; md. 9/c"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Rapor bilgileri",
+     "alanlar": [
+      "Rapor dönemi|secim:Ocak-Mart;Nisan-Haziran;Temmuz-Eylül;Ekim-Aralık",
+      "Yıl|sayi",
+      "Hazırlanma tarihi|tarih",
+      "Ulusal sistemde veri girişi tamamlandı|onay",
+      "Komite toplantısında görüşüldü|onay",
+      "Birimlere iletilme tarihi|tarih"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Araç ilişkili enfeksiyon hızları",
+     "sutunlar": [
+      "Birim",
+      "Enfeksiyon türü|secim:VİP;SKİ-KDE;Kİ-ÜSE",
+      "Enfeksiyon sayısı|sayi",
+      "Araç günü|sayi",
+      "Hız (‰)|sayi",
+      "Önceki dönem hızı|sayi",
+      "Hedef|sayi"
+     ],
+     "satir": 9
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Cerrahi alan enfeksiyonu oranları",
+     "sutunlar": [
+      "Ameliyat türü",
+      "Ameliyat sayısı|sayi",
+      "Enfeksiyon sayısı|sayi",
+      "Oran (%)|sayi",
+      "Önceki dönem oranı|sayi",
+      "Hedef|sayi"
+     ],
+     "satir": 6
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Etken ve direnç dağılımı",
+     "sutunlar": [
+      "Etken",
+      "İzole sayısı|sayi",
+      "Direnç özelliği",
+      "En çok görüldüğü birim",
+      "Önceki dönem sayısı|sayi"
+     ],
+     "satir": 10
+    },
+    {
+     "tip": "alan",
+     "baslik": "Değerlendirme",
+     "alanlar": [
+      "Dikkat çeken artışlar ve olası nedenleri|uzun",
+      "Salgın / kümelenme olayları|uzun",
+      "Planlanan iyileştirme faaliyetleri|uzun"
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Hesaplama hatırlatması",
+     "maddeler": [
+      "Araç ilişkili enfeksiyon hızı = enfeksiyon sayısı / araç günü x 1000.",
+      "Cerrahi alan enfeksiyonu oranı = enfeksiyon sayısı / ameliyat sayısı x 100.",
+      "Veri girişi dönem sonunda bir ay daha sürdüğü için rapor en az bir ay sonra hazırlanır."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EN.YD.22",
+   "ad": "Yıllık Çalışma Raporu Şablonu",
+   "birim": [
+    "enfeksiyon",
+    "yonetim",
+    "kalite"
+   ],
+   "doldur": "yillik",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Enfeksiyon kontrol hekimi / enfeksiyon kontrol hemşiresi",
+   "amac": "Yıl sonunda hedeflere ulaşma düzeyinin komitede görüşülerek yönetime sunulmasını sağlar.",
+   "dayanak": [
+    "SEN01",
+    "SEN03",
+    "SEN14"
+   ],
+   "mevzuat": [
+    "Yataklı Tedavi Kurumları Enfeksiyon Kontrol Yönetmeliği (RG 18.12.2025/33111) md. 6/1-d, i, j; md. 7/7; md. 9/h"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Rapor bilgileri",
+     "alanlar": [
+      "Rapor yılı|sayi",
+      "Hazırlayan",
+      "Hazırlanma tarihi|tarih",
+      "Komitede görüşüldüğü tarih|tarih",
+      "Yönetime sunulduğu tarih|tarih"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Hedeflerin değerlendirilmesi",
+     "sutunlar": [
+      "Gösterge / hedef",
+      "Yıl başı hedefi",
+      "Gerçekleşen",
+      "Ulaşma durumu|secim:Ulaşıldı;Kısmen;Ulaşılamadı",
+      "Birim sorumlu hekim-hemşire ile değerlendirme tarihi|tarih"
+     ],
+     "satirlar": [
+      "VİP hızı",
+      "SKİ-KDE hızı",
+      "Kİ-ÜSE hızı",
+      "Seçilen ameliyatlarda CAE oranı",
+      "VİP demeti uyumu",
+      "SKİ-KDE demeti uyumu",
+      "Kİ-ÜSE demeti uyumu",
+      "El hijyeni uyumu",
+      "Cerrahi profilaksi uygunluğu",
+      "Birim denetimlerinin tamamlanması",
+      "Eğitim planının gerçekleşmesi"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Yıl içi faaliyetler",
+     "alanlar": [
+      "Yapılan komite toplantısı sayısı|sayi",
+      "Yapılan birim denetimi sayısı|sayi",
+      "Verilen eğitim sayısı ve katılan kişi sayısı|uzun",
+      "Salgın / kümelenme olayları ve sonuçları|uzun",
+      "Antibiyotik kullanımına ilişkin değerlendirme|uzun",
+      "Çalışan sağlığı: maruziyet ve bağışıklama özeti|uzun",
+      "İnşaat-tadilat ve hava-su izleme özeti|uzun",
+      "Tamamlanamayan faaliyetler ve nedenleri|uzun",
+      "Bir sonraki yıl için öncelikli sorunlar ve hedefler|uzun",
+      "Yönetimden istenen destek|uzun"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Enfeksiyon kontrol hekimi",
+      "Komite başkanı"
+     ]
+    }
+   ]
+  }
+ ],
+ "sks": {
+  "SEN01": "Komite kurulması ve üyelerin belirlenmesi",
+  "SEN02": "Kurum geneli enfeksiyon kontrol programı",
+  "SEN03": "Enfeksiyon sürveyansı ve raporlama",
+  "SEN04": "Enfeksiyon önleme demetlerinin oluşturulması",
+  "SEN05": "Demet uyumunun yoğun bakım bazında izlenmesi",
+  "SEN11": "İzolasyon önlemleri ve tanımlayıcı figürler",
+  "SEN12": "Çalışanların mesleki enfeksiyondan korunması",
+  "SEN13": "Enfeksiyon önleme eğitimleri",
+  "SEN14": "Uygulamaların izlenmesi ve iyileştirme"
+ },
+ "kaynaklar": [
+  {
+   "ad": "Yataklı Tedavi Kurumları Enfeksiyon Kontrol Yönetmeliği (RG 18.12.2025/33111)",
+   "url": "",
+   "not": "md. 5 komite üyeleri; md. 6 görevler; md. 7 toplantı sıklığı (yoğun bakım varsa yılda en az 4, yoksa en az 2), 4 yıl görev, karar usulü; md. 9 ekip: sürveyans raporu 3 ayda bir, birim ve destek hizmeti denetimi 6 ayda bir; md. 11-13 hekim ve hemşire görevleri. Yerel kaynak: enf2025.txt"
+  },
+  {
+   "ad": "Ulusal Sağlık Hizmeti ile İlişkili Enfeksiyonlar Sürveyans Tanı Rehberi (SB HSGM, Nisan 2025)",
+   "url": "",
+   "not": "Araç ilişkili tanı için olay tarihinde 2 takvim gününden uzun araç, 14 günlük tekrarlayan enfeksiyon aralığı, CAE 30/90 gün sürveyans, kateter günü sayım kuralları. Yerel kaynak: shie-tani.txt"
+  },
+  {
+   "ad": "Sağlıkta Kalite Standartları Hastane Seti 6.1 - Enfeksiyonların Önlenmesi ve Kontrolü (SEN01-SEN14)",
+   "url": "",
+   "not": "Standart kodları ve izolasyon figürleri (sarı yaprak, mavi çiçek, kırmızı yıldız). Yerel kaynak: bolum/EN.txt"
+  },
+  {
+   "ad": "Kalite Göstergeleri Rehberi 3.0 (SB SHGM)",
+   "url": "",
+   "not": "Hız formülleri (x1000, CAE x100), demet uyum oranı, cerrahi profilaksi uygunluk oranı, 150 araç günü eşiği, kategori sayısı. Yerel kaynak: gosterge30.txt"
+  },
+  {
+   "ad": "Bulaşıcı Hastalıklar Sürveyans ve Kontrol Esasları Yönetmeliği (RG 30.05.2007/26537; değişiklik RG 04.05.2019/30764)",
+   "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=11347&MevzuatTertip=5",
+   "not": "Yalnız künye web aramasında doğrulandı; bildirim süreleri ve Ek-I listesi metinde yazılmadı"
+  },
+  {
+   "ad": "Tıbbi Atıkların Kontrolü Yönetmeliği",
+   "url": "",
+   "not": "md. 10: kesici-delici kabı ve torba doluluğu en fazla dörtte üç. Yerel kaynak: atik.txt"
+  }
+ ]
+}

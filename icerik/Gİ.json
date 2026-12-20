@@ -1,0 +1,531 @@
+{
+ "klasor": "Gİ",
+ "dokumanlar": [
+  {
+   "kod": "Gİ.PR.01",
+   "ad": "Gösterge Yönetim Prosedürü",
+   "birim": [
+    "kalite",
+    "yonetim",
+    "*"
+   ],
+   "doldur": "yillik",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Kalite yönetim direktörü / bölüm kalite sorumluları",
+   "amac": "Göstergelerin belirlenmesi, ölçülmesi, analizi, iyileştirmeye dönüştürülmesi ve ulusal sisteme girilmesi süreçlerini tek düzende tanımlar.",
+   "dayanak": [
+    "GGİ01",
+    "GGİ02",
+    "GGİ03",
+    "GGİ04",
+    "GGİ05",
+    "GGİ06",
+    "GGİ07"
+   ],
+   "bolumler": [
+    {
+     "tip": "metin",
+     "baslik": "Amaç",
+     "paragraf": [
+      "Hastanede sunulan hizmetin kalitesini ölçülebilir veriye dayandırmak; sonuçları analiz ederek iyileştirme faaliyetlerini planlamak ve sonuçlarını izlemektir."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Kapsam",
+     "paragraf": [
+      "Bakanlıkça belirlenen hastane kalite göstergeleri ile hastanenin kendi belirlediği tüm göstergeler; veriyi toplayan, hesaplayan, analiz eden ve karar veren tüm birimler."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Tanımlar",
+     "maddeler": [
+      "Gösterge: Bir sürecin ya da sonucun sayıyla ifade edilen ölçüsüdür.",
+      "Pay / payda: Oranın üst ve alt değerleridir; hesaplama yöntemi gösterge kartında yazılıdır.",
+      "Alt gösterge: Ana gösterge sonucunun kök nedenini anlamaya yarayan ek ölçümdür.",
+      "Gösterge kartı: Göstergenin tüm tanım ve izleme bilgilerini içeren kayıttır (Gİ.FR.03).",
+      "TÜR-GÖS: Bakanlığın kalite göstergesi veri giriş sistemi."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Sorumlular",
+     "maddeler": [
+      "Kalite yönetim birimi: Süreci koordine eder, plan ve takvimi hazırlar, sonuçları toplar ve komiteye sunar.",
+      "Gösterge sorumlusu: Veriyi toplar, sonucu hesaplar, ilk analizi yapar.",
+      "Bölüm kalite sorumlusu ve bölüm yöneticisi: Bölümüne ait göstergeleri izler, iyileştirme faaliyetini yürütür.",
+      "Başhekim ve üst yönetim: Kaynak sağlar, sonuçları yönetim gözden geçirmesinde değerlendirir."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Faaliyet akışı",
+     "maddeler": [
+      "Gösterge belirleme: Bakanlık göstergelerinin yanı sıra hastanenin yapısı, hasta profili ve öncelikleri dikkate alınarak ek göstergeler seçilir; seçim bölüm yöneticileri ve bölüm kalite sorumlularıyla birlikte yapılır. Hastanede verilmeyen hizmetin göstergesi izlenmez.",
+      "Gösterge kartı: Her gösterge için kod, tanım, amaç, hesaplama, alt gösterge, hedef, veri kaynağı, paylaşım listesi, veri giriş periyodu, sorumlular ve açıklama içeren kart hazırlanır (Gİ.FR.03).",
+      "Sorumlu atama ve eğitim: Gösterge sorumluları belirlenir (Gİ.LS.01); veri toplayacak çalışanlara amaç, yöntem ve veri kalitesi konusunda eğitim verilir. Ölçülen kişi değil süreçtir.",
+      "Veri toplama: Veri mümkünse bilgi yönetim sisteminden alınır; elle toplanıyorsa Gİ.FR.01 kullanılır. Bildirime dayalı göstergelerde bildirim kültürü göz önünde tutulur.",
+      "Hesaplama: Pay ve payda gösterge kartındaki formüle göre sonuca çevrilir; ana ve alt gösterge hesapları aynı dönem verisiyle yapılır.",
+      "Analiz: Sonuç hedefle, önceki dönemle ve alt göstergelerle karşılaştırılır; en az gösterge kartındaki periyotta, ayrıca altı aylık ve yıllık bakışla değerlendirilir (Gİ.FR.02).",
+      "İyileştirme: Hedeften olumsuz sapma varsa kök neden analizi yapılır, iyileştirme faaliyeti sorumlu ve terminle planlanır; uygulama sonrası gösterge yeniden izlenerek etkisi değerlendirilir.",
+      "Paylaşım: Sonuç ve iyileştirme faaliyetleri ilgili çalışan, bölüm yöneticisi, kalite komisyonu ve üst yönetimle paylaşılır.",
+      "Ulusal sisteme giriş: Bakanlık göstergelerinin paydaya ve paya ilişkin verileri dönem bitimini izleyen ay içinde TÜR-GÖS'e girilir; hedef değerler sistemde belirlenen dönemde girilir ve güncellenir. INFLINE'a veri giren göstergeler için ayrıca TÜR-GÖS girişi yapılmaz.",
+      "Gözden geçirme: Gösterge listesi, kartlar ve hedefler yılda en az bir kez gözden geçirilir; aynı yöntem sürdürülürse dönemler karşılaştırılabilir."
+     ],
+     "sirali": true
+    },
+    {
+     "tip": "metin",
+     "baslik": "İlgili dokümanlar",
+     "maddeler": [
+      "Gİ.PL.01 Gösterge İzleme Planı; Gİ.FR.01 Gösterge Veri Toplama Formu; Gİ.FR.02 Gösterge Analiz ve İyileştirme Formu; Gİ.FR.03 Gösterge Kartı Formu; Gİ.LS.01 Gösterge Sorumluları Listesi"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "Gİ.PL.01",
+   "ad": "Gösterge İzleme Planı",
+   "birim": [
+    "kalite",
+    "yonetim"
+   ],
+   "doldur": "yillik",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Kalite yönetim direktörü / bölüm kalite sorumluları",
+   "amac": "Yıl boyunca izlenecek göstergeleri, sorumluları, veri kaynaklarını ve analiz dönemlerini bir arada gösterir.",
+   "dayanak": [
+    "GGİ01",
+    "GGİ02",
+    "GGİ04",
+    "GGİ05"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Plan bilgileri",
+     "alanlar": [
+      "Plan yılı",
+      "Hazırlayan",
+      "Üst yönetim onay tarihi|tarih"
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Planlama notları",
+     "maddeler": [
+      "Bakanlık göstergelerinin yanında hastanenin kendi belirlediği göstergeler de plana yazılır.",
+      "Hastanede olmayan hizmetin göstergesi (ör. diyaliz hizmeti yoksa diyaliz göstergeleri) plana alınmaz; gerekçesi 'Not' sütununa yazılır.",
+      "Veri girişi dönem bitimini izleyen ay içinde yapılır; güncel TÜR-GÖS tarih aralıkları için kalite biriminin duyurusuna bakılır.",
+      "3 aylık göstergelerde analiz her çeyrek sonunda, ayrıca altı aylık ve yıllık bakışla yapılır."
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Yıllık izleme planı",
+     "sutunlar": [
+      "Gösterge kodu",
+      "Gösterge adı",
+      "Bölüm",
+      "Veri kaynağı",
+      "Sorumlu",
+      "Periyot|secim:Aylık;3 aylık;6 aylık;Yıllık",
+      "Hedef",
+      "Not"
+     ],
+     "satir": 25
+    },
+    {
+     "tip": "tablo",
+     "baslik": "Dönem takvimi",
+     "sutunlar": [
+      "Veri dönemi",
+      "Veri toplama",
+      "Analiz ve veri girişi (dönem bitimini izleyen ay)"
+     ],
+     "satirlar": [
+      [
+       "Ocak-Mart",
+       "Nisan başına kadar",
+       "Nisan"
+      ],
+      [
+       "Nisan-Haziran",
+       "Temmuz başına kadar",
+       "Temmuz"
+      ],
+      [
+       "Temmuz-Eylül",
+       "Ekim başına kadar",
+       "Ekim"
+      ],
+      [
+       "Ekim-Aralık (ve yıllık)",
+       "Ocak başına kadar",
+       "Ocak"
+      ]
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Not",
+     "paragraf": [
+      "6 aylık ve yıllık göstergeler ilgili dönem sonunda aynı takvimle analiz edilir. Tarihler Bakanlık duyurusuna göre değişirse bu tablo güncellenir."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "Gİ.FR.01",
+   "ad": "Gösterge Veri Toplama Formu",
+   "birim": [
+    "*"
+   ],
+   "doldur": "aylik",
+   "takip": "3aylik",
+   "oncelik": 1,
+   "sorumlu": "Gösterge sorumlusu / bölüm kalite sorumlusu",
+   "amac": "Bir göstergenin pay ve payda verilerini aylık olarak aynı yöntemle kaydeder ve veri kalitesini denetler.",
+   "dayanak": [
+    "GGİ04",
+    "GGİ05"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Gösterge bilgileri",
+     "alanlar": [
+      "Gösterge kodu",
+      "Gösterge adı",
+      "Bölüm / birim|birim",
+      "Yıl",
+      "Veri kaynağı|secim:Bilgi yönetim sistemi;Bildirim kayıtları;Elle kayıt/form;Birim kayıtları;Diğer",
+      "Formu tutan"
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Nasıl doldurulur",
+     "maddeler": [
+      "Pay ve payda gösterge kartındaki tanıma göre sayılır; aynı olay ya da hasta iki kez yazılmaz.",
+      "Hesaplanan sonuç = pay ÷ payda × çarpan (kartta yazılı).",
+      "Kapsam dışı olduğu gösterge kartında yazan kayıtlar (ör. tatbikat, önceki dönem olayları) sayılmaz."
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Aylık veri kaydı",
+     "sutunlar": [
+      "Ay",
+      "Pay|sayi",
+      "Payda|sayi",
+      "Sonuç|sayi",
+      "Kapsam dışı bırakılan kayıt sayısı|sayi",
+      "Veriyi giren",
+      "Kontrol eden",
+      "Not"
+     ],
+     "satirlar": [
+      "Ocak",
+      "Şubat",
+      "Mart",
+      "Nisan",
+      "Mayıs",
+      "Haziran",
+      "Temmuz",
+      "Ağustos",
+      "Eylül",
+      "Ekim",
+      "Kasım",
+      "Aralık"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Veri kalitesi kontrolü",
+     "olcek": "evet",
+     "maddeler": [
+      "Veri, gösterge kartında yazılı kaynaktan alındı",
+      "Pay ve payda aynı dönemi ve aynı birimi kapsıyor",
+      "Aynı olay veya hasta iki kez sayılmadı",
+      "Kapsam dışı kayıtlar ayıklandı",
+      "Hesaplama gösterge kartındaki formüle uygun yapıldı",
+      "Veriler ikinci bir kişi tarafından örnekleme ile kontrol edildi",
+      "Eksik veya şüpheli kayıtlar düzeltildi ya da açıklandı"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Veriyi toplayan",
+      "Bölüm kalite sorumlusu"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "Gİ.FR.02",
+   "ad": "Gösterge Analiz ve İyileştirme Formu",
+   "birim": [
+    "*"
+   ],
+   "doldur": "3aylik",
+   "takip": "3aylik",
+   "oncelik": 1,
+   "sorumlu": "Gösterge sorumlusu / bölüm yöneticisi / kalite birimi",
+   "amac": "Gösterge sonucunu hedef ve önceki dönemle karşılaştırır, sapmanın nedenini bulur ve iyileştirme faaliyetini kaydeder.",
+   "dayanak": [
+    "GGİ05",
+    "GGİ06",
+    "GGİ07"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Gösterge ve dönem",
+     "alanlar": [
+      "Gösterge kodu",
+      "Gösterge adı",
+      "Bölüm / birim|birim",
+      "Yıl",
+      "Dönem|secim:Ocak-Mart;Nisan-Haziran;Temmuz-Eylül;Ekim-Aralık;6 aylık;Yıllık",
+      "Analizi yapan",
+      "Analiz tarihi|tarih"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Sonuç",
+     "alanlar": [
+      "Pay|sayi",
+      "Payda|sayi",
+      "Gösterge sonucu|sayi",
+      "Önceki dönem sonucu|sayi",
+      "Hedef değer|sayi",
+      "Hedefe ulaşıldı mı|secim:Evet;Hayır;Hedef belirlenmedi",
+      "Eğilim|secim:İyileşiyor;Sabit;Kötüleşiyor"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Alt gösterge sonuçları",
+     "sutunlar": [
+      "Alt gösterge",
+      "Pay|sayi",
+      "Payda|sayi",
+      "Sonuç|sayi",
+      "Önceki dönem|sayi",
+      "Yorum"
+     ],
+     "satir": 5
+    },
+    {
+     "tip": "alan",
+     "baslik": "Analiz",
+     "alanlar": [
+      "Sonucun yorumu (hedefe ulaşıldı/ulaşılamadı, eğilim)|uzun",
+      "Bildirime dayalı göstergede bildirim düzeyi ve kültürü hakkında not|uzun",
+      "Veri kalitesi sorunu var mı|secim:Hayır;Evet (açıklayınız)",
+      "Kök neden analizi (neden-sonuç, 5 neden vb.)|uzun",
+      "Kök nedenler|uzun"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "İyileştirme faaliyetleri",
+     "sutunlar": [
+      "Faaliyet",
+      "Sorumlu",
+      "Başlangıç|tarih",
+      "Termin|tarih",
+      "Durum|secim:Planlandı;Sürüyor;Tamamlandı;Gecikti",
+      "Sonuç / etkinlik"
+     ],
+     "satir": 6
+    },
+    {
+     "tip": "alan",
+     "baslik": "Paylaşım ve kayıt",
+     "alanlar": [
+      "Sonuç kimlerle paylaşıldı|coklu:İlgili çalışanlar;Bölüm yöneticisi;Kalite komisyonu;Enfeksiyon kontrol komitesi;Başhekimlik;Diğer",
+      "Paylaşım tarihi|tarih",
+      "DÖF gerekti mi / açıldı mı|secim:Gerekmedi;Evet, açıldı;Hayır",
+      "DÖF numarası",
+      "TÜR-GÖS veri girişi|secim:Yapıldı;Yapılacak;Gerekmiyor (INFLINE);Bakanlık göstergesi değil",
+      "Giriş tarihi|tarih"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Analizi yapan",
+      "Bölüm yöneticisi",
+      "Kalite yönetim direktörü"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "Gİ.FR.03",
+   "ad": "Gösterge Kartı Formu",
+   "birim": [
+    "kalite",
+    "*"
+   ],
+   "doldur": "olay",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Kalite yönetim birimi / bölüm kalite sorumlusu",
+   "amac": "Hastanenin kendi belirlediği göstergenin tanım, hesaplama, hedef ve sorumluluk bilgilerini tek kartta toplar.",
+   "dayanak": [
+    "GGİ02",
+    "GGİ03"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Kimlik",
+     "alanlar": [
+      "Gösterge kodu",
+      "Gösterge adı",
+      "Bölüm / birim|birim",
+      "Bakanlık göstergesi mi|secim:Evet;Hayır, hastane göstergesi",
+      "Kartı hazırlayan",
+      "Hazırlama tarihi|tarih",
+      "Revizyon tarihi|tarih"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Tanım ve amaç",
+     "alanlar": [
+      "Kısa tanım|uzun",
+      "Amaç|uzun",
+      "Göstergenin ölçtüğü süreç|uzun"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Hesaplama",
+     "alanlar": [
+      "Pay (neyin sayısı)|uzun",
+      "Payda (neyin sayısı)|uzun",
+      "Çarpan|secim:1;100 (%);1000 (‰);Diğer",
+      "Birim (%, dk, gün, adet vb.)",
+      "İyi sonuç yönü|secim:Düşük iyi;Yüksek iyi",
+      "Alt göstergeler ve hesapları|uzun",
+      "Kapsam dışı tutulacak durumlar|uzun"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "İzleme",
+     "alanlar": [
+      "Hedef değer ve dayanağı|uzun",
+      "Hedef değerin gözden geçirme tarihi|tarih",
+      "Veri kaynağı|secim:Bilgi yönetim sistemi;Bildirim kayıtları;Elle kayıt/form;Birim kayıtları;Diğer",
+      "Veri giriş (analiz) periyodu|secim:Aylık;3 aylık;6 aylık;Yıllık",
+      "Sonuçların paylaşılacağı kişi ve kurullar|uzun"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Sorumlular",
+     "alanlar": [
+      "Veriyi toplayan",
+      "Sonucu hesaplayan",
+      "Sonucu analiz eden",
+      "Verilerin izlenmesinden sorumlu bölüm kalite sorumlusu"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Açıklama",
+     "alanlar": [
+      "Dikkat edilecek özel durumlar|uzun"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Hazırlayan",
+      "Kalite yönetim direktörü"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "Gİ.LS.01",
+   "ad": "Gösterge Sorumluları Listesi",
+   "birim": [
+    "kalite",
+    "yonetim"
+   ],
+   "doldur": "yillik",
+   "takip": "yillik",
+   "oncelik": 2,
+   "sorumlu": "Kalite yönetim birimi",
+   "amac": "Her göstergenin veri, analiz ve iyileştirme sorumlularını ve eğitim durumlarını güncel tutar.",
+   "dayanak": [
+    "GGİ01"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Liste bilgileri",
+     "alanlar": [
+      "Yıl",
+      "Hazırlayan",
+      "Son güncelleme tarihi|tarih"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Gösterge sorumluları",
+     "sutunlar": [
+      "Bölüm / birim",
+      "Bölüm kalite sorumlusu",
+      "İzlenen gösterge kodları",
+      "Veri toplayan",
+      "Analizi yapan",
+      "Eğitim tarihi|tarih",
+      "Yedek sorumlu",
+      "Not"
+     ],
+     "satir": 20
+    },
+    {
+     "tip": "metin",
+     "baslik": "Not",
+     "paragraf": [
+      "Sorumlu değiştiğinde liste hemen güncellenir; yeni sorumluya gösterge izleme eğitimi verilir. Bölüm kalite sorumlularının görevleri ayrıca görev tanımlarında yer alır."
+     ]
+    }
+   ]
+  }
+ ],
+ "sks": {
+  "GGİ01": "Gösterge yönetimi süreci ve sorumluları",
+  "GGİ02": "İzlenecek göstergelerin belirlenmesi",
+  "GGİ03": "Gösterge kartlarının oluşturulması",
+  "GGİ04": "Gösterge veri toplama düzeni",
+  "GGİ05": "Gösterge verilerinin dönemsel analizi",
+  "GGİ06": "Analiz sonrası iyileştirme faaliyetleri",
+  "GGİ07": "Sonuçların Bakanlık sistemine girişi"
+ },
+ "kaynaklar": [
+  {
+   "ad": "SKS Hastane 6.1, Göstergelerin İzlenmesi (Gösterge Yönetimi) bölümü (GGİ01–GGİ07)",
+   "url": "",
+   "not": "Standart ve ölçüt içerikleri; yerel kaynak dosyasından okundu"
+  },
+  {
+   "ad": "Gösterge Yönetimi Rehberi 3.0 (Mayıs 2024), I. Bölüm: Gösterge İzlem Basamakları ve Gösterge Kartlarının Oluşturulması",
+   "url": "",
+   "not": "Süreç basamakları, kart asgari alanları, TÜR-GÖS veri giriş yöntemi, hedef değer ve analiz ilkeleri"
+  }
+ ]
+}

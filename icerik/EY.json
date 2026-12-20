@@ -1,0 +1,3773 @@
+{
+ "klasor": "EY",
+ "dokumanlar": [
+  {
+   "kod": "EY.PR.01",
+   "ad": "Eğitim Yönetimi Prosedürü",
+   "birim": [
+    "egitim",
+    "kalite",
+    "yonetim"
+   ],
+   "doldur": "yillik",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Eğitim birimi sorumlusu / eğitim komitesi başkanı",
+   "amac": "Hastanede çalışan, hasta ve hasta yakını eğitimlerinin ihtiyaçtan değerlendirmeye kadar planlı ve kayıtlı yürütülmesini güvenceye alır.",
+   "dayanak": [
+    "KEY01",
+    "KEY02",
+    "KEY03",
+    "KEY04",
+    "KEY05",
+    "KEY06"
+   ],
+   "mevzuat": [
+    "Yataklı Tedavi Kurumları Enfeksiyon Kontrol Yönetmeliği md. 6/1-c (personele hizmet içi eğitim)",
+    "6331 sayılı İş Sağlığı ve Güvenliği Kanunu md. 17 (çalışanların eğitimi)",
+    "Çalışanların İş Sağlığı ve Güvenliği Eğitimlerinin Usul ve Esasları Hakkında Yönetmelik md. 7, 8, 13, 14 (RG 02.04.2026/33212)"
+   ],
+   "bolumler": [
+    {
+     "tip": "metin",
+     "baslik": "Amaç",
+     "paragraf": [
+      "Hastane çalışanlarının, hastaların ve hasta yakınlarının eğitim ihtiyaçlarını belirlemek; bu ihtiyaca göre planlı, kayıtlı ve değerlendirilen eğitimler düzenlemek."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Kapsam",
+     "paragraf": [
+      "Hastanede görev yapan tüm kadrolu, sözleşmeli, işçi, firma ve stajyer personeli; hizmet alan hastaları ve yakınlarını kapsar. Uyum eğitimi, hizmet içi eğitim, uzaktan eğitim ve hasta eğitimini içerir."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Tanımlar",
+     "maddeler": [
+      "Genel uyum eğitimi: Göreve yeni başlayan herkese hastane geneli konularda verilen ilk eğitim.",
+      "Bölüm uyum eğitimi: Çalışanın göreve başladığı birimin işleyişine ve mesleğine özel verilen eğitim.",
+      "Hizmet içi eğitim (HİE): Yıllık plan kapsamında düzenlenen, konuya göre kısa süreli eğitimler.",
+      "Etkinlik: Eğitimin yapılıp yapılmadığı; etkililik: öğrenmenin ve iş başı davranışın değişip değişmediği."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Sorumlular",
+     "maddeler": [
+      "Eğitim birimi sorumlusu: Planı hazırlar, eğitimleri organize eder, kayıtları tutar, raporlar.",
+      "Eğitim komitesi: Planı onaylar, ihtiyaç analizini ve değerlendirme sonuçlarını görüşür.",
+      "Birim sorumluları: Birimin eğitim ihtiyacını bildirir, personelin eğitime katılımını sağlar, bölüm uyum eğitimini yaptırır.",
+      "Eğitici: Eğitim içeriğini hazırlar, uygular, test ve değerlendirme araçlarına katkı verir.",
+      "Başhekim / hastane yöneticisi: Plan ve kaynak onayını verir."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Faaliyet akışı",
+     "maddeler": [
+      "Her yıl Kasım ayında çalışan anketi (EY.FR.01), birim bildirimleri (EY.FR.02), olay bildirimleri, iç denetim bulguları ve gösterge sonuçları toplanarak eğitim ihtiyacı çıkarılır.",
+      "İhtiyaçlar mesleğe, birime ve genel konuya göre sınıflandırılır; öncelik sırasına konur.",
+      "Yıllık hizmet içi eğitim planı (EY.PL.01) hazırlanır: konu, hedef grup, süre, eğitici, yöntem, yer, materyal ve değerlendirme yöntemi yazılır.",
+      "Plan eğitim komitesinde görüşülür, yönetici onayından sonra tüm birimlere duyurulur.",
+      "Plan dışı eğitim eklenirse ya da tarih, eğitici, içerik, yöntem değişirse EY.FR.03 doldurulur; plan revizyon numarası artırılır, eski sürüm saklanır.",
+      "Eğitimden önce salon ve malzeme hazırlanır (EY.FR.24), duyuru yapılır (EY.FR.05).",
+      "Eğitim sırasında imza çizelgesi (EY.FR.04) imzalatılır; ön test uygulanır.",
+      "Eğitim sonunda son test ve değerlendirme anketi uygulanır (EY.FR.06, EY.FR.07).",
+      "Eğitimin hemen ardından gerçekleştirme raporu (EY.FR.09) yazılır; katılımcıların eğitim kartlarına (EY.FR.20) ve personel dosyasına işlenir.",
+      "Seçilen konularda, eğitimden sonra iş başında gözlem yapılır (EY.FR.08); sonuçlar talimata göre değerlendirilir (EY.TL.01).",
+      "Yeni başlayanlara genel uyum ve bölüm uyum eğitimi verilir (EY.FR.10–EY.FR.17); aylık takip çizelgesine (EY.FR.19) işlenir. Yasal iş sağlığı ve güvenliği eğitimleri bunlardan ayrı planlanır ve EY.LS.02 ile izlenir.",
+      "Hasta ve yakını eğitimleri EY.TL.02 ve EY.LS.04'e göre verilir ve kayda geçirilir.",
+      "Her üç ayda komite faaliyet izlem formu (EY.FR.21), yıl sonunda yıl sonu değerlendirme formu (EY.FR.25) hazırlanır; sonuçlar bir sonraki yılın planına yansıtılır."
+     ],
+     "sirali": true
+    },
+    {
+     "tip": "metin",
+     "baslik": "İlgili dokümanlar",
+     "maddeler": [
+      "EY.PL.01 Yıllık Hizmet İçi Eğitim Planı",
+      "EY.TL.01 Eğitim Etkinlik ve Etkililik Değerlendirme Talimatı",
+      "EY.TL.02 Hasta ve Yakını Eğitimi Talimatı",
+      "EY.LS.02 Zorunlu Eğitimler Takip Matrisi",
+      "EY.RH.01 Genel Uyum Eğitimi Rehberi"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EY.TL.01",
+   "ad": "Eğitim Etkinlik ve Etkililik Değerlendirme Talimatı",
+   "birim": [
+    "egitim",
+    "kalite"
+   ],
+   "doldur": "yillik",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Eğitim birimi sorumlusu",
+   "amac": "Verilen eğitimin yalnız yapıldığını değil, öğrenmeye ve iş başı davranışa dönüştüğünü ölçme yöntemini tanımlar.",
+   "dayanak": [
+    "KEY05"
+   ],
+   "bolumler": [
+    {
+     "tip": "metin",
+     "baslik": "Amaç",
+     "paragraf": [
+      "Her eğitimden sonra katılımcının tepkisini, öğrendiğini ve iş başında uyguladığını ölçmek."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Kapsam",
+     "paragraf": [
+      "Hizmet içi eğitimler ile genel ve bölüm uyum eğitimleri."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Sorumlular",
+     "maddeler": [
+      "Eğitici: Test sorularını hazırlar, sonuçları eğitim birimine teslim eder.",
+      "Eğitim birimi sorumlusu: Anket ve testleri uygular, sonuçları özetler, raporlar.",
+      "Birim sorumlusu: Eğitimden sonra iş başı gözlemine katkı verir, sonucu yazar."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Faaliyet akışı",
+     "maddeler": [
+      "Her eğitim için değerlendirme düzeyini planda belirle: 1. düzey (tepki: anket), 2. düzey (öğrenme: ön test–son test), 3. düzey (davranış: iş başı gözlem).",
+      "Tüm eğitimlere 1. düzey uygula: katılımcıya EY.FR.06 değerlendirme anketini ver, eğitimin bitiminde topla.",
+      "Konusu bilgi ağırlıklı olan eğitimlerde (hasta güvenliği, yangın, atık, el hijyeni gibi) 2. düzey uygula: eğitimden önce ön test, eğitimden hemen sonra son test yap. Soruları eğitim içeriğinden hazırla. Sonuçları EY.FR.07'ye işle.",
+      "Başarı eşiğini eğitim komitesi belirler. Eşiğin altında kalan katılımcıyı tekrar eğit; tekrar eğitimi kişi eğitim kartına yaz.",
+      "El hijyeni, kesici-delici alet kullanımı, KKD, temel yaşam desteği gibi uygulamaya dönük konularda 3. düzey uygula: eğitimden bir süre sonra çalışanı iş başında gözle ve EY.FR.08'i doldur. Gözlem zamanını ve örneklem büyüklüğünü komite kararıyla belirle.",
+      "Gözlemde uygulama yetersiz çıkarsa pekiştirme eğitimi planla; aynı konuda olay bildirimi sayısını da incele.",
+      "Her çeyrekte anket puanlarını, test farklarını ve gözlem sonuçlarını özetleyip komiteye sun (EY.FR.21).",
+      "Eğitimin işe yaramadığı görülürse içerik, eğitici, yöntem ya da süreyi değiştir; değişikliği EY.FR.03 ile plana işle."
+     ],
+     "sirali": true
+    },
+    {
+     "tip": "metin",
+     "baslik": "İlgili dokümanlar",
+     "maddeler": [
+      "EY.FR.06",
+      "EY.FR.07",
+      "EY.FR.08",
+      "EY.FR.21"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EY.TL.02",
+   "ad": "Hasta ve Yakını Eğitimi Talimatı",
+   "birim": [
+    "@hasta"
+   ],
+   "doldur": "yillik",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Birim sorumlu hemşiresi / hekim / diyetisyen / fizyoterapist",
+   "amac": "Hasta ve yakınlarına verilen eğitimin konu, kişi, yöntem ve kayıt kurallarını tek tipe bağlar.",
+   "dayanak": [
+    "KEY06"
+   ],
+   "bolumler": [
+    {
+     "tip": "metin",
+     "baslik": "Amaç",
+     "paragraf": [
+      "Hasta ve yakınlarının tedavi, bakım ve taburculuk sürecinde ihtiyaç duydukları bilgiyi anlayacakları biçimde edinmesini sağlamak."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Kapsam",
+     "paragraf": [
+      "Yatan hastalar, ayaktan tedavi gören hastalar ve bakım verecek yakınlar."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Sorumlular",
+     "maddeler": [
+      "Hasta bakımından sorumlu hemşire/ebe: Eğitimi verir, kaydeder.",
+      "Hekim: Hastalığın seyri ve tedavi konularında bilgi verir.",
+      "Diyetisyen, fizyoterapist, eczacı: Kendi alanındaki eğitimi verir.",
+      "Birim sorumlusu: Eğitimin yapılıp kaydedildiğini izler."
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Faaliyet akışı",
+     "maddeler": [
+      "Hasta kabulünde hastanın ve bakım verecek yakınının dili, okuryazarlığı, görme-işitme durumu, yaşı ve öğrenme isteğini değerlendir; eğitime engel durumu forma yaz.",
+      "Konuları EY.LS.04'teki listeye göre seç: kullanılacak ilaçlar, hastalığın seyri, düşmenin önlenmesi, bakım, cihaz kullanımı, el hijyeni, beslenme, hareket ve egzersiz, kontrol randevusu, taburculuk sonrası bakım.",
+      "Eğitimi sakin bir ortamda, anlaşılır dille ver. Gerektiğinde broşür, resim ya da gösterim kullan.",
+      "Eğitimi tek seferde yığma; hastanın durumuna göre bölerek ver.",
+      "Öğrendiğini doğrula: hastaya ya da yakınına anlatılanı kendi cümleleriyle tekrar ettir ya da uygulamayı gösterdir (anlat-göster-tekrar ettir).",
+      "Eksik kalan konuyu aynı gün ya da ertesi vardiya tekrar anlat.",
+      "Eğitimi EY.FR.22 formuna işle; form hasta dosyasında kalır. Birim, aylık çizelgeye (EY.FR.23) protokol numarası ve konuyla kayıt düşer.",
+      "Taburculukta kontrol branşı, tarih, evde dikkat edilecek durumlar ve acil başvuru gerektiren belirtileri yazılı olarak ver.",
+      "Kalite birimi çizelgeyi aylık izler; hastaya eğitim verilmeyen birimde sebebi araştırır."
+     ],
+     "sirali": true
+    },
+    {
+     "tip": "metin",
+     "baslik": "İlgili dokümanlar",
+     "maddeler": [
+      "EY.FR.22",
+      "EY.FR.23",
+      "EY.LS.04"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EY.PL.01",
+   "ad": "Yıllık Hizmet İçi Eğitim Planı",
+   "birim": [
+    "egitim",
+    "kalite",
+    "yonetim"
+   ],
+   "doldur": "yillik",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Eğitim birimi sorumlusu",
+   "amac": "Yıl içinde verilecek eğitimlerin konu, hedef grup, süre, eğitici ve yöntemini baştan belirleyerek planlı eğitim yapılmasını sağlar.",
+   "dayanak": [
+    "KEY02",
+    "KEY04"
+   ],
+   "yon": "yatay",
+   "mevzuat": [
+    "Yataklı Tedavi Kurumları Enfeksiyon Kontrol Yönetmeliği md. 6/1-c (personele hizmet içi eğitim)",
+    "Çalışanların İş Sağlığı ve Güvenliği Eğitimlerinin Usul ve Esasları Hakkında Yönetmelik md. 7, 8, 13, 14 (RG 02.04.2026/33212)"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Plan bilgileri",
+     "alanlar": [
+      "Plan yılı|sayi",
+      "Revizyon no|sayi",
+      "Hazırlanma tarihi|tarih",
+      "Komite onay tarihi|tarih"
+     ]
+    },
+    {
+     "tip": "tablo",
+     "baslik": "Yıllık eğitim planı (örnek satırlar; hastaneye göre sil, ekle, süreleri değiştir)",
+     "sutunlar": [
+      "Ay",
+      "Eğitim konusu",
+      "Hedef grup",
+      "Süre (saat)",
+      "Eğitici unvanı",
+      "Yöntem",
+      "Yer",
+      "Etkinlik değerlendirme yöntemi"
+     ],
+     "satirlar": [
+      [
+       "Ocak",
+       "Genel uyum eğitimi (yeni başlayanlar, aylık tekrar)",
+       "Yeni başlayan tüm personel",
+       "4",
+       "Eğitim sorumlusu, kalite birimi",
+       "Sınıf eğitimi, sunum",
+       "Eğitim salonu",
+       "Ön test–son test, anket"
+      ],
+      [
+       "Ocak",
+       "El hijyeni (5 endikasyon, el yıkama ve ovma tekniği)",
+       "Tüm sağlık çalışanları, temizlik personeli",
+       "1",
+       "Enfeksiyon kontrol hemşiresi",
+       "Uygulamalı gösterim",
+       "Birimlerde",
+       "Doğrudan gözlem (EY.FR.08), anket"
+      ],
+      [
+       "Şubat",
+       "İzolasyon önlemleri (standart ve bulaş yolu önlemleri)",
+       "Hekim, hemşire/ebe, temizlik personeli",
+       "1",
+       "Enfeksiyon kontrol hekimi / hemşiresi",
+       "Sunum, vaka tartışması",
+       "Eğitim salonu",
+       "Ön test–son test"
+      ],
+      [
+       "Şubat",
+       "Kişisel koruyucu donanım (KKD) giyme-çıkarma",
+       "Sağlık çalışanları, temizlik, laboratuvar",
+       "1",
+       "Enfeksiyon kontrol hemşiresi",
+       "Uygulamalı",
+       "Birimlerde",
+       "Gözlem, anket"
+      ],
+      [
+       "Mart",
+       "Kesici-delici alet yaralanmaları ve maruziyet sonrası izlem",
+       "Hemşire, hekim, laboratuvar, temizlik",
+       "1",
+       "Çalışan sağlığı hekimi / hemşiresi",
+       "Sunum, vaka",
+       "Eğitim salonu",
+       "Ön test–son test"
+      ],
+      [
+       "Mart",
+       "Hasta güvenliği (kimlik doğrulama, sözlü order, devir teslim)",
+       "Hekim, hemşire/ebe, teknik personel",
+       "1,5",
+       "Kalite birimi, hasta güvenliği sorumlusu",
+       "Sunum, vaka tartışması",
+       "Eğitim salonu",
+       "Ön test–son test, anket"
+      ],
+      [
+       "Nisan",
+       "İlaç güvenliği (yüksek riskli ilaç, ilaç hazırlama–uygulama, soğuk zincir)",
+       "Hemşire/ebe, hekim, eczane personeli",
+       "1,5",
+       "Eczacı, sorumlu hemşire",
+       "Sunum, uygulamalı",
+       "Eğitim salonu",
+       "Ön test–son test"
+      ],
+      [
+       "Nisan",
+       "Yangın güvenliği, söndürücü kullanımı ve tahliye",
+       "Tüm personel",
+       "2",
+       "İSG uzmanı, yangın sorumlusu",
+       "Sunum + uygulamalı tatbikat",
+       "Hastane bahçesi, birimler",
+       "Katılım, tatbikat değerlendirme"
+      ],
+      [
+       "Mayıs",
+       "El hijyeni günü etkinliği (5 Mayıs) ve uyum geri bildirimi",
+       "Tüm personel",
+       "1",
+       "Enfeksiyon kontrol komitesi",
+       "Etkinlik, geri bildirim",
+       "Hastane girişi, birimler",
+       "Uyum gözlem sonucu"
+      ],
+      [
+       "Mayıs",
+       "Tıbbi atık yönetimi ve atık ayrıştırma",
+       "Temizlik, hemşire/ebe, laboratuvar, hekim",
+       "1",
+       "Atık sorumlusu, çevre görevlisi",
+       "Sunum, uygulamalı",
+       "Eğitim salonu",
+       "Ön test–son test"
+      ],
+      [
+       "Haziran",
+       "Acil durum kodları: mavi, beyaz, pembe, kırmızı ve turuncu kod",
+       "Tüm personel",
+       "1",
+       "Acil durum sorumlusu, kalite birimi",
+       "Sunum, senaryo",
+       "Eğitim salonu",
+       "Test, kod tatbikatı"
+      ],
+      [
+       "Haziran",
+       "Temel yaşam desteği ve defibrilatör kullanımı",
+       "Hekim, hemşire/ebe, sağlık teknikeri",
+       "4",
+       "Temel yaşam desteği eğitici belgeli hekim/hemşire",
+       "Manken üzerinde uygulamalı",
+       "Eğitim salonu",
+       "Uygulama sınavı"
+      ],
+      [
+       "Temmuz",
+       "Hasta düşmelerinin önlenmesi",
+       "Hekim, hemşire/ebe, hastabakıcı",
+       "1",
+       "Sorumlu hemşire",
+       "Sunum, vaka",
+       "Birimlerde",
+       "Ön test–son test"
+      ],
+      [
+       "Temmuz",
+       "Basınç yarası riski ve önleme",
+       "Hemşire/ebe, hastabakıcı",
+       "1",
+       "Yara bakım hemşiresi",
+       "Uygulamalı",
+       "Servisler",
+       "Gözlem"
+      ],
+      [
+       "Ağustos",
+       "Radyasyon güvenliği ve korunma",
+       "Radyoloji personeli, ameliyathane ve ilgili hekim/hemşire",
+       "1,5",
+       "Radyasyondan korunma sorumlusu",
+       "Sunum",
+       "Radyoloji",
+       "Test"
+      ],
+      [
+       "Ağustos",
+       "Laboratuvar biyogüvenliği ve numune taşıma",
+       "Laboratuvar personeli, kan alma görevlileri",
+       "1",
+       "Laboratuvar sorumlusu",
+       "Sunum, uygulamalı",
+       "Laboratuvar",
+       "Test, gözlem"
+      ],
+      [
+       "Eylül",
+       "Hasta hakları, mahremiyet ve aydınlatılmış onam",
+       "Tüm sağlık ve idari personel",
+       "1",
+       "Hasta hakları birimi sorumlusu",
+       "Sunum, vaka",
+       "Eğitim salonu",
+       "Anket"
+      ],
+      [
+       "Eylül",
+       "Transfüzyon güvenliği",
+       "Hekim, hemşire/ebe, kan merkezi personeli",
+       "1",
+       "Transfüzyon sorumlusu hekim",
+       "Sunum, vaka",
+       "Eğitim salonu",
+       "Ön test–son test"
+      ],
+      [
+       "Ekim",
+       "İletişim becerileri ve zor hasta/yakın yönetimi",
+       "Hasta ile temas eden tüm personel",
+       "1,5",
+       "Psikolog/sosyal çalışmacı veya dış eğitimci",
+       "Rol oynama, vaka",
+       "Eğitim salonu",
+       "Anket, gözlem"
+      ],
+      [
+       "Ekim",
+       "Sağlıkta şiddet ve beyaz kod yönetimi",
+       "Acil, poliklinik, güvenlik, hemşire/hekim",
+       "1",
+       "Güvenlik sorumlusu, kalite birimi",
+       "Senaryo, tatbikat",
+       "Acil servis",
+       "Tatbikat değerlendirme"
+      ],
+      [
+       "Kasım",
+       "Kişisel verilerin korunması ve bilgi güvenliği",
+       "Tüm personel",
+       "1",
+       "Bilgi işlem sorumlusu, KVKK sorumlusu",
+       "Sunum, uzaktan",
+       "Eğitim salonu / EBYS",
+       "Çevrim içi test"
+      ],
+      [
+       "Kasım",
+       "Gelecek yıl eğitim ihtiyaç analizi anketinin uygulanması",
+       "Tüm personel",
+       "0,5",
+       "Eğitim sorumlusu",
+       "Anket",
+       "Birimlerde",
+       "Anket dönüş oranı"
+      ],
+      [
+       "Aralık",
+       "İş sağlığı ve güvenliği yıllık yenileme eğitimi (ergonomi, biyolojik riskler, risk değerlendirme)",
+       "Tüm personel",
+       "En az 8 ders saati (yıl içine bölünebilir)",
+       "İSG uzmanı, işyeri hekimi",
+       "Sunum, uygulamalı",
+       "Eğitim salonu",
+       "Test"
+      ],
+      [
+       "Aralık",
+       "Sağlıkta kalite standartları ve olay bildirim sistemi",
+       "Tüm personel",
+       "1",
+       "Kalite yönetim sorumlusu",
+       "Sunum, vaka",
+       "Eğitim salonu",
+       "Test, olay bildirim sayısı"
+      ],
+      [
+       "Yıl boyu",
+       "Birim bazlı SKS süreç eğitimleri (birim kalite sorumlusu tarafından)",
+       "Birim personeli",
+       "1 (her birimde)",
+       "Birim kalite sorumlusu",
+       "Birimde kısa eğitim",
+       "Birimlerde",
+       "Yoklama"
+      ],
+      [
+       "Yıl boyu",
+       "Bölüm uyum eğitimi (yeni başlayanlar)",
+       "Birime yeni gelen personel",
+       "Birime göre",
+       "Birim sorumlusu",
+       "İş başı gösterim",
+       "Birimlerde",
+       "Uyum formu (EY.FR.11–17)"
+      ],
+      [
+       "Yıl boyu",
+       "Yeni başlayanlara iş sağlığı ve güvenliği: işe başlama eğitimi (çalışmaya başlamadan) ve temel eğitim (ilk üç ay içinde)",
+       "Yeni başlayan tüm personel",
+       "2 saat + 16 ders saati",
+       "İSG uzmanı, işyeri hekimi",
+       "Yüz yüze, uygulamalı",
+       "Eğitim salonu, birim",
+       "Tutanak; temel eğitimde sınav"
+      ]
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Planın kullanımı",
+     "maddeler": [
+      "Tablo örnektir; iş sağlığı ve güvenliği satırlarındaki süreler çok tehlikeli sınıf için yönetmelikteki alt sınırdır, azaltılmaz. Öteki süreleri ve eğitici unvanlarını kendi hastanenizin personeline ve mevzuat gereklerine göre düzenleyin.",
+      "Her satır için eğitimin amacı, hedefi, içerik başlıkları ve gerekli materyal eğitim hazırlık notunda (sunum dosyası) yer almalıdır.",
+      "Eğitimin aşamaları varsa (temel / ileri, teorik / uygulamalı) ayrı satır olarak yazın.",
+      "Plan değişirse EY.FR.03 doldurulur; planın eski sürümü saklanır."
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Plana eklenen, tarihi değişen ya da iptal edilen eğitimler (revizyon özeti)",
+     "sutunlar": [
+      "Revizyon no",
+      "Tarih|tarih",
+      "Eğitim konusu",
+      "Değişiklik|secim:Eklendi;Tarih değişti;Eğitici değişti;İçerik değişti;İptal",
+      "Gerekçe",
+      "Paraf"
+     ],
+     "satir": 8
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Eğitim birimi sorumlusu",
+      "Eğitim komitesi başkanı",
+      "Başhekim / hastane yöneticisi"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EY.FR.01",
+   "ad": "Yıllık Eğitim İhtiyaç Analizi Anketi (Çalışan)",
+   "birim": [
+    "*"
+   ],
+   "doldur": "yillik",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Tüm çalışanlar (doldurur) / eğitim birimi sorumlusu (toplar)",
+   "amac": "Çalışanların hangi konularda eğitime ihtiyaç duyduğunu doğrudan kendilerinden öğrenerek yıllık planın temelini oluşturur.",
+   "dayanak": [
+    "KEY01"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Katılımcı bilgileri (ad yazmak isteğe bağlıdır)",
+     "alanlar": [
+      "Birim|birim",
+      "Unvan / meslek",
+      "Hizmet süresi|secim:1 yıldan az;1–5 yıl;6–10 yıl;10 yıldan fazla",
+      "Geçen yıl katıldığınız hizmet içi eğitim sayısı|sayi",
+      "Adı soyadı (isteğe bağlı)"
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Açıklama",
+     "paragraf": [
+      "Aşağıdaki her konu için ‘Bu konuda eğitim almaya ihtiyacım var’ ifadesine ne kadar katıldığınızı işaretleyiniz. Cevaplarınız yalnız eğitim planı için kullanılır."
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "A. Hasta güvenliği ve enfeksiyon",
+     "olcek": "anket5",
+     "maddeler": [
+      "El hijyeni konusunda eğitime ihtiyacım var",
+      "İzolasyon önlemleri konusunda eğitime ihtiyacım var",
+      "Kişisel koruyucu donanımı doğru kullanma konusunda eğitime ihtiyacım var",
+      "Kesici-delici alet yaralanmasından korunma ve yaralanmada izlenecek yol konusunda eğitime ihtiyacım var",
+      "Hasta kimliği doğrulama ve hasta güvenliği konusunda eğitime ihtiyacım var",
+      "İlaç güvenliği konusunda eğitime ihtiyacım var",
+      "Hasta düşmesi ve basınç yarasını önleme konusunda eğitime ihtiyacım var",
+      "Olay bildirim sistemini kullanma konusunda eğitime ihtiyacım var"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "B. Acil durum, iş güvenliği ve atık",
+     "olcek": "anket5",
+     "maddeler": [
+      "Yangın söndürücü kullanımı ve tahliye konusunda eğitime ihtiyacım var",
+      "Mavi, beyaz, pembe ve kırmızı kod uygulamaları konusunda eğitime ihtiyacım var",
+      "Temel yaşam desteği ve defibrilatör kullanımı konusunda eğitime ihtiyacım var",
+      "Tıbbi atık ayrıştırma konusunda eğitime ihtiyacım var",
+      "Çalışan sağlığı ve iş güvenliği konusunda eğitime ihtiyacım var",
+      "Radyasyondan korunma konusunda eğitime ihtiyacım var"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "C. İletişim, hak ve mesleki gelişim",
+     "olcek": "anket5",
+     "maddeler": [
+      "Hasta ve yakınlarıyla iletişim konusunda eğitime ihtiyacım var",
+      "Zor hasta ya da şiddet içeren davranışla baş etme konusunda eğitime ihtiyacım var",
+      "Hasta hakları ve mahremiyet konusunda eğitime ihtiyacım var",
+      "Kişisel verilerin korunması ve bilgi güvenliği konusunda eğitime ihtiyacım var",
+      "Hastane bilgi sistemini kullanma konusunda eğitime ihtiyacım var",
+      "Kendi mesleğime özgü yeni uygulama ve cihaz eğitimine ihtiyacım var",
+      "Hasta ve yakınına eğitim verme becerisi konusunda eğitime ihtiyacım var"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Tercihleriniz",
+     "alanlar": [
+      "Tercih ettiğiniz eğitim yöntemi|coklu:Sınıfta sunum;Birimde uygulamalı;Çevrim içi;Vaka tartışması;Simülasyon / manken",
+      "Uygun zaman|coklu:Mesai içi;Vardiya devir saati;Mesai sonrası;Hafta içi öğleden sonra",
+      "Eğitim süresi tercihi|secim:30 dakika;1 saat;2 saat;Yarım gün",
+      "Listede olmayan, eğitim almak istediğiniz konular|uzun",
+      "Bu konularda eğitici olabilirim|uzun"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EY.FR.02",
+   "ad": "Birim Eğitim İhtiyaç Bildirim Formu",
+   "birim": [
+    "*"
+   ],
+   "doldur": "yillik",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Birim sorumlusu",
+   "amac": "Birim sorumlusunun, kendi birimindeki olay, denetim ve yeni uygulamalara dayanarak istediği eğitimleri eğitim birimine bildirmesini sağlar.",
+   "dayanak": [
+    "KEY01"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Bildirim bilgileri",
+     "alanlar": [
+      "Birim|birim",
+      "Bildirim tarihi|tarih",
+      "Birimdeki toplam personel sayısı|sayi",
+      "Yıl içi yeni başlayan personel sayısı (tahmini)|sayi"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "İhtiyaç belirlemede incelenen kaynaklar",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Birimde son bir yılda bildirilen olaylar ve ramak kala olaylar incelendi",
+      "Birimin iç denetim ve kalite denetimi bulguları incelendi",
+      "Birimin gösterge sonuçları gözden geçirildi",
+      "Yeni cihaz, yeni uygulama ya da mevzuat değişikliği listelendi",
+      "Çalışanların kendi ifade ettiği ihtiyaçlar not edildi",
+      "Geçen yıl yapılan eğitimlerin yetersiz kaldığı konular belirlendi"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "İstenen eğitimler",
+     "sutunlar": [
+      "Eğitim konusu",
+      "Hedef personel (unvan)",
+      "Kişi sayısı|sayi",
+      "Gerekçe|secim:Yeni cihaz / süreç;Olay sonrası;Denetim bulgusu;Mevzuat değişikliği;Personel talebi",
+      "Öncelik|secim:Yüksek;Orta;Düşük",
+      "Tercih edilen ay"
+     ],
+     "satir": 8
+    },
+    {
+     "tip": "alan",
+     "baslik": "Eğitim birimi değerlendirmesi",
+     "alanlar": [
+      "Plana alındı mı|secim:Evet;Kısmen;Hayır",
+      "Plana alınmama gerekçesi",
+      "Değerlendiren tarih|tarih"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Birim sorumlusu",
+      "Eğitim birimi sorumlusu"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EY.FR.03",
+   "ad": "Eğitim Planı Revizyon ve Plan Dışı Eğitim Formu",
+   "birim": [
+    "egitim",
+    "kalite"
+   ],
+   "doldur": "olay",
+   "takip": "yok",
+   "oncelik": 1,
+   "sorumlu": "Eğitim birimi sorumlusu",
+   "amac": "Plan dışı eğitim eklenmesi ya da plandaki bir eğitimin değişmesi durumunda değişikliğin gerekçesiyle birlikte izlenebilir olmasını sağlar.",
+   "dayanak": [
+    "KEY02"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Revizyon bilgileri",
+     "alanlar": [
+      "Plan yılı|sayi",
+      "Önceki revizyon no|sayi",
+      "Yeni revizyon no|sayi",
+      "Revizyon tarihi|tarih"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Değişiklik",
+     "alanlar": [
+      "Değişiklik türü|coklu:Plan dışı yeni eğitim eklendi;Tarih değişti;Eğitici değişti;İçerik değişti;Yöntem değişti;Süre değişti;Hedef grup değişti;Eğitim iptal edildi",
+      "Eğitim konusu",
+      "Önceki durum|uzun",
+      "Yeni durum|uzun",
+      "Değişiklik gerekçesi|secim:Olay sonrası;Denetim bulgusu;Mevzuat değişikliği;Yeni cihaz / süreç;Eğitici bulunamadı;Salon / zaman uygunsuz;Diğer",
+      "Gerekçe ayrıntısı|uzun"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Revizyon sonrası kontrol",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Güncel plan tüm birimlere duyuruldu",
+      "Eski plan sürümü ‘geçersiz’ yazılarak arşivlendi",
+      "Plan revizyon özeti planın son sayfasına işlendi",
+      "Hedef gruptaki birim sorumluları bilgilendirildi",
+      "Eğitim komitesine bir sonraki toplantıda bilgi verilecek"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Eğitim birimi sorumlusu",
+      "Eğitim komitesi başkanı"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EY.FR.04",
+   "ad": "Eğitim Katılım (İmza) Çizelgesi",
+   "birim": [
+    "*"
+   ],
+   "doldur": "olay",
+   "takip": "aylik",
+   "oncelik": 1,
+   "sorumlu": "Eğitici / eğitim birimi sorumlusu",
+   "amac": "Eğitime kimlerin katıldığını imzayla kanıtlar ve kişi bazlı eğitim kayıtlarının dayanağını oluşturur.",
+   "dayanak": [
+    "KEY03",
+    "KEY04"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Eğitim bilgileri",
+     "alanlar": [
+      "Eğitim konusu",
+      "Tarih|tarih",
+      "Saat|saat",
+      "Yer",
+      "Eğitici adı soyadı ve unvanı",
+      "Eğitim süresi (dakika)|sayi",
+      "Eğitim türü|secim:Genel uyum;Bölüm uyum;Hizmet içi;Uygulamalı / tatbikat;Dış eğitim;Uzaktan eğitim",
+      "Plandaki eğitim mi|secim:Evet;Hayır, plan dışı"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Katılımcılar",
+     "sutunlar": [
+      "Adı soyadı",
+      "Unvan",
+      "Birim",
+      "İmza"
+     ],
+     "satir": 25
+    },
+    {
+     "tip": "alan",
+     "baslik": "Eğitim sonu",
+     "alanlar": [
+      "Davetli sayısı|sayi",
+      "Katılan sayısı|sayi",
+      "Ön test–son test yapıldı mı|secim:Evet;Hayır",
+      "Anket dağıtıldı mı|secim:Evet;Hayır"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Eğitici",
+      "Eğitim birimi sorumlusu"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EY.FR.05",
+   "ad": "Uzaktan Eğitim ve EBYS Duyuru Takip Çizelgesi",
+   "birim": [
+    "egitim",
+    "kalite"
+   ],
+   "doldur": "haftalik",
+   "takip": "aylik",
+   "oncelik": 1,
+   "sorumlu": "Eğitim birimi sorumlusu",
+   "amac": "Duyurusu EBYS, e-posta ya da uzaktan eğitim sistemiyle yapılan eğitimlerin kimlere ulaştığını ve kimlerin tamamladığını izler.",
+   "dayanak": [
+    "KEY04"
+   ],
+   "yon": "yatay",
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Dönem",
+     "alanlar": [
+      "Ay",
+      "Yıl|sayi"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Duyuru ve tamamlama kaydı",
+     "sutunlar": [
+      "Duyuru tarihi|tarih",
+      "Eğitim / duyuru konusu",
+      "Yayın yolu|secim:EBYS;Kurumsal e-posta;İntranet;Uzaktan eğitim sistemi;Birim panosu",
+      "Hedef kişi sayısı|sayi",
+      "Tamamlayan sayısı|sayi",
+      "Son tarih|tarih",
+      "Hatırlatma yapıldı mı|secim:Evet;Hayır",
+      "Tamamlamayan birimler / sonuç",
+      "Paraf"
+     ],
+     "satir": 18
+    }
+   ]
+  },
+  {
+   "kod": "EY.FR.06",
+   "ad": "Eğitim Değerlendirme Anketi",
+   "birim": [
+    "*"
+   ],
+   "doldur": "olay",
+   "takip": "3aylik",
+   "oncelik": 1,
+   "sorumlu": "Eğitime katılan çalışan (doldurur) / eğitim birimi sorumlusu (toplar)",
+   "amac": "Katılımcının eğitimin içerik, eğitici, ortam ve yarar yönünden görüşünü alarak eğitimleri geliştirir.",
+   "dayanak": [
+    "KEY05"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Eğitim bilgileri",
+     "alanlar": [
+      "Eğitim konusu",
+      "Tarih|tarih",
+      "Eğitici",
+      "Unvanınız (isteğe bağlı)",
+      "Birim|birim"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "İçerik",
+     "olcek": "anket5",
+     "maddeler": [
+      "Eğitimin amacı baştan açıkça anlatıldı",
+      "Eğitim konusu işimle ilgiliydi",
+      "Anlatılan bilgiler güncel ve doğruydu",
+      "Örnekler ve uygulamalar konuyu anlamamı kolaylaştırdı"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Eğitici",
+     "olcek": "anket5",
+     "maddeler": [
+      "Eğitici konuya hâkimdi",
+      "Eğitici anlaşılır bir dille anlattı",
+      "Eğitici soruları yanıtladı ve katılıma fırsat verdi",
+      "Eğitici zamanı iyi kullandı"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Ortam ve organizasyon",
+     "olcek": "anket5",
+     "maddeler": [
+      "Eğitim salonu temiz ve yeterince aydınlıktı",
+      "Ses ve görüntü araçları sorunsuz çalıştı",
+      "Eğitim saati bana uygundu",
+      "Eğitimin süresi konu için yeterliydi",
+      "Eğitim materyali (sunum, broşür) bana ulaştırıldı"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Yarar",
+     "olcek": "anket5",
+     "maddeler": [
+      "Bu eğitimle yeni bir şey öğrendim",
+      "Öğrendiklerimi işimde kullanabilirim",
+      "Bu eğitimi meslektaşlarıma da öneririm"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Görüşleriniz",
+     "alanlar": [
+      "Genel memnuniyetiniz|secim:Çok iyi;İyi;Orta;Zayıf;Çok zayıf",
+      "En çok yararlı bulduğunuz bölüm|uzun",
+      "Eksik bulduğunuz ya da geliştirilmesini istediğiniz yönler|uzun",
+      "İstediğiniz yeni eğitim konuları|uzun"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EY.FR.07",
+   "ad": "Ön Test–Son Test Sonuç Kayıt Formu",
+   "birim": [
+    "egitim",
+    "kalite"
+   ],
+   "doldur": "olay",
+   "takip": "3aylik",
+   "oncelik": 1,
+   "sorumlu": "Eğitici / eğitim birimi sorumlusu",
+   "amac": "Eğitim öncesi ve sonrası test puanlarını karşılaştırarak öğrenmenin gerçekleşip gerçekleşmediğini gösterir.",
+   "dayanak": [
+    "KEY05"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Eğitim bilgileri",
+     "alanlar": [
+      "Eğitim konusu",
+      "Tarih|tarih",
+      "Saat|saat",
+      "Yer",
+      "Eğitici adı soyadı ve unvanı",
+      "Test soru sayısı|sayi",
+      "Başarı eşiği (puan, komite kararı)|sayi",
+      "Kullanılan test formu kodu"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Katılımcı sonuçları",
+     "sutunlar": [
+      "Adı soyadı",
+      "Birim",
+      "Ön test puanı|sayi",
+      "Son test puanı|sayi",
+      "Fark (son − ön)|sayi",
+      "Sonuç|secim:Başarılı;Tekrar eğitim gerekli",
+      "Paraf"
+     ],
+     "satir": 20
+    },
+    {
+     "tip": "alan",
+     "baslik": "Özet",
+     "alanlar": [
+      "Katılımcı sayısı|sayi",
+      "Ön test ortalaması|sayi",
+      "Son test ortalaması|sayi",
+      "Başarılı kişi sayısı|sayi",
+      "Tekrar eğitim planlandı mı|secim:Evet;Hayır;Gerekmedi",
+      "Yorum|uzun"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Eğitici",
+      "Eğitim birimi sorumlusu"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EY.FR.08",
+   "ad": "Eğitimin Sahada Etkinliğini Değerlendirme Formu",
+   "birim": [
+    "*"
+   ],
+   "doldur": "olay",
+   "takip": "3aylik",
+   "oncelik": 2,
+   "sorumlu": "Birim sorumlusu / eğitim birimi sorumlusu / kalite birimi",
+   "amac": "Eğitim alan çalışanın öğrendiğini iş başında gerçekten uyguladığını gözlemle doğrular.",
+   "dayanak": [
+    "KEY05"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Gözlem bilgileri",
+     "alanlar": [
+      "Eğitim konusu",
+      "Eğitim tarihi|tarih",
+      "Gözlem tarihi|tarih",
+      "Eğitimden bu yana geçen süre (hafta)|sayi",
+      "Birim|birim",
+      "Gözlenen çalışanın unvanı",
+      "Gözlem yöntemi|coklu:Doğrudan gözlem;Kayıt incelemesi;Görüşme;Uygulama gösterimi"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "İş başı davranış",
+     "olcek": "evet",
+     "maddeler": [
+      "Çalışan eğitimde anlatılan uygulamayı iş başında doğru adımlarla yapıyor",
+      "Çalışan gerekli malzemeyi (antiseptik, KKD, form) eksiksiz kullanıyor",
+      "Çalışan uygulamayı hatırlatma almadan kendiliğinden yapıyor",
+      "Çalışan uygulamanın nedenini kendi sözleriyle açıklayabiliyor",
+      "Çalışan eğitimde öğrendiklerini meslektaşlarına doğru gösterebiliyor",
+      "Çalışan ilgili formu ya da kaydı eksiksiz dolduruyor"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Birim düzeyinde sonuç",
+     "olcek": "evet",
+     "maddeler": [
+      "Konuyla ilgili olay bildirimi eğitimden sonra artmadı",
+      "Konuyla ilgili denetim sonucu eğitimden önceye göre düzeldi",
+      "Birim sorumlusu eğitim sonrası davranışta olumlu değişiklik gözlediğini bildiriyor"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Sonuç",
+     "alanlar": [
+      "Genel değerlendirme|secim:Etkili;Kısmen etkili;Etkili değil",
+      "Tespit edilen eksik|uzun",
+      "Pekiştirme / tekrar eğitim gerekli mi|secim:Evet;Hayır",
+      "Planlanan tarih|tarih"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Gözlemci",
+      "Birim sorumlusu"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EY.FR.09",
+   "ad": "Eğitim Gerçekleştirme Raporu",
+   "birim": [
+    "egitim",
+    "kalite"
+   ],
+   "doldur": "olay",
+   "takip": "aylik",
+   "oncelik": 1,
+   "sorumlu": "Eğitim birimi sorumlusu",
+   "amac": "Her eğitimin ne zaman, kimlerle, hangi sonuçla yapıldığını tek sayfada özetler ve kanıt dosyasını tamamlar.",
+   "dayanak": [
+    "KEY04",
+    "KEY05"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Eğitim bilgileri",
+     "alanlar": [
+      "Eğitim konusu",
+      "Tarih|tarih",
+      "Saat|saat",
+      "Yer",
+      "Eğitici adı soyadı ve unvanı",
+      "Eğitim süresi (saat)|sayi",
+      "Eğitim türü|secim:Genel uyum;Bölüm uyum;Hizmet içi;Uygulamalı / tatbikat;Dış eğitim;Uzaktan eğitim",
+      "Planlanan tarih|tarih",
+      "Plana uygun yapıldı mı|secim:Evet;Hayır, tarih değişti;Plan dışı"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Katılım",
+     "alanlar": [
+      "Hedeflenen kişi sayısı|sayi",
+      "Katılan kişi sayısı|sayi",
+      "Katılım oranı (%)|sayi",
+      "Katılmayanlar için yapılacak|uzun"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Sonuçlar",
+     "alanlar": [
+      "Ön test ortalaması|sayi",
+      "Son test ortalaması|sayi",
+      "Anket genel memnuniyet|secim:Çok iyi;İyi;Orta;Zayıf",
+      "Eğitimde öne çıkan görüş ve öneriler|uzun",
+      "Tekrar eğitim ya da pekiştirme gerekli mi|secim:Evet;Hayır"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Kayıt ve arşiv kontrolü",
+     "olcek": "yapildi",
+     "maddeler": [
+      "İmza çizelgesi (EY.FR.04) arşive eklendi",
+      "Ön test ve son test sonuçları (EY.FR.07) işlendi",
+      "Değerlendirme anketleri toplandı ve özetlendi",
+      "Eğitim sunumu ve materyali EBYS ya da ortak klasöre yüklendi",
+      "Katılımcıların kişi bazlı eğitim kartlarına işlendi",
+      "Katılan her çalışanın personel dosyasındaki eğitim kaydı güncellendi"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Eğitici",
+      "Eğitim birimi sorumlusu"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EY.FR.10",
+   "ad": "Genel Uyum Eğitimi Kontrol Formu",
+   "birim": [
+    "*"
+   ],
+   "doldur": "olay",
+   "takip": "yok",
+   "oncelik": 1,
+   "sorumlu": "Genel uyum eğitimi sorumlusu / eğitim birimi sorumlusu",
+   "amac": "Göreve yeni başlayan her çalışana hastane geneli konuların eksiksiz anlatıldığını kayıt altına alır.",
+   "dayanak": [
+    "KEY03"
+   ],
+   "hasta": true,
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Çalışan bilgileri",
+     "alanlar": [
+      "Adı soyadı",
+      "Sicil / kimlik no",
+      "Unvan",
+      "Birim|birim",
+      "Göreve başlama tarihi|tarih",
+      "Eğitim tarihi|tarih",
+      "Eğiticinin adı ve unvanı",
+      "Meslek grubu|secim:Hekim;Hemşire / ebe;Sağlık teknikeri / teknisyen;Laboratuvar;Temizlik / hastabakıcı;İdari / sekreter;Güvenlik / işçi;Stajyer / öğrenci;Diğer"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "A. Kurum ve çalışma düzeni",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Hastanenin tanıtımı, organizasyon şeması ve birimler gösterildi",
+      "Misyon, vizyon ve değerler anlatıldı",
+      "Çalışma saatleri, nöbet-vardiya düzeni, izin ve devam kuralları anlatıldı",
+      "Üniforma, kimlik kartı ve görünüm kuralları anlatıldı",
+      "Etik davranış kuralları ve sosyal medya kullanımı anlatıldı",
+      "Dilek, öneri ve şikâyetin nasıl iletileceği anlatıldı",
+      "Hastane bilgi sistemine giriş, şifre güvenliği ve yetkiler anlatıldı"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "B. Kalite ve hasta güvenliği",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Sağlıkta kalite standartları ve kalite birimi tanıtıldı",
+      "Doküman sistemi (prosedür, talimat, form) ve nereden ulaşılacağı gösterildi",
+      "Hasta kimliği doğrulama kuralı anlatıldı",
+      "Olay ve ramak kala olay bildirim yolu gösterildi",
+      "Hasta hakları, mahremiyet ve aydınlatılmış onam anlatıldı",
+      "Kişisel verilerin ve sağlık verilerinin korunması anlatıldı",
+      "Acil bir durumda kimden yardım istenecek anlatıldı"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "C. Enfeksiyon ve çalışan sağlığı",
+     "olcek": "yapildi",
+     "maddeler": [
+      "El hijyeninin beş zamanı ve el hijyeni gösterimi yapıldı",
+      "Standart önlemler ve kişisel koruyucu donanım anlatıldı",
+      "Kesici-delici alet yaralanması ve maruziyette ilk yapılacaklar anlatıldı",
+      "Tıbbi atık, evsel atık ayrımı ve atık kutuları gösterildi",
+      "Aşı durumu ve çalışan sağlığı birimi bilgileri verildi",
+      "İş kazası ve meslek hastalığı bildirim yolu anlatıldı"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "D. Acil durum ve güvenlik",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Yangın alarmı, kırmızı kod ve tahliye yolları gösterildi",
+      "Yangın söndürücü ve yangın dolaplarının yeri gösterildi",
+      "Mavi, beyaz, pembe ve turuncu kodun ne olduğu ve görevi anlatıldı",
+      "Toplanma alanı gösterildi",
+      "Şiddet ve tehdit durumunda izlenecek yol anlatıldı"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Sonuç",
+     "alanlar": [
+      "Eğitim sonu test puanı (varsa)|sayi",
+      "Eğitimde eksik kalan konu|uzun",
+      "Tekrar edilecek konu ve tarih|uzun",
+      "Personel dosyasına işlendi|onay"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Eğitimi alan çalışan",
+      "Genel uyum eğitimi sorumlusu"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EY.FR.11",
+   "ad": "Bölüm Uyum Eğitimi Formu – Hemşire / Ebe",
+   "birim": [
+    "@hasta"
+   ],
+   "doldur": "olay",
+   "takip": "yok",
+   "oncelik": 1,
+   "sorumlu": "Birim sorumlu hemşiresi",
+   "amac": "Yeni başlayan hemşire ve ebeye çalışacağı birimin klinik uygulamalarının gösterildiğini kayıt altına alır.",
+   "dayanak": [
+    "KEY03"
+   ],
+   "hasta": true,
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Çalışan bilgileri",
+     "alanlar": [
+      "Adı soyadı",
+      "Sicil / kimlik no",
+      "Unvan",
+      "Birim|birim",
+      "Göreve başlama tarihi|tarih",
+      "Eğitim tarihi|tarih",
+      "Eğiticinin adı ve unvanı"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "A. Birim işleyişi",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Birimin fiziki yapısı, acil çıkışlar ve acil arabasının yeri gösterildi",
+      "Birimde çalışan personel ve görev dağılımı tanıtıldı",
+      "Vardiya devir teslim yöntemi (SBAR gibi) gösterildi",
+      "Hasta kabul, nakil, taburculuk ve ex işlemleri anlatıldı",
+      "Hasta bilgi sisteminde hemşire gözlem ve işlem kayıtlarının girişi gösterildi",
+      "Birimin kalite göstergeleri ve bildirim yükümlülükleri anlatıldı"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "B. Hasta bakımı ve güvenliği",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Hasta kimlik bilekliği ve iki tanımlayıcıyla kimlik doğrulama uygulaması gösterildi",
+      "Düşme riski ve basınç yarası riski değerlendirme formlarının doldurulması anlatıldı",
+      "Ağrı değerlendirme ve kayıt yöntemi anlatıldı",
+      "Vital bulguların ölçümü, kritik değerde kime haber verileceği anlatıldı",
+      "Hasta ve yakınına eğitim verme ve kaydetme (EY.FR.22) anlatıldı",
+      "Aydınlatılmış onam ve rıza formlarının kontrolü anlatıldı",
+      "Hasta mahremiyeti için perde, kapı ve bilgi paylaşımı kuralları anlatıldı"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "C. İlaç, kan ve cihaz",
+     "olcek": "yapildi",
+     "maddeler": [
+      "İlaç hazırlama ve uygulama doğruları gösterildi",
+      "Yüksek riskli ilaçların yeri ve çift kontrol kuralı gösterildi",
+      "Buzdolabı ısı izlemi ve soğuk zincir anlatıldı",
+      "Kan ürünü isteme, teslim alma ve hasta başı doğrulama anlatıldı",
+      "Acil arabası, defibrilatör ve oksijen sisteminin kontrolü gösterildi",
+      "Birimde kullanılan tıbbi cihazların kullanımı ve arıza bildirimi gösterildi"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "D. Enfeksiyon kontrolü",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Birimde el hijyeni malzemelerinin yeri gösterildi",
+      "İzolasyon odası ve izolasyon kartı uygulaması anlatıldı",
+      "Kesici-delici atık kutusu ve atık ayrıştırma düzeni gösterildi",
+      "Damar yolu ve idrar sondası bakım kuralları anlatıldı"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Sonuç",
+     "alanlar": [
+      "Eğitim sonu test puanı (varsa)|sayi",
+      "Eğitimde eksik kalan konu|uzun",
+      "Tekrar edilecek konu ve tarih|uzun",
+      "Personel dosyasına işlendi|onay"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Eğitimi alan çalışan",
+      "Eğitimi veren (birim sorumlusu)"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EY.FR.12",
+   "ad": "Bölüm Uyum Eğitimi Formu – Hekim",
+   "birim": [
+    "@hasta"
+   ],
+   "doldur": "olay",
+   "takip": "yok",
+   "oncelik": 1,
+   "sorumlu": "Başhekim yardımcısı / klinik sorumlusu hekim",
+   "amac": "Yeni başlayan hekime hasta bilgi sistemi, istem, onam, bildirim ve acil durum görevlerinin anlatıldığını kayıt altına alır.",
+   "dayanak": [
+    "KEY03"
+   ],
+   "hasta": true,
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Çalışan bilgileri",
+     "alanlar": [
+      "Adı soyadı",
+      "Sicil / kimlik no",
+      "Unvan",
+      "Birim|birim",
+      "Göreve başlama tarihi|tarih",
+      "Eğitim tarihi|tarih",
+      "Eğiticinin adı ve unvanı",
+      "Uzmanlık dalı"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "A. Birim ve sistem kullanımı",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Poliklinik, servis ve acil servis işleyişi ile nöbet düzeni anlatıldı",
+      "Hasta bilgi sisteminde muayene, reçete ve istem girişi gösterildi",
+      "E-imza ve sistem yetkileri anlatıldı",
+      "Konsültasyon isteme ve yanıtlama kuralları anlatıldı",
+      "Epikriz ve taburculuk kayıtlarının zamanında yazılması anlatıldı",
+      "Hasta dosyası ve kayıt tutma kuralları anlatıldı"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "B. Hasta güvenliği ve hak",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Hasta kimliği doğrulama ve işlem öncesi bekleme (time-out) uygulaması anlatıldı",
+      "Sözlü order alma, geri okuma ve imzalama kuralı anlatıldı",
+      "Aydınlatılmış onam alma, formların hasta dosyasına konması anlatıldı",
+      "Kritik laboratuvar ve görüntüleme sonucunun hekime bildirimi anlatıldı",
+      "Adli vaka, ölüm ve bildirimi zorunlu hastalık bildirimleri anlatıldı",
+      "İlaç advers etki ve tıbbi cihaz advers olay bildirimi anlatıldı"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "C. Enfeksiyon ve rasyonel uygulama",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Hastane enfeksiyonu şüphesinin enfeksiyon kontrol birimine bildirimi anlatıldı",
+      "Hastanenin antibiyotik kullanım rehberi ve izin kuralları anlatıldı",
+      "Tetkik ve görüntüleme isteminde gerekçe yazma kuralları anlatıldı",
+      "El hijyeni ve KKD uygulaması gösterildi"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "D. Acil durum görevleri",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Mavi kod çağrısında hekimin görevi ve ekibe katılma kuralı anlatıldı",
+      "Hastanede yangın ve tahliye durumunda hekimin görevi anlatıldı",
+      "Beyaz kod ve şiddet durumunda izlenecek yol anlatıldı"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Sonuç",
+     "alanlar": [
+      "Eğitim sonu test puanı (varsa)|sayi",
+      "Eğitimde eksik kalan konu|uzun",
+      "Tekrar edilecek konu ve tarih|uzun",
+      "Personel dosyasına işlendi|onay"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Eğitimi alan çalışan",
+      "Eğitimi veren (birim sorumlusu)"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EY.FR.13",
+   "ad": "Bölüm Uyum Eğitimi Formu – Temizlik / Hastabakıcı",
+   "birim": [
+    "temizlik",
+    "@yatak",
+    "@hasta"
+   ],
+   "doldur": "olay",
+   "takip": "yok",
+   "oncelik": 1,
+   "sorumlu": "Temizlik hizmetleri sorumlusu / birim sorumlu hemşiresi",
+   "amac": "Yeni başlayan temizlik görevlisi ve hastabakıcıya temizlik, dezenfeksiyon, atık ve hasta taşıma kurallarının gösterildiğini kayıt altına alır.",
+   "dayanak": [
+    "KEY03"
+   ],
+   "hasta": true,
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Çalışan bilgileri",
+     "alanlar": [
+      "Adı soyadı",
+      "Sicil / kimlik no",
+      "Unvan",
+      "Birim|birim",
+      "Göreve başlama tarihi|tarih",
+      "Eğitim tarihi|tarih",
+      "Eğiticinin adı ve unvanı"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "A. Temizlik ve dezenfeksiyon",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Temizlik çizelgesinin (günlük, haftalık) nasıl işaretleneceği gösterildi",
+      "Renk kodlu bez ve mop kullanımı ve hangi alanda hangisinin kullanılacağı gösterildi",
+      "Temizlik ve dezenfektan maddesinin seyreltme oranının üretici talimatına göre hazırlanması gösterildi",
+      "Temizlikte temizden kirliye ve yukarıdan aşağıya sıra kuralı gösterildi",
+      "Hasta odası, tuvalet ve ortak alan temizliğinin farkı anlatıldı",
+      "Kan ve vücut sıvısı döküldüğünde temizlik adımları gösterildi",
+      "İzolasyon odası temizliğinin özel kuralları anlatıldı",
+      "Temizlik malzemesinin yıkanması, kurutulması ve saklanması gösterildi"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "B. Koruyucu donanım ve atık",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Eldiven, önlük, maske ve gözlüğün giyilme-çıkarılma sırası gösterildi",
+      "El hijyeni ve el yıkama tekniği gösterildi",
+      "Tıbbi atık, evsel atık ve geri dönüşüm kutularının farkı anlatıldı",
+      "Atık torbasının ¾ oranında doldurulup bağlanması gösterildi",
+      "Atığın iç taşıma ve geçici depoya teslim yolu gösterildi",
+      "Kesici-delici atık kutusuna elle dokunulmaması ve yaralanmada yapılacaklar anlatıldı",
+      "Kimyasal madde kullanımı ve güvenlik bilgi formunun yeri gösterildi"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "C. Hasta taşıma ve güvenlik",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Hasta nakli sırasında kimlik doğrulama ve yetkili personele teslim anlatıldı",
+      "Sedye ve tekerlekli sandalye kullanımı ve kilit kontrolü gösterildi",
+      "Doğru kaldırma ve ergonomi kuralları gösterildi",
+      "Islak zeminde uyarı levhası kullanımı anlatıldı",
+      "Çamaşırın kirli-temiz ayrımı ve taşınması anlatıldı",
+      "Hasta mahremiyeti ve hasta bilgisini paylaşmama kuralı anlatıldı"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Sonuç",
+     "alanlar": [
+      "Eğitim sonu test puanı (varsa)|sayi",
+      "Eğitimde eksik kalan konu|uzun",
+      "Tekrar edilecek konu ve tarih|uzun",
+      "Personel dosyasına işlendi|onay"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Eğitimi alan çalışan",
+      "Eğitimi veren (birim sorumlusu)"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EY.FR.14",
+   "ad": "Bölüm Uyum Eğitimi Formu – Laboratuvar",
+   "birim": [
+    "@lab"
+   ],
+   "doldur": "olay",
+   "takip": "yok",
+   "oncelik": 1,
+   "sorumlu": "Laboratuvar sorumlusu",
+   "amac": "Yeni başlayan laboratuvar personeline numune, cihaz, biyogüvenlik ve kalite kontrol uygulamalarının gösterildiğini kayıt altına alır.",
+   "dayanak": [
+    "KEY03"
+   ],
+   "hasta": true,
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Çalışan bilgileri",
+     "alanlar": [
+      "Adı soyadı",
+      "Sicil / kimlik no",
+      "Unvan",
+      "Birim|birim",
+      "Göreve başlama tarihi|tarih",
+      "Eğitim tarihi|tarih",
+      "Eğiticinin adı ve unvanı"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "A. Numune ve kayıt",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Numune kabul ve numune ret ölçütleri anlatıldı",
+      "Numunenin etiketlenmesi, barkod ve hasta kimliği eşleştirmesi gösterildi",
+      "Kan alma sırası ve tüp çeşitleri gösterildi",
+      "Numune taşıma, saklama ve süre kuralları anlatıldı",
+      "Laboratuvar bilgi sisteminde sonuç girişi ve onay adımları gösterildi",
+      "Kritik değer bulunduğunda hekime bildirim ve kayıt yöntemi anlatıldı"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "B. Cihaz ve kalite kontrol",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Cihazların günlük başlangıç bakımı ve kontrolü gösterildi",
+      "İç kalite kontrol çalıştırma ve değerlendirme kuralları gösterildi",
+      "Kalite kontrol sınır dışı çıktığında yapılacaklar anlatıldı",
+      "Cihaz arıza ve yedek yöntem uygulaması anlatıldı",
+      "Reaktif ve kit saklama, son kullanma tarihi ve ısı izlemi gösterildi"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "C. Biyogüvenlik ve atık",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Laboratuvar önlüğü, eldiven ve gözlük kullanımı gösterildi",
+      "Biyogüvenlik kabini kullanımı ve temizliği gösterildi",
+      "Numune dökülmesi ve kırılması durumunda yapılacaklar gösterildi",
+      "Göz duşu ve acil duş yerleri ile kullanımı gösterildi",
+      "İğne ve kesici alet yaralanmasında yapılacaklar anlatıldı",
+      "Laboratuvar atıklarının ayrıştırılması ve atık odasına taşınması gösterildi",
+      "Kimyasal maddelerin saklanması ve güvenlik bilgi formu gösterildi"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Sonuç",
+     "alanlar": [
+      "Eğitim sonu test puanı (varsa)|sayi",
+      "Eğitimde eksik kalan konu|uzun",
+      "Tekrar edilecek konu ve tarih|uzun",
+      "Personel dosyasına işlendi|onay"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Eğitimi alan çalışan",
+      "Eğitimi veren (birim sorumlusu)"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EY.FR.15",
+   "ad": "Bölüm Uyum Eğitimi Formu – Radyoloji",
+   "birim": [
+    "radyoloji"
+   ],
+   "doldur": "olay",
+   "takip": "yok",
+   "oncelik": 1,
+   "sorumlu": "Radyoloji sorumlusu / radyasyondan korunma sorumlusu",
+   "amac": "Yeni başlayan radyoloji personeline hasta kimliği, çekim güvenliği, radyasyondan korunma ve cihaz kurallarının anlatıldığını kayıt altına alır.",
+   "dayanak": [
+    "KEY03"
+   ],
+   "hasta": true,
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Çalışan bilgileri",
+     "alanlar": [
+      "Adı soyadı",
+      "Sicil / kimlik no",
+      "Unvan",
+      "Birim|birim",
+      "Göreve başlama tarihi|tarih",
+      "Eğitim tarihi|tarih",
+      "Eğiticinin adı ve unvanı"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "A. Hasta ve çekim güvenliği",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Hasta kimliği doğrulama ve istem kontrolü gösterildi",
+      "Doğru taraf ve doğru bölge işaretlemesi uygulaması anlatıldı",
+      "Gebelik sorgulaması ve gebe hastada çekim kararı kuralı anlatıldı",
+      "Çocuk ve yaşlı hastada pozisyon verme ve eşlik eden kuralları gösterildi",
+      "Kontrast madde öncesi alerji ve böbrek bilgisi sorgusu anlatıldı",
+      "Kontrast madde reaksiyonu ve ekstravazasyonda yapılacaklar anlatıldı",
+      "Hasta mahremiyeti ve soyunma alanı kuralları anlatıldı"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "B. Radyasyondan korunma",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Kişisel dozimetrenin takılması ve değişim takvimi anlatıldı",
+      "Kurşun önlük, tiroid koruyucu ve paravanın kullanımı gösterildi",
+      "Çekim sırasında mesafe, süre ve zırhlama ilkesi anlatıldı",
+      "Çekim odası uyarı ışığı ve kapı kontrolü gösterildi",
+      "Radyasyondan korunma sorumlusuna ulaşma ve olay bildirimi anlatıldı",
+      "Çekim parametrelerinin gereksiz tekrar çekimi önleyecek biçimde kullanımı anlatıldı"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "C. Cihaz ve görüntü yönetimi",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Cihazların günlük kontrolü ve arıza bildirimi gösterildi",
+      "Manyetik rezonans odasında metal ve implant güvenliği anlatıldı",
+      "Görüntü arşivleme sistemine görüntü aktarımı ve raporun hekime iletilmesi gösterildi",
+      "Kritik görüntüleme bulgusunun hekime bildirimi anlatıldı",
+      "El hijyeni ve cihaz yüzey temizliği gösterildi"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Sonuç",
+     "alanlar": [
+      "Eğitim sonu test puanı (varsa)|sayi",
+      "Eğitimde eksik kalan konu|uzun",
+      "Tekrar edilecek konu ve tarih|uzun",
+      "Personel dosyasına işlendi|onay"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Eğitimi alan çalışan",
+      "Eğitimi veren (birim sorumlusu)"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EY.FR.16",
+   "ad": "Bölüm Uyum Eğitimi Formu – İdari Personel / Sekreter",
+   "birim": [
+    "@idari",
+    "arsiv",
+    "pol"
+   ],
+   "doldur": "olay",
+   "takip": "yok",
+   "oncelik": 1,
+   "sorumlu": "İdari birim sorumlusu / sekreter sorumlusu",
+   "amac": "Yeni başlayan idari personel ve sekretere hasta kayıt, kişisel veri, iletişim ve acil durum görevlerinin anlatıldığını kayıt altına alır.",
+   "dayanak": [
+    "KEY03"
+   ],
+   "hasta": true,
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Çalışan bilgileri",
+     "alanlar": [
+      "Adı soyadı",
+      "Sicil / kimlik no",
+      "Unvan",
+      "Birim|birim",
+      "Göreve başlama tarihi|tarih",
+      "Eğitim tarihi|tarih",
+      "Eğiticinin adı ve unvanı"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "A. Kayıt ve işleyiş",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Hasta kayıt, kabul ve randevu işlemlerinin sistemdeki adımları gösterildi",
+      "Kimlik doğrulama ve doğru hasta kaydı oluşturma anlatıldı",
+      "Hastaya ve yakınına yönlendirme yapılan bölümler ve yollar gösterildi",
+      "Evrak, yazışma ve dosyalama düzeni gösterildi",
+      "Arşive evrak teslim ve arşivden dosya isteme kuralları anlatıldı",
+      "Telefon karşılama ve hastane iç numaraları anlatıldı"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "B. Kişisel veri ve mahremiyet",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Hasta bilgilerinin telefonda ve yüz yüze kimlere verilebileceği anlatıldı",
+      "Ekran, kâğıt ve dosyaların başkalarının görmeyeceği biçimde tutulması anlatıldı",
+      "Şifre güvenliği ve sistemden çıkış kuralı anlatıldı",
+      "Hasta bilgisinin sosyal medya ve mesaj uygulamalarında paylaşılmayacağı anlatıldı",
+      "Hasta dosyası kopyası ve bilgi talebi için yetkili yol anlatıldı"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "C. İletişim ve acil durum",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Öfkeli ya da şikâyetçi hastaya yaklaşım ve yönlendirme yolu anlatıldı",
+      "Engelli, yaşlı ve gebe hastaya öncelik kuralları anlatıldı",
+      "Dilek ve şikâyet birimine yönlendirme anlatıldı",
+      "Yangın, deprem ve tahliyede idari personelin görevi gösterildi",
+      "Beyaz kod ve güvenlik çağırma yöntemi anlatıldı",
+      "Mavi kod durumunda yardım çağırma ve alanı boşaltma anlatıldı"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Sonuç",
+     "alanlar": [
+      "Eğitim sonu test puanı (varsa)|sayi",
+      "Eğitimde eksik kalan konu|uzun",
+      "Tekrar edilecek konu ve tarih|uzun",
+      "Personel dosyasına işlendi|onay"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Eğitimi alan çalışan",
+      "Eğitimi veren (birim sorumlusu)"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EY.FR.17",
+   "ad": "Bölüm Uyum Eğitimi Formu – Sürekli İşçi / Güvenlik",
+   "birim": [
+    "guvenlik",
+    "teknik",
+    "camasir",
+    "mutfak",
+    "depo"
+   ],
+   "doldur": "olay",
+   "takip": "yok",
+   "oncelik": 1,
+   "sorumlu": "Güvenlik amiri / ilgili birim sorumlusu",
+   "amac": "Yeni başlayan sürekli işçi ve güvenlik görevlisine görev alanı, iş güvenliği, acil durum ve ziyaretçi kurallarının anlatıldığını kayıt altına alır.",
+   "dayanak": [
+    "KEY03"
+   ],
+   "hasta": true,
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Çalışan bilgileri",
+     "alanlar": [
+      "Adı soyadı",
+      "Sicil / kimlik no",
+      "Unvan",
+      "Birim|birim",
+      "Göreve başlama tarihi|tarih",
+      "Eğitim tarihi|tarih",
+      "Eğiticinin adı ve unvanı"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "A. Ortak konular",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Görev tanımı ve çalışma alanı gösterildi",
+      "Hastane içinde hasta ve yakınına davranış ve mahremiyet kuralları anlatıldı",
+      "Kişisel koruyucu donanımın ne zaman ve nasıl kullanılacağı gösterildi",
+      "İş kazası ve ramak kala olay bildirim yolu anlatıldı",
+      "El hijyeni ve enfeksiyon bulaşma yolları kısaca anlatıldı",
+      "Atıkların ayrı toplanması ve tıbbi atığa dokunmama kuralı anlatıldı"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "B. Güvenlik görevlisi",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Ziyaretçi ve refakatçi kuralları, giriş-çıkış denetimi anlatıldı",
+      "Beyaz kod çağrısında olay yerine ulaşma ve müdahale sınırı anlatıldı",
+      "Pembe kod (bebek ya da çocuk kaybı) durumunda kapıları kontrol etme görevi anlatıldı",
+      "Kırmızı kod ve tahliyede güvenlik görevlisinin görevi anlatıldı",
+      "Kamera izleme ve görüntü kaydının gizliliği anlatıldı",
+      "Adli olay, silahlı ya da zorlu kişiyle karşılaşmada izlenecek yol anlatıldı",
+      "Otopark, ambulans yolu ve acil giriş düzenlemesi gösterildi"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "C. Teknik, mutfak, çamaşırhane ve depo işçisi",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Makine ve cihaz kullanımında koruyucu ve kilitleme kuralları gösterildi",
+      "Yangın söndürücü ve yangın dolabının yerleri gösterildi",
+      "Mutfakta kişisel hijyen ve çapraz bulaşmayı önleme kuralları anlatıldı",
+      "Çamaşırhanede kirli ve temiz alan ayrımı gösterildi",
+      "Depoda yük kaldırma, istifleme ve kimyasal saklama kuralları anlatıldı",
+      "Yüksekte ve kapalı alanda çalışma izin kuralı anlatıldı"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Sonuç",
+     "alanlar": [
+      "Eğitim sonu test puanı (varsa)|sayi",
+      "Eğitimde eksik kalan konu|uzun",
+      "Tekrar edilecek konu ve tarih|uzun",
+      "Personel dosyasına işlendi|onay"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Eğitimi alan çalışan",
+      "Eğitimi veren (birim sorumlusu)"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EY.FR.18",
+   "ad": "Öğrenci / Stajyer Uyum ve Takip Formu",
+   "birim": [
+    "*"
+   ],
+   "doldur": "olay",
+   "takip": "yok",
+   "oncelik": 1,
+   "sorumlu": "Eğitim birimi sorumlusu / birim sorumlusu (stajyer sorumlusu)",
+   "amac": "Hastanede staj yapan öğrencinin uyum eğitimini, yetki sınırını ve staj boyunca devamını izler.",
+   "dayanak": [
+    "KEY03"
+   ],
+   "hasta": true,
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Öğrenci bilgileri",
+     "alanlar": [
+      "Adı soyadı",
+      "Okul ve bölüm",
+      "Sınıf / dönem",
+      "Staj birimi|birim",
+      "Staj başlangıç tarihi|tarih",
+      "Staj bitiş tarihi|tarih",
+      "Sorumlu personel (stajyer sorumlusu)",
+      "Okul sorumlusu öğretim elemanı"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Uyum eğitimi",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Hastane ve birim tanıtıldı, çalışma düzeni anlatıldı",
+      "Öğrencinin yapabileceği ve yapamayacağı uygulamalar yazılı olarak anlatıldı",
+      "Öğrenci kimlik kartı ve önlük kurallarına uygunluk kontrol edildi",
+      "El hijyeni ve KKD kullanımı gösterildi",
+      "Hasta mahremiyeti ve kişisel verilerin korunması anlatıldı",
+      "Kesici-delici yaralanması ve kaza bildirimi anlatıldı",
+      "Yangın, acil durum kodları ve tahliye anlatıldı",
+      "Öğrencinin aşı durumu sorgulandı ve kayda alındı",
+      "Gizlilik ve kurallara uyum taahhüdü imzalatıldı"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Staj gün takibi",
+     "sutunlar": [
+      "Tarih|tarih",
+      "Birim / vardiya",
+      "Yapılan uygulamalar",
+      "Devam|secim:Geldi;Gelmedi;Mazeretli",
+      "Sorumlu personel paraf"
+     ],
+     "satir": 15
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Staj sonu değerlendirme",
+     "olcek": "uygun",
+     "maddeler": [
+      "Öğrenci devam kurallarına uydu",
+      "Öğrenci el hijyeni ve KKD kurallarına uydu",
+      "Öğrenci yetki sınırı içinde çalıştı",
+      "Öğrenci hasta mahremiyetine özen gösterdi",
+      "Öğrenci ekiple uyumlu çalıştı",
+      "Öğrenci verilen görevleri zamanında yaptı"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Genel değerlendirme",
+     "alanlar": [
+      "Genel kanaat|secim:Çok iyi;İyi;Orta;Yetersiz",
+      "Görüş ve öneriler|uzun",
+      "Staj sonu form okula iletildi|onay"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Öğrenci",
+      "Stajyer sorumlusu personel",
+      "Eğitim birimi sorumlusu"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EY.FR.19",
+   "ad": "Uyum Eğitimi ve Stajyer Takip Çizelgesi",
+   "birim": [
+    "egitim",
+    "kalite",
+    "ik"
+   ],
+   "doldur": "aylik",
+   "takip": "aylik",
+   "oncelik": 1,
+   "sorumlu": "Eğitim birimi sorumlusu",
+   "amac": "Ay içinde göreve başlayan ve staja gelen kişilerin uyum eğitimlerinin zamanında yapıldığını tek çizelgeden izler.",
+   "dayanak": [
+    "KEY03"
+   ],
+   "yon": "yatay",
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Dönem",
+     "alanlar": [
+      "Ay",
+      "Yıl|sayi",
+      "Ay içinde göreve başlayan toplam kişi|sayi",
+      "Genel uyum eğitimi alan kişi|sayi",
+      "Bölüm uyum eğitimi alan kişi|sayi"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Yeni başlayan personel ve stajyer takibi",
+     "sutunlar": [
+      "Adı soyadı",
+      "Unvan / öğrenci",
+      "Birim",
+      "Başlama tarihi|tarih",
+      "Genel uyum tarihi|tarih",
+      "Bölüm uyum tarihi|tarih",
+      "İSG işe başlama eğitimi|tarih",
+      "Test puanı|sayi",
+      "Personel dosyasına işlendi|secim:Evet;Hayır",
+      "Paraf"
+     ],
+     "satir": 20
+    }
+   ]
+  },
+  {
+   "kod": "EY.FR.20",
+   "ad": "Kişi Bazlı Eğitim Kartı",
+   "birim": [
+    "*"
+   ],
+   "doldur": "olay",
+   "takip": "yok",
+   "oncelik": 1,
+   "sorumlu": "Eğitim birimi sorumlusu",
+   "amac": "Her çalışanın aldığı bütün eğitimleri tek kartta toplar; personel dosyasındaki eğitim kaydını oluşturur.",
+   "dayanak": [
+    "KEY03",
+    "KEY04"
+   ],
+   "yon": "yatay",
+   "hasta": true,
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Çalışan bilgileri",
+     "alanlar": [
+      "Adı soyadı",
+      "Sicil / kimlik no",
+      "Unvan",
+      "Birim|birim",
+      "Göreve başlama tarihi|tarih",
+      "Kart yılı|sayi"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Alınan eğitimler",
+     "sutunlar": [
+      "Tarih|tarih",
+      "Eğitim konusu",
+      "Türü|secim:Genel uyum;Bölüm uyum;Hizmet içi;Dış eğitim;Uzaktan",
+      "Süre (saat)|sayi",
+      "Eğitici / kurum",
+      "Ön test|sayi",
+      "Son test|sayi",
+      "Belge no",
+      "Eğitim birimi paraf"
+     ],
+     "satir": 22
+    },
+    {
+     "tip": "alan",
+     "baslik": "Yıl sonu özeti",
+     "alanlar": [
+      "Yıl içinde alınan toplam eğitim (saat)|sayi",
+      "Zorunlu eğitimlerden eksik olan|uzun",
+      "Tamamlanma tarihi|tarih"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Çalışan",
+      "Eğitim birimi sorumlusu"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EY.FR.21",
+   "ad": "Eğitim Komitesi Faaliyet İzlem Formu",
+   "birim": [
+    "egitim",
+    "kalite",
+    "yonetim"
+   ],
+   "doldur": "3aylik",
+   "takip": "3aylik",
+   "oncelik": 1,
+   "sorumlu": "Eğitim komitesi başkanı / eğitim birimi sorumlusu",
+   "amac": "Eğitim komitesinin her çeyrekte plan gerçekleşmesini, değerlendirme sonuçlarını ve kararlarını izlemesini sağlar.",
+   "dayanak": [
+    "KEY02",
+    "KEY04",
+    "KEY05"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Toplantı bilgileri",
+     "alanlar": [
+      "Dönem|secim:1. çeyrek;2. çeyrek;3. çeyrek;4. çeyrek",
+      "Yıl|sayi",
+      "Toplantı tarihi|tarih",
+      "Katılan üye sayısı|sayi"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Dönem verileri",
+     "alanlar": [
+      "Planlanan eğitim sayısı|sayi",
+      "Gerçekleşen eğitim sayısı|sayi",
+      "Plan dışı yapılan eğitim sayısı|sayi",
+      "Toplam katılımcı sayısı|sayi",
+      "Ortalama katılım oranı (%)|sayi",
+      "Anket genel memnuniyet ortalaması|sayi",
+      "Ön test–son test ortalama artışı|sayi",
+      "Uyum eğitimi alan yeni çalışan sayısı|sayi",
+      "Hasta ve yakını eğitimi verilen birim sayısı|sayi"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Komitenin gündemi",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Yıllık eğitim planının gerçekleşmesi gözden geçirildi",
+      "Birim ihtiyaç bildirimleri görüşüldü",
+      "Değerlendirme anketi ve test sonuçları görüşüldü",
+      "Sahada etkinlik gözlem sonuçları görüşüldü",
+      "Yeni başlayanların uyum eğitimi takibi görüşüldü",
+      "Zorunlu eğitimlerde eksik olan kişiler ve birimler görüşüldü",
+      "Hasta ve yakını eğitimlerinin kayıt durumu görüşüldü",
+      "Eğitim materyallerinin güncellenmesi görüşüldü"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Alınan kararlar",
+     "sutunlar": [
+      "Karar",
+      "Sorumlu",
+      "Termin|tarih",
+      "Durum|secim:Tamamlandı;Sürüyor;Başlanmadı",
+      "Açıklama"
+     ],
+     "satir": 8
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Eğitim komitesi başkanı",
+      "Eğitim birimi sorumlusu"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EY.FR.22",
+   "ad": "Hasta ve Yakını Eğitim Formu",
+   "birim": [
+    "@hasta"
+   ],
+   "doldur": "islem",
+   "takip": "yok",
+   "oncelik": 1,
+   "sorumlu": "Hasta bakımından sorumlu hemşire/ebe / hekim",
+   "amac": "Hasta ve bakım verecek yakınına verilen eğitimin konusunu, yöntemini ve anlaşıldığının doğrulanmasını kayıt altına alır.",
+   "dayanak": [
+    "KEY06"
+   ],
+   "hasta": true,
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Hasta bilgileri",
+     "alanlar": [
+      "Hasta adı soyadı",
+      "Protokol / dosya no",
+      "Birim|birim",
+      "Tanı",
+      "Eğitim tarihi|tarih",
+      "Eğitim saati|saat"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Eğitimi alan",
+     "alanlar": [
+      "Eğitim alan|coklu:Hasta;Hasta yakını",
+      "Yakınlık derecesi",
+      "İletişimi etkileyen durum|coklu:Yok;Okuma yazma bilmiyor;Görme sorunu;İşitme sorunu;Türkçe bilmiyor (tercüman gerekli);Bilişsel sorun;Ağrı / halsizlik;Kaygı",
+      "Öğrenmeye hazırlık|secim:Hazır;Kısmen hazır;Hazır değil, tekrar planlandı"
+     ]
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Verilen eğitim konuları",
+     "olcek": "yapildi",
+     "maddeler": [
+      "Kullanılacak ilaçlar, kullanım şekli ve saatleri anlatıldı",
+      "Hastalığın seyri ve tedavi süreci anlatıldı",
+      "Hasta düşmesini önleme kuralları anlatıldı",
+      "Bakımda dikkat edilecek hususlar anlatıldı",
+      "Evde ya da hastanede kullanılacak bakım malzemesi ve tıbbi cihazın kullanımı gösterildi",
+      "El hijyeni anlatıldı ve gösterildi",
+      "Beslenme ve diyet kuralları anlatıldı",
+      "Hareket ve egzersiz önerileri anlatıldı",
+      "Hangi branş hekimine ne zaman başvurulacağı anlatıldı",
+      "Taburculuk sonrası bakım ve acil başvuru gerektiren belirtiler anlatıldı",
+      "Yazılı bilgi, broşür ya da çizim verildi"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Yöntem ve değerlendirme",
+     "alanlar": [
+      "Eğitim yöntemi|coklu:Sözlü anlatım;Yazılı broşür;Gösterip yaptırma;Görsel / video;Tercüman ile",
+      "Öğrendiğinin doğrulanması|secim:Anlatılanı kendi cümleleriyle tekrar etti;Uygulamayı doğru gösterdi;Eksik kaldı, tekrar planlandı",
+      "Tekrar eğitim tarihi|tarih",
+      "Notlar|uzun"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Eğitimi veren sağlık çalışanı",
+      "Eğitimi alan (hasta / yakını)"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EY.FR.23",
+   "ad": "Hasta Eğitimi Kayıt Çizelgesi",
+   "birim": [
+    "@hasta"
+   ],
+   "doldur": "haftalik",
+   "takip": "aylik",
+   "oncelik": 1,
+   "sorumlu": "Birim sorumlu hemşiresi",
+   "amac": "Birimde verilen hasta ve yakını eğitimlerini kişisel bilgi yazmadan toplu olarak izler ve ay sonunda kalite birimine sunar.",
+   "dayanak": [
+    "KEY06"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Dönem",
+     "alanlar": [
+      "Birim|birim",
+      "Ay",
+      "Yıl|sayi",
+      "Ay içinde yatan / başvuran hasta sayısı|sayi",
+      "Eğitim verilen hasta sayısı|sayi",
+      "Eğitim verilme oranı (%)|sayi"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Eğitim kayıtları (protokol numarası ile)",
+     "sutunlar": [
+      "Tarih|tarih",
+      "Protokol no",
+      "Eğitim konusu",
+      "Eğitim alan|secim:Hasta;Yakını;Her ikisi",
+      "Yöntem|secim:Sözlü;Broşür;Gösterim;Görsel",
+      "Anlaşıldı mı|secim:Evet;Hayır, tekrar",
+      "Paraf"
+     ],
+     "satir": 18
+    }
+   ]
+  },
+  {
+   "kod": "EY.FR.24",
+   "ad": "Eğitim Salonu ve Malzeme Talep-Kontrol Formu",
+   "birim": [
+    "egitim",
+    "*"
+   ],
+   "doldur": "olay",
+   "takip": "yok",
+   "oncelik": 2,
+   "sorumlu": "Eğitim birimi sorumlusu / eğitimi talep eden",
+   "amac": "Eğitimden önce salon ve malzemenin hazır olduğunu, sonra yerine teslim edildiğini doğrular.",
+   "dayanak": [
+    "KEY02"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Talep bilgileri",
+     "alanlar": [
+      "Talep eden ad ve unvan",
+      "Eğitim konusu",
+      "Eğitim tarihi|tarih",
+      "Saat|saat",
+      "Beklenen katılımcı sayısı|sayi",
+      "Salon|secim:Eğitim salonu;Toplantı odası;Birim içi;Dış mekân"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Talep edilen malzeme",
+     "sutunlar": [
+      "Malzeme",
+      "Adet|sayi",
+      "Teslim alındı|secim:Evet;Hayır",
+      "Eğitim sonrası teslim edildi|secim:Evet;Hayır",
+      "Eksik / arıza"
+     ],
+     "satir": 8
+    },
+    {
+     "tip": "kontrol",
+     "baslik": "Eğitimden önce salon kontrolü",
+     "olcek": "var",
+     "maddeler": [
+      "Salon temiz ve düzenli",
+      "Katılımcı sayısına yetecek sandalye var",
+      "Bilgisayar ve projeksiyon çalışıyor",
+      "Ses sistemi ya da mikrofon çalışıyor",
+      "Sunum dosyası bilgisayarda açılıyor",
+      "Havalandırma ve aydınlatma yeterli",
+      "Salon girişinde el antiseptiği var",
+      "İmza çizelgesi, anket ve test kâğıtları hazır",
+      "Uygulamalı eğitim için manken ve malzemeler eksiksiz",
+      "Yangın çıkışı kapalı ya da engelli değil"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Eğitimden sonra",
+     "alanlar": [
+      "Salon eski düzenine getirildi|onay",
+      "Eksik ya da kırılan malzeme|uzun",
+      "Kontrol eden ve tarih"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EY.FR.25",
+   "ad": "Yıl Sonu Eğitim Değerlendirme Formu",
+   "birim": [
+    "egitim",
+    "kalite",
+    "yonetim"
+   ],
+   "doldur": "yillik",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Eğitim birimi sorumlusu",
+   "amac": "Yılın eğitim faaliyetlerini rakamlarla özetleyerek bir sonraki yılın planına girdi sağlar.",
+   "dayanak": [
+    "KEY02",
+    "KEY04",
+    "KEY05"
+   ],
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Genel bilgiler",
+     "alanlar": [
+      "Değerlendirilen yıl|sayi",
+      "Rapor tarihi|tarih",
+      "Toplam çalışan sayısı|sayi"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Çeyrek bazlı gerçekleşme",
+     "sutunlar": [
+      "Dönem",
+      "Planlanan eğitim|sayi",
+      "Gerçekleşen eğitim|sayi",
+      "Gerçekleşme (%)|sayi",
+      "Katılım oranı (%)|sayi",
+      "Anket ortalaması|sayi",
+      "Ön–son test artışı|sayi"
+     ],
+     "satirlar": [
+      "1. çeyrek",
+      "2. çeyrek",
+      "3. çeyrek",
+      "4. çeyrek",
+      "Yıl toplamı"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Uyum ve zorunlu eğitimler",
+     "alanlar": [
+      "Yıl içinde başlayan çalışan sayısı|sayi",
+      "Genel uyum eğitimi alan sayısı|sayi",
+      "Bölüm uyum eğitimi alan sayısı|sayi",
+      "Zorunlu eğitimlerini tamamlayan çalışan oranı (%)|sayi",
+      "Hasta ve yakını eğitimi verilen hasta oranı (%)|sayi"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Değerlendirme",
+     "alanlar": [
+      "Plana göre en iyi gerçekleşen eğitimler|uzun",
+      "Gerçekleşmeyen ya da zayıf kalan eğitimler ve nedeni|uzun",
+      "Sahada etkinliği düşük çıkan konular|uzun",
+      "Gelecek yıl için öneriler|uzun",
+      "Kaynak ihtiyacı (eğitici, salon, malzeme, bütçe)|uzun"
+     ]
+    },
+    {
+     "tip": "imza",
+     "kisiler": [
+      "Eğitim birimi sorumlusu",
+      "Eğitim komitesi başkanı"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EY.FR.26",
+   "ad": "Örnek Test Formu – El Hijyeni (10 Soru)",
+   "birim": [
+    "*"
+   ],
+   "doldur": "olay",
+   "takip": "yok",
+   "oncelik": 2,
+   "sorumlu": "Eğitici / eğitim birimi sorumlusu",
+   "amac": "Eğitim öncesi ve sonrası bilgi düzeyini ölçerek eğitimin öğretici olup olmadığını gösterir.",
+   "dayanak": [
+    "KEY05"
+   ],
+   "hasta": true,
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Katılımcı bilgileri",
+     "alanlar": [
+      "Adı soyadı",
+      "Unvan",
+      "Birim|birim",
+      "Tarih|tarih",
+      "Test|secim:Ön test;Son test"
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Açıklama",
+     "paragraf": [
+      "Her soruda tek doğru şık vardır; doğru şıkkı işaretleyin. Her doğru cevap 10 puandır. Cevap anahtarı EY.LS.03’tedir."
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Sorular 1–5",
+     "alanlar": [
+      "1. Eller gözle görülür biçimde kirli ise ne yapılmalıdır?|secim:A) Alkol bazlı el antiseptiği ile ovulur;B) Su ve sabunla yıkanır;C) Eldiven giyilir;D) Islak mendille silinir",
+      "2. Gözle görülür kirlilik yoksa hasta bakımında genellikle hangi yöntem tercih edilir?|secim:A) Yalnızca su ile durulama;B) Kolonya ile silme;C) Alkol bazlı el antiseptiği ile ovma;D) Havluyla silme",
+      "3. Alkol bazlı el antiseptiği ellerde yaklaşık ne kadar süre ovulmalıdır?|secim:A) 20–30 saniye;B) 5 saniye;C) 2 dakika;D) 5 dakika",
+      "4. Sabun ve suyla el yıkama yaklaşık ne kadar sürmelidir?|secim:A) 5 saniye;B) 10 saniye;C) 3 dakika;D) 40–60 saniye",
+      "5. Aşağıdakilerden hangisi el hijyeni gereken anlardan biri DEĞİLDİR?|secim:A) Hastayla temas etmeden önce;B) Hastaya ve hasta çevresine hiç dokunmadan koridorda yürüdükten sonra;C) Aseptik işlemden hemen önce;D) Hasta çevresindeki eşyaya dokunduktan sonra"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Sorular 6–10",
+     "alanlar": [
+      "6. Eldiven giymek el hijyeni gereğini ortadan kaldırır mı?|secim:A) Evet, eldivenle el hijyeni gerekmez;B) Yalnızca ameliyathanede gerekir;C) Yalnızca hasta izliyorsa gerekir;D) Hayır, eldiven çıkarıldıktan sonra da el hijyeni yapılır",
+      "7. Hasta bakımı yapan çalışan için aşağıdakilerden hangisi uygundur?|secim:A) Yapay tırnak serbesttir;B) Yüzük ve bilezik el hijyenini etkilemez;C) Tırnaklar kısa ve temiz, yapay tırnak yok;D) Uzun tırnak sorun yaratmaz",
+      "8. Sabunla yıkanan eller neyle kurulanmalıdır?|secim:A) Tek kullanımlık kâğıt havluyla;B) Ortak bez havluyla;C) Önlüğe silerek;D) Kurulanmadan, ıslak",
+      "9. Hangi durumda alkol bazlı antiseptik yerine sabun ve su tercih edilir?|secim:A) Hastanın kan basıncı ölçüldükten sonra;B) İntravenöz ilaç hazırlamadan önce;C) Hasta yatağına dokunduktan sonra;D) Sporlu etken (ör. Clostridioides difficile) şüphesi olan hastaya bakım sonrası",
+      "10. El hijyeni uyumunu izlemenin en güvenilir yolu hangisidir?|secim:A) Çalışanın kendi beyanı;B) Eğitimli gözlemcinin doğrudan gözlemi (fırsat ve eylem sayımı);C) Yalnızca sabun tüketimine bakmak;D) Yalnızca anket yapmak"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Değerlendirme (eğitici doldurur)",
+     "alanlar": [
+      "Doğru sayısı|sayi",
+      "Puan (doğru sayısı × 10)|sayi",
+      "Değerlendiren"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EY.FR.27",
+   "ad": "Örnek Test Formu – Hasta Güvenliği (10 Soru)",
+   "birim": [
+    "*"
+   ],
+   "doldur": "olay",
+   "takip": "yok",
+   "oncelik": 2,
+   "sorumlu": "Eğitici / eğitim birimi sorumlusu",
+   "amac": "Eğitim öncesi ve sonrası bilgi düzeyini ölçerek eğitimin öğretici olup olmadığını gösterir.",
+   "dayanak": [
+    "KEY05"
+   ],
+   "hasta": true,
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Katılımcı bilgileri",
+     "alanlar": [
+      "Adı soyadı",
+      "Unvan",
+      "Birim|birim",
+      "Tarih|tarih",
+      "Test|secim:Ön test;Son test"
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Açıklama",
+     "paragraf": [
+      "Her soruda tek doğru şık vardır; doğru şıkkı işaretleyin. Her doğru cevap 10 puandır. Cevap anahtarı EY.LS.03’tedir."
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Sorular 1–5",
+     "alanlar": [
+      "1. Hasta kimliği doğrulanırken hangisi kullanılmalıdır?|secim:A) Oda ve yatak numarası;B) Yalnızca yatak başındaki isim kartı;C) Yalnızca hastanın tanısı;D) En az iki tanımlayıcı (ad-soyad ve doğum tarihi ya da protokol numarası)",
+      "2. Hekim telefonla ya da sözlü order verdiğinde aşağıdakilerden hangisi doğrudur?|secim:A) Order yazıya geçirilir, geri okunarak doğrulanır, sonra hekim kaydı onaylar;B) Kayıt yapılmadan uygulanır;C) Başka bir hemşireye anlatılıp uygulanır;D) Hiçbir koşulda uygulanmaz",
+      "3. Yüksek riskli ilaçlar için hangisi doğrudur?|secim:A) Diğer ilaçlarla aynı rafta karışık bulunur;B) Ayrı saklanır, uyarı etiketi taşır, uygulanmadan önce bağımsız çift kontrol yapılır;C) Etiketsiz hazırlanır;D) Hasta yakınına bırakılır",
+      "4. Düşme riski yüksek bir hasta için aşağıdakilerden hangisi uygundur?|secim:A) Çağrı zili uzakta, hasta yalnız;B) Yatak kenarlığı açık, tekerlekler kilitsiz;C) Çağrı zili hastanın erişebileceği yerde, yatak kilitli ve alçak konumda;D) Zemin ıslak bırakılır",
+      "5. ‘Ramak kala olay’ nedir?|secim:A) Hastaya ulaşmadan fark edilen ya da önlenen, zarar vermeyen olay;B) Hastaya ağır zarar veren olay;C) Kasıtlı yapılan hata;D) Cihaz garanti sorunu"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Sorular 6–10",
+     "alanlar": [
+      "6. Bir hasta güvenliği olayı fark edildiğinde ilk olarak ne yapılmalıdır?|secim:A) Konu unutulur;B) Suçlu bulunana kadar beklenir;C) Hastanın güvenliği sağlanır, sorumluya haber verilir, olay bildirim formu doldurulur;D) Yalnız hasta yakınına söylenir",
+      "7. Cerrahi bölge ya da taraf işaretlemesi ne zaman yapılır?|secim:A) Ameliyat sonrası;B) Hasta uyutulmadan önce, işlemi yapacak ekipten biri tarafından;C) Hasta uyutulduktan sonra ameliyathanede;D) Hiç gerekmez",
+      "8. Kan ürünü uygulanmadan hemen önce ne yapılır?|secim:A) Yalnızca poşet rengine bakılır;B) Doğrulama yalnızca laboratuvarda yapılır;C) Ürün oda sıcaklığında uzun süre bekletilir;D) Hasta kimliği ile ürün etiketi hasta başında karşılaştırılarak doğrulanır",
+      "9. Vardiya devir tesliminde yapılandırılmış iletişim için hangisi kullanılır?|secim:A) SWOT;B) SBAR (durum, öykü, değerlendirme, öneri);C) PDCA;D) Hiçbiri, serbest konuşulur",
+      "10. Hasta güvenliği hataları nasıl ele alınmalıdır?|secim:A) Bireyi suçlamak yerine sistemi iyileştirme ve öğrenme odaklı;B) Hatayı yapanı cezalandırma odaklı;C) Gizleyerek;D) Yalnız yöneticiye sözlü söyleyerek"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Değerlendirme (eğitici doldurur)",
+     "alanlar": [
+      "Doğru sayısı|sayi",
+      "Puan (doğru sayısı × 10)|sayi",
+      "Değerlendiren"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EY.FR.28",
+   "ad": "Örnek Test Formu – Yangın ve Acil Durum Kodları (10 Soru)",
+   "birim": [
+    "*"
+   ],
+   "doldur": "olay",
+   "takip": "yok",
+   "oncelik": 2,
+   "sorumlu": "Eğitici / eğitim birimi sorumlusu",
+   "amac": "Eğitim öncesi ve sonrası bilgi düzeyini ölçerek eğitimin öğretici olup olmadığını gösterir.",
+   "dayanak": [
+    "KEY05"
+   ],
+   "hasta": true,
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Katılımcı bilgileri",
+     "alanlar": [
+      "Adı soyadı",
+      "Unvan",
+      "Birim|birim",
+      "Tarih|tarih",
+      "Test|secim:Ön test;Son test"
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Açıklama",
+     "paragraf": [
+      "Her soruda tek doğru şık vardır; doğru şıkkı işaretleyin. Her doğru cevap 10 puandır. Kod renkleri SKS'de belirlenmiştir ve bütün hastanelerde aynıdır. Cevap anahtarı EY.LS.03’tedir."
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Sorular 1–5",
+     "alanlar": [
+      "1. Hastanelerde ‘kırmızı kod’ neyi bildirir?|secim:A) Tıbbi acil durum (kalp-solunum durması);B) Şiddet olayı;C) Yangın;D) Bebek ya da çocuk kaçırılması",
+      "2. ‘Mavi kod’ neyi bildirir?|secim:A) Yangın;B) Hastada ya da ziyaretçide kalp-solunum durması gibi acil tıbbi durum;C) Şiddet olayı;D) Bebek ya da çocuk kaçırılması",
+      "3. ‘Beyaz kod’ neyi bildirir?|secim:A) Yangın;B) Kalp-solunum durması;C) Bebek ya da çocuk kaçırılması;D) Sağlık çalışanına yönelik şiddet olayı",
+      "4. ‘Pembe kod’ neyi bildirir?|secim:A) Bebek ya da çocuk kaybı veya kaçırılması;B) Yangın;C) Kalp-solunum durması;D) Şiddet olayı",
+      "5. Yangını fark eden çalışan öncelikle ne yapmalıdır?|secim:A) Yangın alarmını çalıştırır ya da kırmızı kodu bildirir, tehlikedeki kişileri uzaklaştırır;B) Eşyalarını toplar;C) Müdürün gelmesini bekler;D) Tek başına binadan çıkar"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Sorular 6–10",
+     "alanlar": [
+      "6. Yangın söndürücü kullanılırken doğru sıra hangisidir?|secim:A) Önce kolu sık, sonra pimi çek;B) Hortumu alevlerin üstüne tut;C) Tüpü yere atarak boşalt;D) Emniyet pimini çek, hortumu yanan maddenin tabanına doğrult, kolu sık, yana doğru süpür",
+      "7. Elektrikli cihaz ya da pano yangınında hangisi kullanılmamalıdır?|secim:A) Uygun yangın söndürücü;B) Su;C) Güvenliyse cihazın elektriğini kesmek;D) Alarmı çalıştırmak",
+      "8. Yangın sırasında tahliyede hangisi kullanılmaz?|secim:A) Yangın merdiveni;B) Acil çıkış kapısı;C) Asansör;D) Toplanma alanı yönü",
+      "9. Dumanlı bir ortamda nasıl hareket edilmelidir?|secim:A) Ayakta koşarak;B) Kapıları açık bırakarak;C) Yere yakın, eğilerek, kapıyı açmadan önce sıcaklığına bakarak;D) Asansörle",
+      "10. Toplanma alanında ne yapılır?|secim:A) Hemen binaya geri dönülür;B) Herkes evine gider;C) Eşyalar için içeri girilir;D) Sorumlu tarafından yoklama yapılır, izin gelmeden binaya girilmez"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Değerlendirme (eğitici doldurur)",
+     "alanlar": [
+      "Doğru sayısı|sayi",
+      "Puan (doğru sayısı × 10)|sayi",
+      "Değerlendiren"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EY.FR.29",
+   "ad": "Örnek Test Formu – Tıbbi Atık Yönetimi (10 Soru)",
+   "birim": [
+    "*"
+   ],
+   "doldur": "olay",
+   "takip": "yok",
+   "oncelik": 2,
+   "sorumlu": "Eğitici / eğitim birimi sorumlusu",
+   "amac": "Eğitim öncesi ve sonrası bilgi düzeyini ölçerek eğitimin öğretici olup olmadığını gösterir.",
+   "dayanak": [
+    "KEY05"
+   ],
+   "hasta": true,
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Katılımcı bilgileri",
+     "alanlar": [
+      "Adı soyadı",
+      "Unvan",
+      "Birim|birim",
+      "Tarih|tarih",
+      "Test|secim:Ön test;Son test"
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Açıklama",
+     "paragraf": [
+      "Her soruda tek doğru şık vardır; doğru şıkkı işaretleyin. Her doğru cevap 10 puandır. Cevap anahtarı EY.LS.03’tedir."
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Sorular 1–5",
+     "alanlar": [
+      "1. Enfeksiyon yapıcı (kan, vücut sıvısı bulaşmış) atık hangi renkteki torbaya konur?|secim:A) Kırmızı torba (biyotehlike amblemi ve ‘DİKKAT! TIBBİ ATIK’ yazılı);B) Siyah torba;C) Mavi torba;D) Şeffaf torba",
+      "2. Tıbbi atık torbası ne zaman bağlanıp değiştirilir?|secim:A) Tamamen dolana kadar sıkıştırılarak;B) Yarısı dolunca açılıp boşaltılarak;C) En fazla ¾ oranında dolduğunda ağzı sıkıca bağlanarak;D) Haftada bir",
+      "3. Kullanılmış enjektör iğnesi nereye atılır?|secim:A) Kırmızı torbaya;B) Evsel atık kutusuna;C) Lavaboya;D) Delinmeye dayanıklı kesici-delici atık kabına",
+      "4. Kullanılmış iğneye kapak takılır mı?|secim:A) Evet, her zaman takılır;B) Hayır, kapak takılmaz, iğne doğrudan kesici-delici atık kabına atılır;C) Evet, iki elle;D) Yalnızca gece",
+      "5. Soğutması olmayan geçici depoda tıbbi atık, işleme tesisine taşınmadan önce en fazla ne kadar bekletilebilir?|secim:A) 1 saat;B) 7 gün;C) 48 saat;D) 1 ay"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Sorular 6–10",
+     "alanlar": [
+      "6. Tıbbi atığın kurum içinde taşındığı kap ya da konteyner hangi renktir?|secim:A) Turuncu;B) Siyah;C) Mavi;D) Yeşil",
+      "7. Tıbbi atık torbasının içeriği için hangisi doğrudur?|secim:A) İçerik sıkıştırılarak yer açılır;B) Sıkıştırılamaz, boşaltılamaz, başka kaba aktarılamaz;C) Torbadaki atık başka torbaya boşaltılır;D) İçerikte kalan malzeme geri kazanılır",
+      "8. İğne ya da kesici aletle yaralanıldığında ilk olarak ne yapılır?|secim:A) Yara hiç yıkanmadan işe devam edilir;B) Yara kesilerek kanatılır;C) Ertesi gün bildirilir;D) Yara bölgesi akan su ve sabunla yıkanır, çalışan sağlığı birimine ve amire hemen bildirilir",
+      "9. Torba ve kaplarda bulunması gereken işaret hangisidir?|secim:A) Uluslararası biyotehlike amblemi ve ‘DİKKAT! TIBBİ ATIK’ ibaresi;B) Geri dönüşüm işareti;C) Yanıcı madde işareti;D) Hiçbir işaret gerekmez",
+      "10. Tıbbi atık nerede ayrıştırılır?|secim:A) Geçici depoda;B) Çöp konteynerinde;C) Oluştuğu yerde, kaynağında, diğer atıklarla karıştırılmadan;D) Atık firması aracında"
+     ]
+    },
+    {
+     "tip": "alan",
+     "baslik": "Değerlendirme (eğitici doldurur)",
+     "alanlar": [
+      "Doğru sayısı|sayi",
+      "Puan (doğru sayısı × 10)|sayi",
+      "Değerlendiren"
+     ]
+    }
+   ],
+   "mevzuat": [
+    "Tıbbi Atıkların Kontrolü Yönetmeliği md. 10, 11, 12 (toplama, taşıma, geçici depolama)"
+   ]
+  },
+  {
+   "kod": "EY.LS.01",
+   "ad": "Eğitici ve Eğitim Sorumluları Listesi",
+   "birim": [
+    "egitim",
+    "kalite",
+    "yonetim"
+   ],
+   "doldur": "yillik",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Eğitim birimi sorumlusu",
+   "amac": "Genel uyum, hizmet içi ve birim eğitimlerinin sorumlularını ve hangi konuda eğitici olabileceklerini belirler.",
+   "dayanak": [
+    "KEY03",
+    "KEY04"
+   ],
+   "yon": "yatay",
+   "bolumler": [
+    {
+     "tip": "alan",
+     "baslik": "Liste bilgileri",
+     "alanlar": [
+      "Liste tarihi|tarih",
+      "Onaylayan yönetici",
+      "Geçerlilik yılı|sayi"
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Eğitici ve sorumlular",
+     "sutunlar": [
+      "Adı soyadı",
+      "Unvan / birim",
+      "Görevi|secim:Genel uyum eğitimi sorumlusu;Hizmet içi eğitim sorumlusu;Birim eğitim sorumlusu;Eğitici",
+      "Eğitim verebileceği konu",
+      "Eğitici eğitimi ya da belge",
+      "Belge tarihi|tarih",
+      "Dahili telefon"
+     ],
+     "satir": 15
+    },
+    {
+     "tip": "metin",
+     "baslik": "Not",
+     "paragraf": [
+      "Her eğitim konusu için en az bir asıl, bir yedek eğitici yazılmalıdır.",
+      "Temel yaşam desteği gibi belgeli eğitim isteyen konularda eğiticinin belgesi dosyada bulunmalıdır."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EY.LS.02",
+   "ad": "Zorunlu Eğitimler Takip Matrisi (Meslek × Eğitim)",
+   "birim": [
+    "egitim",
+    "kalite",
+    "ik",
+    "yonetim"
+   ],
+   "doldur": "yillik",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Eğitim birimi sorumlusu",
+   "amac": "Hangi meslek grubunun hangi eğitimi hangi aralıkla alması gerektiğini ve kişilerin tamamladığını tek yerden gösterir.",
+   "dayanak": [
+    "KEY03",
+    "KEY04"
+   ],
+   "yon": "yatay",
+   "bolumler": [
+    {
+     "tip": "metin",
+     "baslik": "Okuma",
+     "paragraf": [
+      "X: o meslek grubu eğitimi almak zorundadır. –: zorunlu değildir. Matris örnektir; hastane eğitim komitesi, mevzuat ve kurumun risk durumuna göre kendi matrisini onaylar. Periyotlar kurum kararına göredir; iş sağlığı ve güvenliği satırlarındaki süre ve aralıklar ise yönetmelikten gelir (çok tehlikeli sınıf)."
+     ]
+    },
+    {
+     "tip": "tablo",
+     "baslik": "Zorunlu eğitim matrisi",
+     "sutunlar": [
+      "Eğitim",
+      "Hekim",
+      "Hemşire / ebe",
+      "Sağlık teknikeri / teknisyen",
+      "Laboratuvar",
+      "Temizlik / hastabakıcı",
+      "İdari / sekreter",
+      "Güvenlik / işçi",
+      "Periyot"
+     ],
+     "satirlar": [
+      [
+       "Genel uyum eğitimi",
+       "X",
+       "X",
+       "X",
+       "X",
+       "X",
+       "X",
+       "X",
+       "Göreve başlarken"
+      ],
+      [
+       "Bölüm uyum eğitimi",
+       "X",
+       "X",
+       "X",
+       "X",
+       "X",
+       "X",
+       "X",
+       "Göreve başlarken, birim değişince"
+      ],
+      [
+       "İş sağlığı ve güvenliği: işe başlama eğitimi (en az 2 saat, yüz yüze)",
+       "X",
+       "X",
+       "X",
+       "X",
+       "X",
+       "X",
+       "X",
+       "Fiilen çalışmaya başlamadan önce"
+      ],
+      [
+       "İş sağlığı ve güvenliği: temel eğitim (16 ders saati) ve yenileme (en az 8 ders saati)",
+       "X",
+       "X",
+       "X",
+       "X",
+       "X",
+       "X",
+       "X",
+       "İlk üç ay içinde; sonra yılda en az bir kez"
+      ],
+      [
+       "El hijyeni",
+       "X",
+       "X",
+       "X",
+       "X",
+       "X",
+       "–",
+       "X",
+       "Yıllık"
+      ],
+      [
+       "İzolasyon önlemleri ve kişisel koruyucu donanım",
+       "X",
+       "X",
+       "X",
+       "X",
+       "X",
+       "–",
+       "X",
+       "Yıllık"
+      ],
+      [
+       "Kesici-delici alet yaralanmaları",
+       "X",
+       "X",
+       "X",
+       "X",
+       "X",
+       "–",
+       "–",
+       "Yıllık"
+      ],
+      [
+       "Hasta güvenliği ve olay bildirimi",
+       "X",
+       "X",
+       "X",
+       "X",
+       "X",
+       "X",
+       "X",
+       "Yıllık"
+      ],
+      [
+       "İlaç güvenliği",
+       "X",
+       "X",
+       "–",
+       "–",
+       "–",
+       "–",
+       "–",
+       "Yıllık"
+      ],
+      [
+       "Temel yaşam desteği",
+       "X",
+       "X",
+       "X",
+       "–",
+       "–",
+       "–",
+       "–",
+       "Hastane belirlediği aralıkta"
+      ],
+      [
+       "Yangın güvenliği ve tahliye",
+       "X",
+       "X",
+       "X",
+       "X",
+       "X",
+       "X",
+       "X",
+       "Yıllık"
+      ],
+      [
+       "Acil durum kodları (mavi, beyaz, pembe, kırmızı, turuncu)",
+       "X",
+       "X",
+       "X",
+       "X",
+       "X",
+       "X",
+       "X",
+       "Yıllık"
+      ],
+      [
+       "Tıbbi atık yönetimi",
+       "X",
+       "X",
+       "X",
+       "X",
+       "X",
+       "–",
+       "X",
+       "Yıllık"
+      ],
+      [
+       "Hasta hakları ve iletişim",
+       "X",
+       "X",
+       "X",
+       "X",
+       "X",
+       "X",
+       "X",
+       "Yıllık"
+      ],
+      [
+       "Kişisel verilerin korunması ve bilgi güvenliği",
+       "X",
+       "X",
+       "X",
+       "X",
+       "X",
+       "X",
+       "X",
+       "Yıllık"
+      ],
+      [
+       "Radyasyon güvenliği",
+       "X",
+       "X",
+       "X",
+       "–",
+       "–",
+       "–",
+       "–",
+       "Yıllık"
+      ],
+      [
+       "Transfüzyon güvenliği",
+       "X",
+       "X",
+       "–",
+       "X",
+       "–",
+       "–",
+       "–",
+       "Yıllık"
+      ],
+      [
+       "Şiddet ve beyaz kod yönetimi",
+       "X",
+       "X",
+       "X",
+       "–",
+       "X",
+       "X",
+       "X",
+       "Yıllık"
+      ]
+     ]
+    },
+    {
+     "tip": "cizelge",
+     "baslik": "Personel bazlı tamamlama takibi (eğitim tarihini yaz)",
+     "sutunlar": [
+      "Adı soyadı",
+      "Birim",
+      "Meslek",
+      "Genel + bölüm uyum|tarih",
+      "İSG işe başlama|tarih",
+      "El hijyeni|tarih",
+      "İzolasyon, KKD|tarih",
+      "Hasta güvenliği|tarih",
+      "Yangın|tarih",
+      "Acil kodlar|tarih",
+      "Atık|tarih",
+      "KVKK|tarih"
+     ],
+     "satir": 18
+    }
+   ],
+   "mevzuat": [
+    "Çalışanların İş Sağlığı ve Güvenliği Eğitimlerinin Usul ve Esasları Hakkında Yönetmelik md. 7, 8, 13, 14 (RG 02.04.2026/33212)"
+   ]
+  },
+  {
+   "kod": "EY.LS.03",
+   "ad": "Örnek Test Formları Cevap Anahtarı",
+   "birim": [
+    "egitim",
+    "kalite"
+   ],
+   "doldur": "yillik",
+   "takip": "yillik",
+   "oncelik": 2,
+   "sorumlu": "Eğitim birimi sorumlusu",
+   "amac": "Dört örnek testin doğru cevaplarını ve kısa açıklamalarını eğitimciye ayrı bir listede verir; test formuyla birlikte dağıtılmaz.",
+   "dayanak": [
+    "KEY05"
+   ],
+   "mevzuat": [
+    "Tıbbi Atıkların Kontrolü Yönetmeliği md. 10, 11, 12"
+   ],
+   "bolumler": [
+    {
+     "tip": "metin",
+     "baslik": "Kullanım",
+     "paragraf": [
+      "Bu liste yalnızca eğitici ve eğitim birimine aittir; test kâğıdıyla birlikte katılımcıya verilmez.",
+      "Her doğru cevap 10 puandır; başarı eşiğini eğitim komitesi belirler."
+     ]
+    },
+    {
+     "tip": "tablo",
+     "baslik": "EY.FR.26 – El hijyeni",
+     "sutunlar": [
+      "Soru",
+      "Doğru şık",
+      "Kısa açıklama"
+     ],
+     "satirlar": [
+      [
+       "1",
+       "B",
+       "Gözle görülür kirlilikte sabun ve su gerekir."
+      ],
+      [
+       "2",
+       "C",
+       "Alkol bazlı antiseptik hızlı ve etkilidir; hasta başında uygulanabilir."
+      ],
+      [
+       "3",
+       "A",
+       "Eller kuruyana kadar, yaklaşık 20–30 saniye ovulur."
+      ],
+      [
+       "4",
+       "D",
+       "Sabunla yıkama süresi yaklaşık 40–60 saniyedir."
+      ],
+      [
+       "5",
+       "B",
+       "Beş an: hasta öncesi, aseptik işlem öncesi, vücut sıvısı sonrası, hasta sonrası, hasta çevresi sonrası."
+      ],
+      [
+       "6",
+       "D",
+       "Eldiven el hijyeninin yerini tutmaz; çıkarınca eller temizlenir."
+      ],
+      [
+       "7",
+       "C",
+       "Yapay ve uzun tırnak, takılar mikroorganizma barındırır."
+      ],
+      [
+       "8",
+       "A",
+       "Ortak havlu bulaş kaynağıdır; tek kullanımlık kâğıt havlu kullanılır."
+      ],
+      [
+       "9",
+       "D",
+       "Spor alkolle ölmez; fiziksel olarak sabun-su ile uzaklaştırılır (komite talimatına göre)."
+      ],
+      [
+       "10",
+       "B",
+       "Uyum oranı = uygun yapılan eylem / gözlenen fırsat."
+      ]
+     ]
+    },
+    {
+     "tip": "tablo",
+     "baslik": "EY.FR.27 – Hasta güvenliği",
+     "sutunlar": [
+      "Soru",
+      "Doğru şık",
+      "Kısa açıklama"
+     ],
+     "satirlar": [
+      [
+       "1",
+       "D",
+       "Oda numarası ve yatak kartı kimlik tanımlayıcısı sayılmaz."
+      ],
+      [
+       "2",
+       "A",
+       "Yazma, geri okuma ve onay hatayı azaltır."
+      ],
+      [
+       "3",
+       "B",
+       "Ayırma, etiket ve çift kontrol bu ilaçlarda hata riskini azaltır."
+      ],
+      [
+       "4",
+       "C",
+       "Basit ortam önlemleri düşmeleri önler."
+      ],
+      [
+       "5",
+       "A",
+       "Ramak kala olaylar da bildirilir; sistem zayıflığını gösterir."
+      ],
+      [
+       "6",
+       "C",
+       "Önce hasta, sonra bildirim."
+      ],
+      [
+       "7",
+       "B",
+       "Doğru taraf ameliyatı için hasta uyanıkken işaretlenir."
+      ],
+      [
+       "8",
+       "D",
+       "Yanlış kan uygulamasını önlemenin son güvenlik adımıdır."
+      ],
+      [
+       "9",
+       "B",
+       "SBAR bilgi aktarımını standartlaştırır."
+      ],
+      [
+       "10",
+       "A",
+       "Cezalandırmayan bildirim kültürü bildirimi artırır."
+      ]
+     ]
+    },
+    {
+     "tip": "tablo",
+     "baslik": "EY.FR.28 – Yangın ve acil durum kodları",
+     "sutunlar": [
+      "Soru",
+      "Doğru şık",
+      "Kısa açıklama"
+     ],
+     "satirlar": [
+      [
+       "1",
+       "C",
+       "Kırmızı kod yangındır; dahili numarasını hastane belirler."
+      ],
+      [
+       "2",
+       "B",
+       "Mavi kod acil tıbbi müdahale çağrısıdır."
+      ],
+      [
+       "3",
+       "D",
+       "Beyaz kod sağlık çalışanına yönelik şiddette çağrılır (dahili 1111)."
+      ],
+      [
+       "4",
+       "A",
+       "Pembe kodda çıkışlar kontrol edilir, kapılar izlenir."
+      ],
+      [
+       "5",
+       "A",
+       "İlk iş alarm ve hastaların güvenliğidir."
+      ],
+      [
+       "6",
+       "D",
+       "Tabanı hedefle, pimi çek, sık, yana süpür."
+      ],
+      [
+       "7",
+       "B",
+       "Elektrik varken su kullanılmaz; çarpılma riski vardır."
+      ],
+      [
+       "8",
+       "C",
+       "Asansör duman ve elektrik kesintisi nedeniyle tuzak olabilir."
+      ],
+      [
+       "9",
+       "C",
+       "Duman yukarıda birikir; sıcak kapı arkasında yangın olabilir."
+      ],
+      [
+       "10",
+       "D",
+       "Sayım ile içeride kimse kalıp kalmadığı anlaşılır."
+      ]
+     ]
+    },
+    {
+     "tip": "tablo",
+     "baslik": "EY.FR.29 – Tıbbi atık yönetimi",
+     "sutunlar": [
+      "Soru",
+      "Doğru şık",
+      "Kısa açıklama"
+     ],
+     "satirlar": [
+      [
+       "1",
+       "A",
+       "Tıbbi atık torbası kırmızıdır."
+      ],
+      [
+       "2",
+       "C",
+       "Doldurma sınırı ¾’tür; torba sıkıştırılmaz ve boşaltılmaz."
+      ],
+      [
+       "3",
+       "D",
+       "Kesici-delici atık ayrı kapta toplanır."
+      ],
+      [
+       "4",
+       "B",
+       "Kapak takma iğne yaralanmasının en sık nedenlerindendir."
+      ],
+      [
+       "5",
+       "C",
+       "En fazla 48 saat. Depo +4 °C'de tutuluyor ve kapasite yetiyorsa süre bir haftaya uzatılabilir (md. 12/2)."
+      ],
+      [
+       "6",
+       "A",
+       "İç taşıma kovası turuncudur; üzerinde biyotehlike amblemi bulunur."
+      ],
+      [
+       "7",
+       "B",
+       "Torba kapandıktan sonra açılmaz, içeriğe dokunulmaz."
+      ],
+      [
+       "8",
+       "D",
+       "Yıka, bildir; izlem ve gerekirse profilaksi için gecikme olmamalı."
+      ],
+      [
+       "9",
+       "A",
+       "Yönetmelik bu amblem ve ibareyi zorunlu kılar."
+      ],
+      [
+       "10",
+       "C",
+       "Ayrıştırma atığın oluştuğu noktaya yakın yapılır."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EY.LS.04",
+   "ad": "Hasta ve Yakını Eğitim Konuları ve Sorumluları Listesi",
+   "birim": [
+    "@hasta",
+    "egitim",
+    "kalite"
+   ],
+   "doldur": "yillik",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Eğitim birimi sorumlusu / hasta eğitimi sorumlusu hemşire",
+   "amac": "Hasta ve yakınlarına hangi konuda, kime, kim tarafından, hangi sıklıkta eğitim verileceğini ve nasıl kaydedileceğini tanımlar.",
+   "dayanak": [
+    "KEY06"
+   ],
+   "bolumler": [
+    {
+     "tip": "tablo",
+     "baslik": "Hasta ve yakını eğitim konuları (örnek; birime göre uyarlanır)",
+     "sutunlar": [
+      "Konu",
+      "Hedef hasta grubu",
+      "Eğitimi veren",
+      "Sıklık",
+      "Kayıt"
+     ],
+     "satirlar": [
+      [
+       "Kullanılacak ilaçlar ve kullanım kuralları",
+       "Tüm yatan ve ilaç başlanan hastalar",
+       "Hemşire, hekim, eczacı",
+       "İlaç başlandığında ve taburculukta",
+       "EY.FR.22"
+      ],
+      [
+       "Hastalığın seyri ve tedavi süreci",
+       "Tanı konan ve tedavisi planlanan hastalar",
+       "Hekim",
+       "Tanıda ve tedavi değiştiğinde",
+       "Hasta dosyası, EY.FR.22"
+      ],
+      [
+       "Hasta düşmelerinin önlenmesi",
+       "Tüm yatan hastalar, özellikle risk puanı yüksek olanlar",
+       "Hemşire",
+       "Yatışta ve risk değişince",
+       "EY.FR.22"
+      ],
+      [
+       "Bakımda dikkat edilecek hususlar (yara, sonda, dren, basınç yarası)",
+       "Bakım ihtiyacı olan hastalar ve yakını",
+       "Hemşire",
+       "Yatışta ve taburculuk öncesi",
+       "EY.FR.22"
+      ],
+      [
+       "Bakım ekipmanı ve tıbbi cihaz kullanımı (insülin kalemi, oksijen, nebülizatör, sonda vb.)",
+       "Cihazla taburcu olacak hastalar ve yakını",
+       "Hemşire, fizyoterapist, ilgili uzman",
+       "Taburculuktan önce, uygulamalı",
+       "EY.FR.22"
+      ],
+      [
+       "El hijyeni",
+       "Hasta ve yakınları",
+       "Hemşire",
+       "Yatışta ve gerektiğinde",
+       "EY.FR.22"
+      ],
+      [
+       "Beslenme ve diyet",
+       "Diyet gerektiren hastalar (diyabet, böbrek, kalp)",
+       "Diyetisyen, hemşire",
+       "Yatışta ve taburculukta",
+       "EY.FR.22"
+      ],
+      [
+       "Hareket ve egzersiz",
+       "Ameliyat sonrası, yatağa bağımlı ve rehabilitasyon hastaları",
+       "Fizyoterapist, hemşire",
+       "Gün içinde ve taburculukta",
+       "EY.FR.22"
+      ],
+      [
+       "Kontrol için hangi doktora ne zaman başvurulacağı",
+       "Taburcu olacak tüm hastalar",
+       "Hekim, hemşire",
+       "Taburculuk günü",
+       "Taburculuk formu"
+      ],
+      [
+       "Taburculuk sonrası bakım ve acil başvuru belirtileri",
+       "Taburcu olacak tüm hastalar ve yakını",
+       "Hekim, hemşire",
+       "Taburculuk günü",
+       "EY.FR.22"
+      ],
+      [
+       "Emzirme ve yenidoğan bakımı",
+       "Doğum yapan anneler",
+       "Ebe, hemşire",
+       "Doğum sonrası ve taburculukta",
+       "EY.FR.22"
+      ],
+      [
+       "Kronik hastalık yönetimi (hipertansiyon, diyabet, KOAH)",
+       "Kronik hastalar",
+       "Hemşire, hekim",
+       "Poliklinik kontrolünde",
+       "EY.FR.22"
+      ]
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Kayıt",
+     "paragraf": [
+      "Eğitim EY.FR.22 ile hasta dosyasına, birim bazında EY.FR.23 çizelgesiyle toplu olarak kaydedilir; kalite birimi çizelgeyi aylık izler."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EY.LS.05",
+   "ad": "Eğitim Materyali ve Kaynak Doküman Paylaşım Listesi",
+   "birim": [
+    "egitim",
+    "kalite",
+    "*"
+   ],
+   "doldur": "aylik",
+   "takip": "yillik",
+   "oncelik": 2,
+   "sorumlu": "Eğitim birimi sorumlusu",
+   "amac": "Eğitim komitesinin paylaşılmasına karar verdiği sunum ve kaynak dokümanların çalışanlarca nereden bulunacağını gösterir.",
+   "dayanak": [
+    "KEY04"
+   ],
+   "yon": "yatay",
+   "bolumler": [
+    {
+     "tip": "cizelge",
+     "baslik": "Paylaşılan materyaller",
+     "sutunlar": [
+      "Materyal adı",
+      "Konu",
+      "Hazırlayan",
+      "Komite onay tarihi|tarih",
+      "Erişim yeri|secim:EBYS;İntranet;Ortak klasör;Birim panosu;Eğitim odası",
+      "Hedef grup",
+      "Son güncelleme|tarih"
+     ],
+     "satir": 20
+    },
+    {
+     "tip": "metin",
+     "baslik": "Not",
+     "paragraf": [
+      "Güncellenen materyalin eski sürümü kaldırılır; yalnız son sürüm paylaşılır."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EY.RH.01",
+   "ad": "Genel Uyum Eğitimi Rehberi",
+   "birim": [
+    "egitim",
+    "kalite",
+    "ik"
+   ],
+   "doldur": "yillik",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Genel uyum eğitimi sorumlusu / eğitim birimi sorumlusu",
+   "amac": "Göreve yeni başlayan her çalışana hastane genelinde hangi konuların, ne kadar sürede, kim tarafından anlatılacağını belirler.",
+   "dayanak": [
+    "KEY03"
+   ],
+   "bolumler": [
+    {
+     "tip": "metin",
+     "baslik": "Amaç ve kapsam",
+     "paragraf": [
+      "Genel uyum eğitimi, çalışanın ilk iş gününden sonraki ilk haftada tamamlanır. Hekim, hemşire/ebe, sağlık teknikeri, laboratuvar, temizlik/hastabakıcı, idari, güvenlik ve işçi dahil herkes alır. Eğitim sonunda EY.FR.10 doldurulur ve personel dosyasına konur."
+     ]
+    },
+    {
+     "tip": "tablo",
+     "baslik": "Genel uyum eğitimi programı (örnek; süreler hastaneye göre belirlenir)",
+     "sutunlar": [
+      "Sıra",
+      "Konu",
+      "Ana başlıklar",
+      "Süre",
+      "Eğitici"
+     ],
+     "satirlar": [
+      [
+       "1",
+       "Hastane ve kurum kültürü",
+       "Misyon, vizyon, değerler, organizasyon şeması, birimler, çalışma düzeni, izin ve devam, üniforma",
+       "45 dk",
+       "İnsan kaynakları / eğitim birimi"
+      ],
+      [
+       "2",
+       "Kalite ve hasta güvenliği",
+       "Kalite standartları, doküman sistemi, kimlik doğrulama, olay bildirimi, ramak kala olay",
+       "60 dk",
+       "Kalite birimi"
+      ],
+      [
+       "3",
+       "Hasta hakları ve iletişim",
+       "Hasta hakları, mahremiyet, aydınlatılmış onam, hasta ve yakını ile iletişim, şikâyet yönetimi",
+       "45 dk",
+       "Hasta hakları birimi"
+      ],
+      [
+       "4",
+       "Enfeksiyon kontrolü",
+       "El hijyeni, standart önlemler, KKD, kesici-delici yaralanma, izolasyon, tıbbi atık",
+       "60 dk",
+       "Enfeksiyon kontrol hemşiresi"
+      ],
+      [
+       "5",
+       "Çalışan sağlığı ve iş güvenliği (tanıtım)",
+       "İş kazası, meslek hastalığı, aşılar, ergonomi, risk",
+       "45 dk",
+       "İSG uzmanı / işyeri hekimi"
+      ],
+      [
+       "6",
+       "Acil durum ve afet",
+       "Yangın, tahliye, söndürücü kullanımı, mavi-beyaz-pembe-kırmızı kodlar, toplanma alanı",
+       "60 dk",
+       "Acil durum sorumlusu"
+      ],
+      [
+       "7",
+       "Bilgi güvenliği ve kişisel veri",
+       "Şifre, hasta bilgisi paylaşımı, sosyal medya, hasta bilgi sistemi yetkileri",
+       "30 dk",
+       "Bilgi işlem sorumlusu"
+      ],
+      [
+       "8",
+       "Davranış kuralları ve etik",
+       "Hasta ve iş arkadaşına davranış, hediye kabulü, sosyal medya, çıkar çatışması",
+       "30 dk",
+       "Etik kurul / başhekim yardımcısı"
+      ],
+      [
+       "9",
+       "Test ve değerlendirme",
+       "Ön test–son test, anket, sorular ve cevaplar",
+       "30 dk",
+       "Eğitim birimi"
+      ]
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Rehber ilkeleri",
+     "maddeler": [
+      "Eğitim mesleğe göre uyarlanır: idari ve işçi personele klinik uygulama anlatılmaz; hekim ve hemşireye ilaç ve hasta güvenliği ayrıntısı verilir.",
+      "Eğitimi veren, anlattığı konunun alanında çalışan ya da yetkilendirilmiş kişi olur.",
+      "Tablodaki 5. sıra tanıtım amaçlıdır; yasal iş sağlığı ve güvenliği eğitiminin yerine geçmez. İşe başlama eğitimi çalışan fiilen işe başlamadan önce, yüz yüze ve en az 2 saat verilir; tutanağı özlük dosyasına konur. Temel eğitim ilk üç ay içinde tamamlanır.",
+      "Eğitim yeni başlayana kitapçık ve kısa tanıtım broşürüyle desteklenir.",
+      "Yeni başlayan, eğitimi aldığına dair imza atar; imza personel dosyasına girer.",
+      "Rehber her yıl komitece gözden geçirilir; mevzuat ve süreç değişince güncellenir."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "EY.RH.02",
+   "ad": "Bölüm Uyum Eğitimi Rehberi (Meslek Bazlı)",
+   "birim": [
+    "egitim",
+    "kalite",
+    "@hasta",
+    "@destek"
+   ],
+   "doldur": "yillik",
+   "takip": "yillik",
+   "oncelik": 1,
+   "sorumlu": "Eğitim birimi sorumlusu / birim sorumluları",
+   "amac": "Bölüm uyum eğitiminde her meslek grubuna hangi konuların hangi formla anlatılacağını belirler.",
+   "dayanak": [
+    "KEY03"
+   ],
+   "bolumler": [
+    {
+     "tip": "metin",
+     "baslik": "Amaç",
+     "paragraf": [
+      "Genel uyum eğitiminden sonra çalışan, kendi birimine ve mesleğine özgü konuları birim sorumlusundan öğrenir. Bu rehber, meslek bazında kullanılacak formu ve ana başlıkları gösterir."
+     ]
+    },
+    {
+     "tip": "tablo",
+     "baslik": "Meslek bazlı bölüm uyum eğitimi",
+     "sutunlar": [
+      "Meslek grubu",
+      "Kullanılacak form",
+      "Ana başlıklar",
+      "Eğitimi veren",
+      "Tamamlanma süresi"
+     ],
+     "satirlar": [
+      [
+       "Hemşire / ebe",
+       "EY.FR.11",
+       "Birim işleyişi, hasta kimlik doğrulama, düşme ve basınç yarası riski, ilaç ve kan güvenliği, acil araba, enfeksiyon kontrolü, kayıt",
+       "Birim sorumlu hemşiresi",
+       "İlk 2 hafta"
+      ],
+      [
+       "Hekim",
+       "EY.FR.12",
+       "Bilgi sistemi, istem ve reçete, onam, bildirimler, sözlü order, enfeksiyon bildirimi, mavi kod görevi",
+       "Klinik sorumlusu hekim",
+       "İlk 2 hafta"
+      ],
+      [
+       "Temizlik / hastabakıcı",
+       "EY.FR.13",
+       "Temizlik çizelgesi, renk kodlu bez, dezenfektan, KKD, atık, hasta taşıma, ergonomi",
+       "Temizlik sorumlusu, birim sorumlu hemşiresi",
+       "İlk hafta"
+      ],
+      [
+       "Laboratuvar",
+       "EY.FR.14",
+       "Numune kabul-ret, etiketleme, kalite kontrol, cihaz bakımı, biyogüvenlik, kritik değer",
+       "Laboratuvar sorumlusu",
+       "İlk 2 hafta"
+      ],
+      [
+       "Radyoloji",
+       "EY.FR.15",
+       "Hasta ve çekim güvenliği, gebelik sorgusu, dozimetre, korunma, kontrast madde, MR güvenliği",
+       "Radyoloji sorumlusu, radyasyondan korunma sorumlusu",
+       "İlk 2 hafta"
+      ],
+      [
+       "İdari personel / sekreter",
+       "EY.FR.16",
+       "Kayıt ve kabul, kişisel veri, telefon ve yönlendirme, şikâyet, acil durum görevi",
+       "İdari birim sorumlusu",
+       "İlk hafta"
+      ],
+      [
+       "Sürekli işçi / güvenlik",
+       "EY.FR.17",
+       "Görev alanı, KKD, ziyaretçi kuralları, beyaz-pembe-kırmızı kod görevi, makine ve kimyasal güvenliği",
+       "Güvenlik amiri, ilgili birim sorumlusu",
+       "İlk hafta"
+      ],
+      [
+       "Öğrenci / stajyer",
+       "EY.FR.18",
+       "Yetki sınırı, mahremiyet, el hijyeni, kaza bildirimi, acil durum",
+       "Stajyer sorumlusu",
+       "Staj başlangıcında"
+      ]
+     ]
+    },
+    {
+     "tip": "metin",
+     "baslik": "Kayıt",
+     "paragraf": [
+      "Doldurulan form personel dosyasına, tamamlanma bilgisi EY.FR.19 çizelgesine işlenir."
+     ]
+    }
+   ]
+  }
+ ],
+ "sks": {
+  "KEY01": "Hasta, yakın ve çalışan eğitim ihtiyaçları",
+  "KEY02": "Eğitim planı ve revizyon izi",
+  "KEY03": "Genel ve bölüm uyum eğitimleri",
+  "KEY04": "Hizmet içi eğitimlerin planlı yürütülmesi",
+  "KEY05": "Eğitimin etkinlik ve etkililik ölçümü",
+  "KEY06": "Hasta ve hasta yakını eğitimi"
+ },
+ "kaynaklar": [
+  {
+   "ad": "Sağlıkta Kalite Standartları – Hastane Seti 6.1 (EY bölümü)",
+   "url": "",
+   "not": "KEY01–KEY06 ölçütleri; içerik kendi cümlelerimizle yazıldı"
+  },
+  {
+   "ad": "Yataklı Tedavi Kurumları Enfeksiyon Kontrol Yönetmeliği (RG 18.12.2025)",
+   "url": "https://www.alomaliye.com/2025/12/18/yatakli-tedavi-kurumlari-enfeksiyon-kontrol-yonetmeligi/",
+   "not": "md. 6/1-c: personele hizmet içi eğitim"
+  },
+  {
+   "ad": "Tıbbi Atıkların Kontrolü Yönetmeliği (RG 25.01.2017, 18.08.2022 değişikliği)",
+   "url": "https://www.alomaliye.com/2017/01/25/tibbi-atiklarin-kontrolu/",
+   "not": "md. 10 (torba, ¾ doluluk), md. 11 (turuncu taşıma kabı), md. 12 (48 saat), md. 23 (personel eğitimi); atık test soruları buradan"
+  },
+  {
+   "ad": "Sağlıkta Kalite Standartları Gösterge Rehberi 3.0",
+   "url": "",
+   "not": "El hijyeni uyum oranı (fırsat/eylem), mavi-beyaz-pembe kod göstergeleri"
+  },
+  {
+   "ad": "Hastanelerde İş Sağlığı ve Güvenliği Uygulama Rehberi (ÇSGB İSGGM)",
+   "url": "",
+   "not": "genel çerçeve; tavsiye niteliğinde"
+  },
+  {
+   "ad": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu md. 17 (çalışanların eğitimi)",
+   "url": "https://firstisg.com/yonetmelikler/calisanlarin-isg-egitimleri",
+   "not": "çalışanların eğitimi; süre ve aralıklar aşağıdaki yönetmelikten alındı"
+  },
+  {
+   "ad": "Çalışanların İş Sağlığı ve Güvenliği Eğitimlerinin Usul ve Esasları Hakkında Yönetmelik (RG 02.04.2026/33212)",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/04/20260402-2.htm",
+   "not": "md. 7 işe başlama eğitimi en az 2 saat; md. 8 temel eğitim ilk üç ayda; md. 13 çok tehlikelide 16 ders saati; md. 14 yılda en az bir kez, en az 8 ders saati; md. 16 sınav; md. 19 kaza sonrası ilave eğitim"
+  }
+ ]
+}
